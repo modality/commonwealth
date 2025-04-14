@@ -115,10 +115,7 @@ export default function Toolbar() {
             <a href="https://unsplash.com/@pawel_czerwinski?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">
               Pawel Czerwinski
             </a>{" "}
-            on{" "}
-            <a href="https://unsplash.com/photos/multicolored-abstract-painting-IXgSpDrxsgM?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">
-              Unsplash
-            </a>
+            on Unsplash
           </DialogContentText>
         </DialogContent>
       </Dialog>
