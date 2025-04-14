@@ -11,7 +11,7 @@ import {
 } from "@mui/material";
 import { Palette } from "@mui/icons-material";
 import { useToolContext } from "../context";
-import bg from "../assets/pc4.jpg";
+import bg from "../assets/pcd.png";
 
 export default function Toolbar() {
   const [open, setOpen] = useState(false);
