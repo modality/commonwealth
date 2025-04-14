@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #332b23;
+    background-image: url(/src/assets/pcd.png);
+    background-repeat: no-repeat;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.appbar {
+    padding: 1em;
+
+    /* background-image: url(/src/assets/pawel-czer.png);
+    background-repeat: no-repeat;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-attachment: fixed; */
+}
+
+@font-face {
+    font-family: 'Realm';
+    src:  url('assets/Realm-Glyphic_Regular_AH_web.woff') format('woff'),
+          url('assets/Realm-Glyphic_Black_AA_web.woff') format('woff'),
+
+          url('assets/Realm-Italic_AH_web.woff') format('woff');
+}
+@font-face {
+    font-family: 'RealmText';
+    src: url('assets/Realm-Glyphic_Text_AA_web.woff') format('woff');
+}
+@font-face {
+    font-family: 'RealmBold';
+    src: url('assets/Realm-Glyphic_Bold_AA_web.woff') format('woff');
+}
+@font-face {
+    font-family: 'RealmSans';
+    src: url('assets/Realm-Sans_AE_web.woff') format('woff');
+}
