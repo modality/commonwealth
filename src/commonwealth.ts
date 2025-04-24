@@ -195,7 +195,7 @@ export function rollCharacterInner(
   let holdingsSize = 0;
 
   const minHoldings = [2, 4, 6, 8, 15, 24, 35, 48];
-  const maxHoldings = [4, 8, 12, 16, 25, 36, 49, 1000];
+  const maxHoldings = [6, 8, 12, 16, 25, 36, 49, 1000];
 
   while (holdingsSize < minHoldings[station - 1]) {
     const holding = rollHolding(station, false);
