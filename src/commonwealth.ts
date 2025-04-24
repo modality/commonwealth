@@ -44,7 +44,7 @@ function holdingTypeTable(roll: number): string {
 }
 
 export function rollHolding(station: number, skipTrust: boolean): Holding {
-  const size = d6() + 1;
+  const size = Math.min(d6() + 1, d6() + 1);
   const typeRoll = d6() + d6() + d6();
   let typeString = holdingTypeTable(typeRoll);
 
