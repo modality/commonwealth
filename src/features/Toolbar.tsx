@@ -19,8 +19,8 @@ export default function Toolbar() {
   const generateCharacter = () => {
     dispatch({ type: "addCharacter" });
   };
-  const generateEnemies = () => {
-    dispatch({ type: "addEnemies" });
+  const generateEnemy = () => {
+    dispatch({ type: "addEnemy" });
   };
   const generateNPC = () => {
     dispatch({ type: "addNPC" });
@@ -83,12 +83,8 @@ export default function Toolbar() {
           >
             Character
           </Button>
-          <Button
-            variant="contained"
-            color="secondary"
-            onClick={generateEnemies}
-          >
-            Enemies
+          <Button variant="contained" color="secondary" onClick={generateEnemy}>
+            Enemy
           </Button>
           <Button variant="contained" color="secondary" onClick={generateNPC}>
             NPC

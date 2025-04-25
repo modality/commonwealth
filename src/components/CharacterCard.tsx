@@ -7,61 +7,11 @@ interface CharacterCardProps {
 }
 
 function CharacterStats({ card }: CharacterCardProps) {
-  const formattr = (attr: number): string =>
-    attr > -1 ? `+${attr}` : `${attr}`;
-  const stats = [
-    <Typography
-      variant="body2"
-      component="span"
-      key={`char-${card.id}-stat-agg`}
-    >
-      Agg {formattr(card.character.aggCon.bonus)}
-    </Typography>,
-    <Typography
-      variant="body2"
-      component="span"
-      key={`char-${card.id}-stat-con`}
-    >
-      Con {formattr(-card.character.aggCon.bonus)}
-    </Typography>,
-    <Typography
-      variant="body2"
-      component="span"
-      key={`char-${card.id}-stat-str`}
-    >
-      Str {formattr(card.character.strQui.bonus)}
-    </Typography>,
-    <Typography
-      variant="body2"
-      component="span"
-      key={`char-${card.id}-stat-qui`}
-    >
-      Qui {formattr(-card.character.strQui.bonus)}
-    </Typography>,
-    <Typography
-      variant="body2"
-      component="span"
-      key={`char-${card.id}-stat-wor`}
-    >
-      Wor {formattr(card.character.worEmp.bonus)}
-    </Typography>,
-    <Typography
-      variant="body2"
-      component="span"
-      key={`char-${card.id}-stat-emp`}
-    >
-      Emp {formattr(-card.character.worEmp.bonus)}
-    </Typography>,
-  ];
-
   return (
     <Box>
       <Typography variant="body2">
         Fighting Skill {card.character.fightingSkill}
       </Typography>
-      <Stack direction="row" spacing={1}>
-        {stats}
-      </Stack>
     </Box>
   );
 }
@@ -91,7 +41,7 @@ function CharacterHoldings({ card }: CharacterCardProps) {
 export default function CharacterCard({ card }: CharacterCardProps) {
   const traits =
     card.character.kind == CharacterType.PlayerCharacter
-      ? ""
+      ? [...card.character.traits].join(", ")
       : [...card.character.traits, `at ${card.character.location}`].join(", ");
 
   let overline = "NPC";

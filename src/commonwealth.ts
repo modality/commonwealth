@@ -1,10 +1,4 @@
-import {
-  Holding,
-  Attribute,
-  Character,
-  StringMap,
-  CharacterType,
-} from "./types";
+import { Holding, Character, StringMap, CharacterType } from "./types";
 
 function randint(max: number): number {
   return Math.floor(Math.random() * max);
@@ -12,6 +6,14 @@ function randint(max: number): number {
 
 function d6(): number {
   return randint(6) + 1;
+}
+
+function pickTraits(traits: string[], count: number): string[] {
+  const picks = new Set<string>([]);
+  for (let i = 0; i < count; i++) {
+    picks.add(traits[randint(traits.length)]);
+  }
+  return [...picks.values()].filter((s) => s != "");
 }
 
 function holdingTypeTable(roll: number): string {
@@ -70,16 +72,12 @@ export function rollHolding(station: number, skipTrust: boolean): Holding {
     Mine: "+1c",
   };
 
-  const isRich = d6() <= 2;
-  const isPrestigious = d6() <= 2;
-  const isPopular = d6() <= 2;
+  const holdingTraits = ["rich", "prestigious", "popular", "", "", ""];
+  const traits = pickTraits(holdingTraits, 2);
 
-  const traits = [
-    // typeString,
-    isRich ? "rich" : "",
-    isPrestigious ? "prestigious" : "",
-    isPopular ? "popular" : "",
-  ].filter((s) => s != "");
+  const isRich = traits.includes("rich");
+  const isPrestigious = traits.includes("prestigious");
+  const isPopular = traits.includes("popular");
 
   const description = [
     properties.hasOwnProperty(typeString)
@@ -106,53 +104,38 @@ export function rollHolding(station: number, skipTrust: boolean): Holding {
   };
 }
 
-function optimateStation(): number {
-  return d6() < 4 ? 1 : 2;
+function newClassStation(): [string, number] {
+  const stationRoll = d6();
+  const socialClass = stationRoll < 6 ? "Optimate" : "Armiger";
+  const station = stationRoll < 4 ? 1 : stationRoll < 6 ? 2 : 3;
+
+  return [socialClass, station];
 }
 
-function optimateWealth(station: number): number {
-  return 5 * station;
-}
-
-function armigerStation(): number {
-  const roll = d6();
-  if (roll < 4) {
-    return 3;
-  } else if (roll < 6) {
-    return 4;
-  }
-  return 5;
-}
-
-function armigerWealth(station: number): number {
-  return (d6() < 4 ? 3 : 5) * station;
+function wealthForStation(station: number): number {
+  return station < 3 ? 5 * station : 3 * station;
 }
 
 export function rollPlayerCharacter(): Character {
-  const socialClass = d6() < 4 ? "Optimate" : "Armiger";
-  const station =
-    socialClass == "Optimate" ? optimateStation() : armigerStation();
-
+  const [socialClass, station] = newClassStation();
   const character = rollCharacterInner(socialClass, station);
   character.kind = CharacterType.PlayerCharacter;
+
+  const companionTraits = ["beautiful", "rich", "influential", "vicious"];
+  character.traits = character.traits.filter(
+    (s) => !companionTraits.includes(s)
+  );
+
   return character;
 }
 
-export function rollEnemies(): Character[] {
-  const enemies = [
-    rollCharacterInner("Optimate", optimateStation()),
-    rollCharacterInner("Armiger", armigerStation()),
-  ];
-
-  enemies[0].fightingSkill =
-    randint(3) + 1 + (enemies[0].traits.includes("vicious") ? 1 : 0);
-  enemies[0].kind = CharacterType.Enemy;
-
-  enemies[1].fightingSkill =
-    randint(3) + 1 + (enemies[1].traits.includes("vicious") ? 1 : 0);
-  enemies[1].kind = CharacterType.Enemy;
-
-  return enemies;
+export function rollEnemy(): Character {
+  const [socialClass, station] = newClassStation();
+  const enemy = rollCharacterInner(socialClass, station);
+  enemy.fightingSkill =
+    randint(3) + 1 + (enemy.traits.includes("vicious") ? 1 : 0);
+  enemy.kind = CharacterType.Enemy;
+  return enemy;
 }
 
 export function rollNPC(): Character {
@@ -169,27 +152,7 @@ export function rollCharacterInner(
   station: number
 ): Character {
   const fightingSkill = socialClass == "Optimate" ? 1 : 2;
-
-  const aggCon: Attribute = {
-    left: "Aggressive",
-    right: "Conservative",
-    bonus: d6() - d6(),
-  };
-  const strQui: Attribute = {
-    left: "Strong",
-    right: "Quick",
-    bonus: d6() - d6(),
-  };
-  const worEmp: Attribute = {
-    left: "Worldliness",
-    right: "Emptiness",
-    bonus: d6() - d6(),
-  };
-
-  const wealth =
-    socialClass == "Optimate"
-      ? optimateWealth(station)
-      : armigerWealth(station);
+  const wealth = wealthForStation(station);
 
   const holdings = [];
   let holdingsSize = 0;
@@ -210,12 +173,20 @@ export function rollCharacterInner(
 
   holdings.sort((a, b) => b.size - a.size);
 
+  const combatTraits = ["empty", "aggressive", "quick", "strong", "", ""];
+  const companionTraits = [
+    "beautiful",
+    "rich",
+    "influential",
+    "vicious",
+    "",
+    "",
+  ];
+
   const traits = [
-    d6() < 3 ? "beautiful" : "",
-    d6() < 3 ? "rich" : "",
-    d6() < 3 ? "influential" : "",
-    d6() < 3 ? "vicious" : "",
-  ].filter((s) => s != "");
+    ...pickTraits(combatTraits, 2),
+    ...pickTraits(companionTraits, 2),
+  ];
 
   const location = [
     "the Mirror Galleries",
@@ -233,9 +204,6 @@ export function rollCharacterInner(
     fightingSkill,
     traits,
     station,
-    aggCon,
-    strQui,
-    worEmp,
     holdings,
     wealth,
   };

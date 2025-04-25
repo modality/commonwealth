@@ -1,7 +1,7 @@
 import { produce } from "immer";
 import { State, Card, CardType } from "./types";
 import {
-  rollEnemies,
+  rollEnemy,
   rollHolding,
   rollNPC,
   rollPlayerCharacter,
@@ -9,7 +9,7 @@ import {
 
 export type Action =
   | { type: "addCharacter" }
-  | { type: "addEnemies" }
+  | { type: "addEnemy" }
   | { type: "addNPC" }
   | { type: "addHolding" }
   | { type: "deleteCard"; id: number }
@@ -43,20 +43,17 @@ export function reducer(state: State, action: Action): State {
         draft.currentId = nextId;
         draft.cards.push(characterCard);
       });
-    case "addEnemies":
+    case "addEnemy":
       return produce(state, (draft) => {
-        const enemies = rollEnemies();
-        let nextId = state.currentId + 1;
-        for (const enemy of enemies) {
-          const enemyCard: Card = {
-            kind: CardType.Character,
-            id: nextId,
-            character: enemy,
-          };
-          draft.cards.push(enemyCard);
-          nextId = nextId + 1;
-        }
+        const enemy = rollEnemy();
+        const nextId = state.currentId + 1;
+        const enemyCard: Card = {
+          kind: CardType.Character,
+          id: nextId,
+          character: enemy,
+        };
         draft.currentId = nextId;
+        draft.cards.push(enemyCard);
       });
     case "addNPC":
       return produce(state, (draft) => {

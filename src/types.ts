@@ -10,12 +10,6 @@ export type Holding = {
   benefits: string[];
 };
 
-export type Attribute = {
-  left: string;
-  right: string;
-  bonus: number;
-};
-
 export enum CharacterType {
   PlayerCharacter,
   NPC,
@@ -29,9 +23,6 @@ export type Character = {
   fightingSkill: number;
   traits: string[];
   station: number;
-  aggCon: Attribute;
-  strQui: Attribute;
-  worEmp: Attribute;
   holdings: Holding[];
   wealth: number;
 };
