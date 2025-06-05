@@ -13,4 +13,4 @@ Made with React + TypeScript + Vite.
 - Commit and push
   - `git add docs`
   - `git commit -m Deploy`
-  - `git push -f dist`
+  - `git push -f origin dist`
