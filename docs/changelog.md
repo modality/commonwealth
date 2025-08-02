@@ -2,7 +2,24 @@
 
 ## v6 - 2025-06-18
 
-Updated campaign season.
+Updated campaign season rules based on feedback during the play-by-post game. These rules landed right before the start of the first campaign season.
+
+- Every military regiment has a chance of being deployed, not just the ones with characters.
+- Split deployment and assignment. Deployment happens before civilian activities are chosen.
+- Members of a regiment who are not deployed may now choose a civilian activity. This was the impetus for this update.
+- Arms dealers receive dividends based on the success of the war, not how many regiments are deployed. Previously, they would have chosen this action before deployment. They still have a bit of uncertainty since assignments are not yet known.
+- Conscription civilians now recruit characters into any deployed regiment, not the Contarii.
+- Characters in multiple deployed regiments must choose which regiment to deploy with. They lose membership in all other regiments. If they hold titles for other deployed regiments, they lose the titles. They do not lose titles for undeployed regiments. Added an example explaining this.
+- Victory occurs when promotions and decorations meet or exceed living characters. Revised from exceeds.
+- Arms dealing insolvency is Station level on a crushing defeat, and 1c on a defeat. Previously, a number of trusts were dissolved completely.
+- Arms dealing dividend is 10c per trust on a victory and 30c per trust on a total victory.
+
+### Unreleased changes
+
+These changes weren't part of the v6 update that we used in the play-by-post game. They are included in this diff because I didn't start versioning until August.
+
+- Excellent outlook occurs when pro-war civilians outnumber anti-war civilians 2:1. Previously it only happened when all civilians were pro-war.
+- Terrible outlook occurs when anti-war civilians outnumber pro-war civilians 2:1. Previously it only happened when all civilians were prantio-war.
 
 ## v5 - 2025-05-19
 
