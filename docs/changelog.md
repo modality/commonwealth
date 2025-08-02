@@ -1,8 +1,51 @@
 # Changelog
 
+## v4 - 2024-04-24
+
+Second playtest version.
+
+- Added thanks to first playtesters.
+- Added an "Appendix N".
+- Introduction - Moved "Sex and romance" section from the Courtship action to the intro.
+- Character Creation
+  - Combined the social class and station roll into a single roll.
+  - Revised maximum starting station down from 5 to 3.
+  - Changed character attributes from the paired Pendragon-style positive and negative numbers to special traits. This makes them easier to track is exactly how traits for holdings and NPCs are implemented.
+  - Removed Conservative and Worldliness.
+  - Simplified Armiger starting enemies. Instead of fussily creating an optimate enemy and an armiger enemy, now you create them at random using the same procedures for characters and NPCs.
+- Holdings
+  - Simplified special traits for holdings. Instead of rolling for every trait, roll twice on a table with some empty entries.
+- NPCs
+  - Simplified NPC special traits. Instead of rolling for every trait, roll twice on a table with some empty entries.
+- Income Phase
+  - Increased the maximum holding limit for S1 from 4 to 6.
+- Intrigue Phase
+  - Renamed Soldiering to Enlisting.
+  - Clarified when Carousing and Fetes can be written.
+  - Added "How to choose actions" explainer for new, low-level players.
+  - Added "Actions in brief" explainer to give an summary of each action.
+- Station Phase
+  - Reworded civil servant procedures to have a more consistent ordering.
+- Procedures
+  - Removed "Attribute Checks"
+  - Added "Requirements" and "Benefits" summaries to the beginning of all Intrigue Phase actions.
+  - Added "Procedure" summary to all Intrigue Phase actions. This is a numbered list of steps. All of the phase sections already had one.
+  - Organized actions into sections which match the numbered Procedure list.
+  - Reworded actions to have a more consistent ordering around when to roll dice and how to add modifiers to them.
+  - Carousing - Sixth House and Dome of Delectation prizes were updated to provide special traits instead of attribute bonuses.
+  - Fetes - Hosts gain status equal to their station, instead of 2/3rds of their Station.
+  - Finance - Split Create and Dissolve Trusts into separate steps
+  - Monomachy
+    - Enemies with a Hatred of +5 will choose deaddly weapons, up from +3.
+    - Players can choose maneuvers if they have the associated special trait, no test required.
+    - Removed Parry maneuver.
+    - Added Secret Fire maneuver, for poor bastards with no traits.
+    - Clash test updated to 2d6 + FS vs. 7+.
+    - Changed status gained from draw result from own station to opponent's station.
+
 ## v3 - 2024-04-17
 
-First playtestable version of the game.
+First playtest version.
 
 - Added Results Phase on 2025-04-02
 - Added Campaign Season on 2025-04-01
