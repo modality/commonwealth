@@ -47,6 +47,45 @@ To test an attribute, throw 2d6. If the value is less than or equal to the attri
 
 \newpage
 
+# Gambling
+
+Tabla is the most popular form of gambling in the Commonwealth.
+
+To play Tabla, a player purchases Tabla Tickets, and wagers one or more of them at the table. Roll 3d6 and arrange the dice in ascending order:
+
+| Throw              | Result                                          |
+| :----------------- | ----------------------------------------------- |
+| Any Two Matching   | "Dubs": Tabla Ticket                            |
+| 3 Consecutive      | "Straight": Win coins equal to the high number. |
+| 1 - 3 - 5          | "Oddity": Win the house's odd prize.            |
+| 2 - 4 - 6          | "Evens": Win the house's even prize.            |
+| All Three Matching | "Trips": Win the house's grand prize.           |
+
+Multiple tickets can be wagered before rolling. Each additional ticket allows the re-roll of a single die. The prize is not awarded until re-rolling is finished and the result is determined. Any tickets wagered which are not spent are lost.
+
+# Pleasure Houses
+
+pleasures range from ludic, gastronomic, artistic, and erotic, not necessarily all are offered.
+
+| Pleasure House       | Min. Station | Fee | Status | Notes                |
+| :------------------- | ------------ | --- | ------ | -------------------- |
+| The Mirror Galleries | 6            | 12  | 4      |                      |
+| Dome of Delectation  | 5            | 10  | 3      | Brothel              |
+| The Sixth House      | 4            | 8   | 3      |                      |
+| House Chatoyant      | 3            | 6   | 2      |                      |
+| Golden Galleon       | 2            | 4   | 2      |                      |
+| The Pavonine Gate    | 1            | 1   | 1      |                      |
+| Orchid House         | 1            | 2   | 0      | Brothel, no gambling |
+
+| Pleasure House       | Ticket Price | Odd Prize                   | Even Prize                     | Grand Prize                        | Notes                               |
+| :------------------- | ------------ | --------------------------- | ------------------------------ | ---------------------------------- | ----------------------------------- |
+| The Mirror Galleries | 4c           | "Blind Eye", S6 favor       | "Ear", S7 favor                | Vizier title                       | gain status equal to largest wager  |
+| Dome of Delectation  | 3c           | "Faun Games",<br>Strong +1  | "Satyricon",<br>Worldliness +1 | "King Bacchus", +15 status         | 1 status per win                    |
+| The Sixth House      | 3c           | "Dreamers"<br>Emptiness +1  | "Bloodbath",<br>Aggressive +1  | "Feast of Flesh", dueling skill +1 | 1 status per win                    |
+| House Chatoyant      | 2c           | "Chalcedony"<br>S3 favor    | "Sardonyx"<br>S4 favor         | "Chrysoberyl"<br>S5 favor          | 1 status per win, max 2 per visit   |
+| Golden Galleon       | 2c           | "Jingle",<br>11c            | "Jangle", 12c                  | "Captain's Deed", Financial Trust  | "Straight" result payout is doubled |
+| The Pavonine Gate    | 1c           | "Red Feather", 5c, S2 favor | "Yellow Feather", 5c, S2 favor | 10c, S2 favor                      | 1 status per win, max 1 per visit   |
+
 # Dueling
 
 Determine the relative difference in skill between combatants. This is added to your attack roll. Relative skill level can never be lower than -5 or higher than +5.
