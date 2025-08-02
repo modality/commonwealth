@@ -1,5 +1,9 @@
 # Changelog
 
+## v6 - 2025-06-18
+
+Updated campaign season.
+
 ## v5 - 2025-05-19
 
 Version used in play-by-post playtest.
