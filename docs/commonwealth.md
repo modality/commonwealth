@@ -7,13 +7,18 @@ papersize: letter
 
 \newpage
 
+_Commonwealth_ was created by Michael Hansen.
+Many thanks to ICBMoose and Brendan McLeod for playtesting and feedback.
+
+_Commonwealth_ draws from _En Garde!_ by Frank Chadwick and Darryl Hany, _Traveller_ by Marc Miller, _The Book of the New Sun_ by Gene Wolfe, and the _Lone Wolf and Cub_ films.
+
 \setcounter{secnumdepth}{3}
-\setcounter{tocdepth}{3}
+\setcounter{tocdepth}{2}
 \tableofcontents
 
 \newpage
 
-# Commonwealth - April 17th
+# Commonwealth
 
 Commonwealth is a simulation and resource management game depicting social climbers in a dying world. The object of this game is to tell an interesting story of power and intrigue.
 
@@ -24,7 +29,7 @@ To play this game you will need:
 
 Index cards can help to track titles and holdings which frequently change hands. Counters or cubes in different colors can help to track chrisos and status.
 
-These rules assume basic knowledge of tabletop roleplaying game and dice notation.
+These rules assume basic knowledge of tabletop roleplaying games and dice notation.
 
 ## What is best in life?
 
@@ -54,9 +59,19 @@ Ambition attracts enemies. They want what you have, and want to prevent you from
 
 \pagebreak
 
+## Sex and romance in Commonwealth
+
+Commonwealth depicts a world where, much like ours, sex and romance are heavily policed and often transactional. These systems are not held up as an ideal, they are meant to model characters who see romance as a means to accrue wealth and status.
+
+Throughout this game, you will find that you are telling yourself stories that explain what happened following a throw of the dice. You are invited to interpret what the courtship rules mean, and what world they depict - whether romance is heavy, soap opera melodrama or ice cold and for appearances only. Does a failed courtship roll mean that you failed to impress your companion, or does it mean that you could not find a moment alone, away from prying eyes? You are also free to add and subtract rules to suit your taste, for example: penalizing or prohibiting multiple attempts at courting the same companion after a failed attempt.
+
+Physical attraction, gender presentation and gender roles are intentionally left open for players to decide - decide them. You may designate certain pairings as forbidden, creating enemies and levying appropriate penalties to status if discovered. Or you may stick with the default where any character is capable of courting any other character without consequences.
+
 ## Terms and abbreviations
 
 In order to avoid writing "a station level of 3" over and over again, this text employs the following terms and abbreviations.
+
+$tabularray columns=1,7
 
 | Term     | Meaning                                                                                             |
 | :------- | --------------------------------------------------------------------------------------------------- |
@@ -77,47 +92,47 @@ In order to avoid writing "a station level of 3" over and over again, this text 
 To create characters:
 
 1. Determine social class and station
-2. Determine fighting skill and attributes
-3. Determine starting wealth
-4. Generate holdings
+2. Determine fighting skill
+3. Determine special traits
+4. Determine starting wealth
+5. Generate enemies
+6. Generate holdings
 
 ### Social Class and Station
 
-First, determine the character's social class by rolling 1d6.
+First, determine the character's social class and station by rolling 1d6.
 
-| 1d6 | Social Class |
-| :-- | ------------ |
-| 1-3 | Optimate     |
-| 4-6 | Armiger      |
+| 1d6 | Social Class | Station |
+| :-- | ------------ | ------- |
+| 1-3 | Optimate     | 1       |
+| 4-5 | Optimate     | 2       |
+| 6   | Armiger      | 3       |
 
-Optimates are an upwardly mobile merchant class. Armigers are a warrior class who carry weapons openly and can engage in monomachy. These classes are not hereditary and movement between them is unrestricted: optimates can easily enter the armiger class through soldiering, and not all armigers carry weapons.
-
-Determine starting station by rolling 1d6 based on your social class.
-
-| 1d6 | Optimate | Armiger |
-| :-- | -------- | ------- |
-| 1-3 | 1        | 3       |
-| 4-5 | 2        | 4       |
-| 6   | 2        | 5       |
+Optimates are an upwardly mobile merchant class. Armigers are a warrior class who carry weapons openly and can engage in monomachy. These classes are not hereditary and movement between them is unrestricted: optimates can easily enter the armiger class through enlisting, and not all armigers carry weapons.
 
 ### Fighting Skill
 
 Fighting skill for starts at 1 for optimates and 2 for armigers. This will increase and decrease as duels and battles are fought.
 
-### Attributes
+### Special Traits
 
-Attributes are paired traits. They are determined by throwing 1d6–1d6 for the first trait's value. The secondary trait's value is the opposite of the first trait.
+Determine if the character has any special traits. Roll 1d6 twice on the following table. Ignore duplicate results, do not reroll.
 
-> **Example**
-> Ultran's player rolls a 2 and a 4 for Aggressive, subtracting the second die from the first for a score of -2. Ultran's Aggressive/Conservative score is -2/+2.
+| 1d6 | Trait      |
+| :-- | ---------- |
+| 1   | Empty      |
+| 2   | Aggressive |
+| 3   | Quick      |
+| 4   | Strong     |
+| 5   | -          |
+| 6   | -          |
 
-The attributes are:
+**Empty** - You have no fear of death and may use the **Focus** maneuver in combat.
+**Aggressive** - You are relentless and may use the **Charge** maneuver in combat.
+**Quick** - You have a preternatural ability to avoid harm and may use **Dodge** maneuver in combat.
+**Strong** - Your brutal strikes cleave through enemies. You may use the **Hew** maneuver in combat.
 
-Aggressive/Conservative
-Strong/Quick
-Worldliness/Emptiness
-
-Attributes are always opposite pairs. If one side is modified, adjust the other accordingly.
+\pagebreak
 
 ### Wealth
 
@@ -125,7 +140,7 @@ Starting wealth for an optimate is 5 times their station. Starting wealth for an
 
 ### Enemies
 
-Armigers start with two enemies, and has grounds for monomachy with both of them. Roll once on the station table for an optimate enemy and once for an armiger enemy to determine their station. See the section on Non-player Characters for rules on generating these.
+Armigers start with two enemies, and have grounds for monomachy with both of them. Roll on the station table twice to determine their station. See the section on Non-player Characters for rules on generating these.
 
 ### Holdings
 
@@ -140,7 +155,7 @@ Characters should generate holdings until the total size of all holdings reaches
 | 4       | 8             | 16            |
 | 3       | 6             | 12            |
 | 2       | 4             | 8             |
-| 1       | 2             | 4             |
+| 1       | 2             | 6             |
 
 Choose one of your holdings to be your household. Rules for generating holdings follow this section.
 
@@ -152,17 +167,19 @@ A holding is property - land, villas, gardens, and trusts. Every holding has a s
 
 The total size of all holdings controlled by a character must meet a certain threshold in order for them to maintain their station. There is a maximum amount of holdings a person can reasonably maintain with their connections.
 
-### Holding Creation
-
 To create holdings:
 
 1. Determine size
 2. Determine type
 3. Roll for special traits
 
+### Size
+
 To determine the size of a holding, roll 1d6+1 twice and take the lower of the two results.
 
-To determine the type, roll 3d6.
+### Type
+
+To determine the holding type, roll 3d6.
 
 | 3d6   | Holding Type |
 | :---- | ------------ |
@@ -184,14 +201,27 @@ These holding types have the following properties.
 **Library** - Grants a monthly favor equal to its size.
 **Mine** - Grants +1c income each month.
 
-Determine if the holding has any special traits. Roll 1d6 for each of the following traits. If the number is 1 or 2, the holding has the trait.
+\pagebreak
+
+### Special Traits
+
+Determine if the holding has any special traits. Roll 1d6 twice on the following table. Ignore duplicate results, do not reroll.
+
+| 1d6 | Trait       |
+| :-- | ----------- |
+| 1   | Rich        |
+| 2   | Prestigious |
+| 3   | Popular     |
+| 4   | -           |
+| 5   | -           |
+| 6   | -           |
 
 **Rich** - Grants +1c each month.
 **Prestigious** - Grants +1s each month.
 **Popular** - Grants a monthly favor equal to its size.
 
 > **Example**
-> Ultran's player rolls a 3 and a 7 for size, taking the 3. They roll a 7 for the type - the holding is a garden. For special traits they roll 6, 2, and 1. The garden is both prestigious and popular!
+> Ultran's player rolls a 3 and a 7 for size, taking the 3. They roll a 7 for the type - the holding is a garden. For special traits they roll 2 and 3. The garden is both prestigious and popular!
 >
 > Ultran's player notes the holding and its properties on the character sheet:
 > "Garden, prestigious, popular - H3, +2s, F3"
@@ -202,23 +232,20 @@ Determine if the holding has any special traits. Roll 1d6 for each of the follow
 
 Non-player characters are created in much the same way as player characters:
 
-1. Determine their station
-2. Determine fighting skill and attributes
-3. Mark amor/hatred
-4. Determine their location
-5. Roll for special traits and add flavor
+1. Determine station and fighting skill
+2. Mark amor/hatred for enemies
+3. Determine their location
+4. Roll for special traits and add flavor
 
-### Station
+### Station and fighting skill
 
 Roll 1d6+1 to determine the station of an NPC, unless otherwise specified (as in the case of enemies).
 
-### Fighting Skill
-
-Fighting skill is determined by rolling 1d3. Attributes are determined in the same manner as player characters.
+Fighting skill is determined by rolling 1d3.
 
 ### Amor/Hatred
 
-NPCs have a unique attribute, Amor/Hatred, which measures the disposition of the NPC towards a player character. This attribute is a unique relationship between every NPC and player, and is recorded on the _player's_ character sheet. These values will fluctuate over time.
+Amor/Hatred measures the disposition of the NPC towards a player character. This attribute is a unique relationship between every NPC and player, and is recorded on the _player's_ character sheet. Amor/Hatred is always an opposing pair. If one side is modified, adjust the other accordingly.
 
 The default value for Amor/Hatred is 0/0. Since most NPCs will be neutral towards your character, you can omit values of 0/0 from your character sheet until it changes. For enemies, mark an Amor/Hatred of -1/+1.
 
@@ -235,16 +262,31 @@ Roll 1d6 to determine the pleasure house where the character can typically be fo
 | 5   | Golden Galleon       |
 | 6   | The Pavonine Gate    |
 
+\pagebreak
+
 ### Special Traits and Flavor
 
-Determine if the character has any special traits. Roll 1d6 for each of the following traits. If the number is 1 or 2, the character has the trait.
+Determine if the character has any special traits. Roll 1d6 twice on the following table for combat traits and twice for companion traits. Ignore duplicate results, do not reroll.
 
+| 1d6 | Combat Traits | Companion Traits |
+| :-- | ------------- | ---------------- |
+| 1   | Empty         | Vicious          |
+| 2   | Aggressive    | Beautiful        |
+| 3   | Quick         | Rich             |
+| 4   | Strong        | Influential      |
+| 5   | -             | -                |
+| 6   | -             | -                |
+
+**Empty** - The character may use the **Focus** maneuver in combat.
+**Aggressive** - The character may use the **Charge** maneuver in combat.
+**Quick** - The character may use **Dodge** maneuver in combat.
+**Strong** - The character may use the **Hew** maneuver in combat.
+**Vicious** - Increase their fighting skill by 1.
 **Beautiful** - Grants +2s each month.
 **Rich** - If their station is higher than the player, they require no upkeep and will pay the difference in station each month.
 **Influential** - Their monthly favor is one level higher than their station.
-**Vicious** - Increase their fighting skill by 1.
 
-Except for Vicious, the above bonuses are granted to player characters engaged in courtship.
+The bonuses for **Beautiful**, **Rich**, and **Influential** are granted to player characters when they are engaged in courtship with this NPC.
 
 Finally, based on the above, give the character a name and description. The world abounds with rich widows, bored exultants slumming it at the Pavonine Gate, and chiseled but naïve hunks.
 
@@ -256,9 +298,9 @@ Finally, based on the above, give the character a name and description. The worl
 
 Thirteen civilian and military roles affect daily life in the Commonwealth. Players can acquire these titles using the Influence action in the Intrigue phase. Titles grant income and status, a prime motivator for characters in Commonwealth, and it is common for characters to seek and hold multiple offices.
 
-#### Monthly Favor
+#### Benefits
 
-Each title grants the holder a monthly favor. This must be used or it is lost.
+Each title grants the holder income, status and a monthly favor. The favor must be used or it is lost. It is refreshed in the Income Phase.
 
 #### Civil Servants
 
@@ -270,15 +312,17 @@ With the exception of Supreme Commander, a military title entails membership in 
 
 The leader is deployed with the regiment. If a character holds titles for one or more regiments which are being deployed, they must lose all but one of their regimental titles.
 
-A character with a military title cannot join another regiment with the Soldiering action, and a character in a regiment cannot take a military title except the leadership title for that regiment.
+A character with a military title cannot join another regiment with the Enlisting action, and a character in a regiment cannot take a military title except the leadership title for that regiment.
 
-If a character loses a military title, they are considered honorably discharged and may rejoin it. If a character is drummed out of the regiment for cowardice, they additionally lose the title. They may not rejoin the regiment by Soldiering, but they may rejoin by retaking the title.
+If a character loses a military title, they are considered honorably discharged and may rejoin it. If a character is drummed out of the regiment for cowardice, they additionally lose the title. They may not rejoin the regiment by Enlisting, but they may rejoin by retaking the title.
 
 \pagebreak
 
 # The Game
 
 ## Preparation
+
+To set up a game, generate characters and holdings according to **Characters and the World**.
 
 1. Create player characters and their holdings.
 2. Create enemies for players who have them.
@@ -288,13 +332,16 @@ If a character loses a military title, they are considered honorably discharged 
    - This is a set of 6 index cards with the civil servant titles: Vizier, Cerberus, Escheator, Dragoman, Claviger, and Hogreeve.
    - Instead of a deck, you can write each name on a slip of paper and draw them from a coffee mug.
 
+This online aid can speed along the process of generating characters and holdings:
+https://modality.github.io/commonwealth/
+
 \pagebreak
 
 ## Income Phase
 
 In the Income Phase, two steps are resolved for every player.
 
-1. Income
+1. Collect income
 2. Note favors
 3. Choose household
 
@@ -307,9 +354,9 @@ In the Income Phase, two steps are resolved for every player.
 | 4       | 8             | 16            |
 | 3       | 6             | 12            |
 | 2       | 4             | 8             |
-| 1       | 2             | 4             |
+| 1       | 2             | 6             |
 
-### Income
+### Collect income
 
 If your sum of holdings by size is at least the "Min. Holdings" for your station, you receive base income and household income. You always receive supplemental income.
 
@@ -343,56 +390,54 @@ The actions a character may write depend on their station.
 | Action     | S1  | S2  | S3  | S4  | S5  | S6  | S7  | S8  |
 | :--------- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Carousing  | o   | o   | o   | o   | o   | o   |     |     |
-| Courtship  | o   | o   | o   | o   | o   | o   | o   | o   |
+| Courtship† | o   | o   | o   | o   | o   | o   | o   | o   |
+| Enlisting  | o   | o   | o   | o   | o   | o   |     |     |
 | Finance    | o   | o   | o   | o   | o   | o   | o   | o   |
-| Soldiering | o   | o   | o   | o   | o   | o   |     |     |
 | Influence  |     | o   | o   | o   | o   | o   | o   | o   |
 | Spying     |     | o   | o   | o   | o   | o   | o   | o   |
-| Fetes      |     |     | o   | o   | o   | o   | o   | o   |
+| Fetes††    |     |     | o   | o   | o   | o   | o   | o   |
 | Militias   |     |     | o   | o   | o   | o   |     |     |
 | Monomachy  |     |     | o   | o   | o   | o   | o   |     |
 
+† A player must be engaged to write the Courtship action.
+†† Characters of any station may attend fetes, if invited.
+
+### How to choose actions
+
+In order to maintain your station, you must gain status points equal to twice your station. To be promoted, you must gain status points equal to four times the next higher station.
+
+An S1 character needs 2 status to maintain their station and 8 status to be promoted to S2. The best way to gain status is to see and be seen while **Carousing** at pleasure houses. To avoid a status penalty from lack of companionship, visit Orchid House at least once per round. If you don't have enough chrisos for multiple visits and courting attempts, you may consider **Enlisting** early - this guarantees status and income each round.
+
+S1 characters are unlikely to be able to afford holdings from the market, but can create trusts cheaply with the **Finance** action - these holdings grow along with their station and may generate income.
+
+Once S2 is reached, the **Influence** action allows characters to claim titles which grant status, income, and favors. Favors can be used to worm your way into pleasure houses above your station, granting access to better gambling prizes and new companions. Civil servant titles allow players to warp the rules of the Station phase in their favor.
+
+Finally, turn to your fellow players for help. Paying a high station friend for the privilege of joining them at an out-of-reach pleasure house is a great way to make a big splash. Once you reach S3, protect your meal ticket by using **Militias** and **Monomachy** to attack their enemies.
+
+\pagebreak
+
 ### Actions in brief
 
-#### Carousing
+$tabularray columns=2,2,8
 
-You may visit a pleasure house, and engage in gambling and courtship of the regulars.
-
-#### Courtship
-
-If you are already engaged to a character, you may take this action to court them further.
-
-#### Fetes
-
-You may host fabulous parties, turning your household into a pleasure house for a turn.
-
-#### Finance
-
-You may create and dissolve trusts, and purchase holdings from the market.
-
-#### Influence
-
-You may generate and spend favors, and claim titles.
-
-#### Militias
-
-You may raise vigilante groups and steal holdings away from other characters.
-
-#### Monomachy
-
-You may challenge enemies and other players to a duel for assets or for the principle of the thing.
-
-#### Soldiering
-
-You may enlist in armies for status and plunder.
-
-#### Spying
-
-You may extract favors from characters of any station, at the risk of gaining enemies.
+| Action         | Requirements                          | Benefits                                                                                                                  |
+| :------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Carousing      | Station, chrisos                      | Gain status, gamble for chrisos and prizes, satisfy the need for companionship, court NPCs                                |
+| Courtship      | Engaged companion                     | Deepen a relationship with an engaged companion                                                                           |
+| Enlisting      | Fighting skill                        | Join a regiment, which grants income and status                                                                           |
+| Fetes (hosts)  | Chrisos                               | Gain status, gain chrisos from gambling proceeds, invite and court NPCs                                                   |
+| Fetes (guests) | Invitation                            | Gain status, gain chrisos from gambling, court other guests                                                               |
+| Finance        | Chrisos                               | Purchase and dissolve trusts, purchase holdings                                                                           |
+| Influence      |                                       | Gain temporary and permanent favors, spend favors to manipulate relationships, claim titles which grant income and status |
+| Militias       | Chrisos                               | Raise vigilante groups and steal holdings from other characters                                                           |
+| Monomachy      | Fighting skill, grounds for monomachy | Duel characters, take their holdings, and gain status and fighting skill, but risk your life                              |
+| Spying         |                                       | Seek favors from any character, but risk making enemies                                                                   |
 
 \pagebreak
 
 ## Station Phase
+
+The Station Phase sums up the the round. Characters are buffeted by the events of the external world, and ultimately determine whether they have accumulated enough status to maintain their station or be promoted.
 
 1. Actions of civil servants
 2. Actions of enemies
@@ -408,7 +453,7 @@ Draw two cards from the civil servants deck. Resolve them one at a time. If a pl
 
 #### Hideous Vizier
 
-The hideous vizier dismisses and appoints officials. Players holding this title may choose from each list.
+The hideous vizier dismisses and appoints officials.
 
 Throw 1d6 for group A and group B. If any character holds one of these titles, they are dismissed from their position. Then throw 1d6 again for group A and group B. If the title is not already filled, assign it to a non-player character at random.
 
@@ -421,13 +466,11 @@ Throw 1d6 for group A and group B. If any character holds one of these titles, t
 | 5   | Claviger          | Centurion |
 | 6   | Hogreeve          | Chief     |
 
-With a non-player character as the vizier, a dismissal or appointment may be invalidated with an F8. Following dismissals and appointments, the vizier may be dismissed with an F8.
+A player-vizier may instead choose from each list. With a non-player character as the vizier, a dismissal or appointment may be invalidated with an F8. Following dismissals and appointments, the vizier may be dismissed with an F8.
 
 #### Cerberus of the Polychrome Vault
 
 The cerberus is responsible for monetary policy in the commonwealth which affects the performance of trusts. Roll 1d6 to see the consequences of their policy.
-
-The cerberus may manipulate finances to benefit a certain character, granting a result as if the die roll were two higher. This may be achieved with a non-player cerberus by spending an F7 or higher.
 
 | 1d6 | Performance of Trusts                                                                 |
 | :-- | ------------------------------------------------------------------------------------- |
@@ -436,13 +479,13 @@ The cerberus may manipulate finances to benefit a certain character, granting a 
 | 3-4 | Break even                                                                            |
 | 5-6 | Boom - Gain funds equal to station for each trust you hold.                           |
 
+A player-cerberus may manipulate finances to benefit a certain character, granting a result as if the die roll were two higher. This may be achieved with a non-player cerberus by spending an F7 or higher.
+
 \pagebreak
 
 #### Escheator of the Northern Reach
 
 The escheator ensures that property from dead characters is quickly and efficiently redistributed. Roll 1d6 to see what happens to the holdings market.
-
-When drawing a holding to place into the market, a player escheator may choose to immediately pay twice its size in chrisos to obtain it instead of the normal amount. This may be achieved by a non-player escheator by spending an F6 or higher.
 
 | 1d6 | Holdings Market                                                     |
 | :-- | ------------------------------------------------------------------- |
@@ -452,11 +495,11 @@ When drawing a holding to place into the market, a player escheator may choose t
 | 5   | Hot - Add an additional holding this month.                         |
 | 6   | Boom - Add two additional holdings this month.                      |
 
+When drawing a holding to place into the market, a player-escheator may choose to immediately pay twice its size in chrisos to obtain it instead of the normal amount. This may be achieved by a non-player escheator by spending an F6 or higher.
+
 #### Dragoman of the Sublime Gate
 
-The dragoman determines whether the commonwealth's roads are open or closed. Roll 1d6 to see what the policy is. This policy remains in effect until the next time the dragoman is drawn.
-
-These rules are enforced by the dimarchi, who are known to be self-dealing.
+The dragoman determines whether the commonwealth's roads are open or closed. Roll 1d6 to see what the policy is.
 
 | 1d6 | Roads                                                                                             |
 | :-- | ------------------------------------------------------------------------------------------------- |
@@ -465,13 +508,13 @@ These rules are enforced by the dimarchi, who are known to be self-dealing.
 | 3-4 | Tolls - Militias must pay the dragoman 1d6c each time they harass a holding, or they are stopped. |
 | 5-6 | Open - No restrictions.                                                                           |
 
-A player dragoman may choose from the list instead. This may be achieved with a non-player dragoman by spending an F5 or higher.
+The policy remains in effect until the next time the dragoman is drawn. These rules are enforced by the dimarchi, who are known to be self-dealing.
+
+A player-dragoman may choose from the list instead. This may be achieved with a non-player dragoman by spending an F5 or higher.
 
 #### Claviger of the Hedonic Quarter
 
 The claviger has determined that a certain pleasure house has failed to remit a fee substantial enough to justify its excesses. Roll 1d6 to determine which house is closed during the next month.
-
-The claviger may choose from the list instead of rolling. This may be achieved with a non-player claviger by spending an F4 or higher.
 
 | 1d6 | Pleasure House      |
 | :-- | ------------------- |
@@ -482,13 +525,15 @@ The claviger may choose from the list instead of rolling. This may be achieved w
 | 5   | The Sixth House     |
 | 6   | Dome of Delectation |
 
+A player--claviger may choose from the list instead of rolling. This may be achieved with a non-player claviger by spending an F4 or higher.
+
 #### Hogreeve of the Pampas
 
 The hogreeve ensures that the rules of vendetta are closely followed, an outgrowth of their traditional role in the resolution of provincial property disputes.
 
 The hogreeve calls for Settlement. Characters must engage in a duel with all of their enemies, in any order they desire. Any character suffering dismemberment is exempt from subsequent duels. Following the Settlement, all grounds for monomachy are nullified.
 
-The hogreeve may take issue with any character's standing for monomachy, vetoing duels. This may be achieved with a non-player hogreeve by spending an F3 or higher.
+A player-hogreeve may take issue with any character's standing for monomachy, vetoing duels. This may be achieved with a non-player hogreeve by spending an F3 or higher.
 
 \pagebreak
 
@@ -590,12 +635,13 @@ Each military regiment has a chance of being deployed for three months until the
 
 1. Deployment and assignment
 2. Survival
-3. Decoration and promotion
-4. Rewards
+3. Decoration
+4. Promotion
+5. Rewards
 
-### Deployment and Assignment
+### Deployment and assignment
 
-If a character holds the title of Supreme Commander of the Armies of the Commonwealth, they may choose which regiments are deployed and what their assignments are.
+If a character holds the title of Supreme Commander of the Armies of the Commonwealth, they may choose which regiments are deployed and their assignments.
 
 If no character holds this title, a player may spend F7 to force or halt deployment of a specific regiment, or to choose its assignment.
 
@@ -621,13 +667,13 @@ If the regiment is deployed, throw 1d6 for its assignment.
 | 5   | Siege    | Raid     | Raid   | Battle       | Battle       | Patrol       |
 | 6   | Siege    | Siege    | Raid   | Raid         | Battle       | Pacification |
 
-If a character is a member of a regiment which is deployed, they are away on assignment for the next three rounds. They collect income in the Income phase, though it may be affected if their holdings have been stolen out from under them. They are exempt from status and minimum holding requirements in the Station phase
+If a character is a member of a regiment which is deployed, they are away on assignment for the next three rounds. They collect income in the Income phase, though it may be affected if their holdings have been stolen out from under them. They are exempt from status and minimum holding requirements in the Station phase.
 
-After the next Campaign Season, if they are not deployed again, they return to normal play and can take actions in the Intrigue Phase.
+After the next Campaign Season, if they are not deployed again, they return to normal play and can again take actions in the Intrigue Phase.
 
 \pagebreak
 
-Characters who are deployed use the following table to check for survival, decoration, promotion, and rewards. Each entry represents a target number that must be achieved by throwing two dice and adding appropriate modifiers.
+Deployed characters use the following table to check for survival, decoration, promotion, and rewards. Each entry is a target number that must be met by throwing two dice and adding appropriate modifiers.
 
 |            | Training | Garrison | Patrol | Pacification | Battle | Raid | Siege |
 | :--------- | -------- | -------- | ------ | ------------ | ------ | ---- | ----- |
@@ -664,7 +710,9 @@ If the result exceeds the target by 3 or more, the characters is awarded the **O
 
 If the result exceeds the target by 6 or more, the character is awarded the **Order of the Argent Fountain**. This medal grants +3s in the Station phase.
 
-Only the highest medal is awarded. The exception is when the character receives the Rosa Litora for dismemberment, they may be awarded an additional medal. If a character receives any medals, they are granted an additional throw on the rewards table.
+Only the highest medal is awarded. The exception is when the character receives the Rosa Litora for dismemberment - they may be awarded an additional medal. If a character receives any medals, they are granted an additional throw on the rewards table.
+
+\pagebreak
 
 ### Promotion
 
@@ -701,10 +749,6 @@ Chrisos, favors, and trusts are marked normally.
 
 ## General Procedures
 
-### Attribute Checks
-
-To test an attribute, throw 2d6 and add the attribute score. If the value is 7+, you succeed.
-
 ### Dismemberment
 
 To determine the results of dismemberment, throw 2d6 and consult the following table.
@@ -728,26 +772,40 @@ Characters may eliminate this penalty by being fitted with an expensive prosthes
 ## Carousing
 
 _Carousing is available to characters from S1 to S6._
+_Requirements: minimum station and fee based on the pleasure house, chrisos for gambling_
+_Benefits: status, chrisos and prizes from gambling, companionship_
 
-Carousing allows the player to engage in social activities by visiting a pleasure house. The offerings of pleasure houses run the gamut of ludic, gastronomic, artistic, and erotic. Each house has a minimum station required for entry and an entry fee. Upon entry, a character gains a number of status points, and can engage in gambling and courtship with NPCs.
+**Carousing** allows a player to engage in social activities by visiting a pleasure house. The offerings of pleasure houses run the gamut of ludic, gastronomic, artistic, and erotic. Each house has a minimum station requirement and an entry fee. Upon entry, a character gains status points, and can gamble and court NPCs.
 
-### Visiting a Pleasure House
+#### Procedure
 
-Characters between S1 and S6 may visit a pleasure house if they meet the station requirements and pay the fee. You may spend a favor which meets or exceeds the station requirement to waive the minimum station requirement.
+1. Meet the station requirement
+2. Pay the entry fee
+3. Gain status
+4. Play Tabla
+5. Courtship and companionship
 
-A player may designate as guests any other players who are carousing at the same location on the same turn. This obviates the minimum station requirement and the fee for all guests. Players may specify conditions for invitations - bribes, favors, etc..
+### Meet the station requirement
 
-Upon entry, players gain the specified amount of status points from visiting the pleasure house. If you have obtained entry to a pleasure house with a higher station requirement than your station, you gain additional status equal to the difference.
+Characters between S1 and S6 may visit a pleasure house if they meet the minimum station requirement. You may waive this by spending a favor which meets or exceeds the station requirement.
 
-You may gamble at certain pleasure houses, see the rules below for Tabla. Up to 9 Tabla Tickets may be purchased in a single visit.
+A player may designate as guests any other players who are carousing at the same location on the same turn. This obviates the minimum station requirement for guests. Hosts may extract concessions for an invitation - bribes, favors, etc..
 
-Each non-player character appears at a specific pleasure house. They may be courted using the Courtship rules. Anonymous companionship may be had at Orchid House and the Dome of Delectation. The price of entry satisfies the monthly companionship requirement.
+### Pay the entry fee
 
-### Gambling
+A character must pay the pleasure house's entry fee in chrisos. If a character has invited guests, the fee is waived for the guests.
 
-Tabla is the most popular form of gambling in the Commonwealth.
+### Gain status
 
-To play Tabla, a player purchases Tabla Tickets, and wagers one or more of them at the table. Roll 3d6 and arrange the dice in ascending order:
+Upon entry, players gain status points from visiting the pleasure house.
+
+If you have obtained entry to a pleasure house with a higher station requirement than your station, you gain additional status equal to the difference.
+
+\pagebreak
+
+### Play Tabla
+
+Tabla is the most popular form of gambling in the Commonwealth. Players purchase Tabla Tickets which are then wagered. Up to 9 Tabla Tickets may be purchased in a single visit. To play Tabla, wager at least one ticket and throw 3d6. Arrange the dice in ascending order:
 
 | Throw              | Result                                          |
 | :----------------- | ----------------------------------------------- |
@@ -757,7 +815,13 @@ To play Tabla, a player purchases Tabla Tickets, and wagers one or more of them 
 | 2 - 4 - 6          | "Evens": Win the house's even prize.            |
 | All Three Matching | "Trips": Win the house's grand prize.           |
 
-Multiple tickets can be wagered before rolling. Each additional ticket allows the re-roll of a single die. The prize is not awarded until re-rolling is finished and the result is determined. Any tickets wagered which are not spent are lost.
+Multiple tickets can be wagered before rolling - each ticket beyond the first allows the re-roll of a single die. The player may stand at any time to keep the result and collect the prize. Any tickets which are not spent are lost.
+
+### Courtship and companionship
+
+Each non-player character appears at a specific pleasure house. They may be courted using the Courtship rules.
+
+Anonymous companionship may be had at Orchid House and the Dome of Delectation. The price of entry at these houses satisfies the monthly companionship requirement.
 
 \pagebreak
 
@@ -807,6 +871,8 @@ Multiple tickets can be wagered before rolling. Each additional ticket allows th
   - Grand Prize: "Chrysoberyl", F5
   - Special: +1s per win, maximum of three times per visit
 
+\pagebreak
+
 #### The Sixth House
 
 - Minimum station: S4
@@ -814,8 +880,8 @@ Multiple tickets can be wagered before rolling. Each additional ticket allows th
 - Status gained: 3s
 - Tabla Rules:
   - Ticket price: 3c
-  - "Odd" prize: "Dreamers", Emptiness +1
-  - "Even" prize: "Bloodbath", Aggressive +1
+  - "Odd" prize: "Dreamers", gain the Empty trait
+  - "Even" prize: "Bloodbath", gain the Aggressive trait
   - Grand Prize: "Feast of Flesh", Fighting skill +1
   - Special: +1s per win, no limit
 
@@ -827,8 +893,8 @@ Multiple tickets can be wagered before rolling. Each additional ticket allows th
 - Brothel - entry satisfies monthly companionship requirement
 - Tabla Rules:
   - Ticket price: 3c
-  - "Odd" prize: "Faun and Games", Strong +1
-  - "Even" prize: "Satyricon", Worldliness +1
+  - "Odd" prize: "Faun and Games", gain the Quick trait
+  - "Even" prize: "Satyricon", gain the Strong trait
   - Grand Prize: "King Bacchus", +15s
   - Special: +1s per win, no limit
 
@@ -849,26 +915,47 @@ Multiple tickets can be wagered before rolling. Each additional ticket allows th
 ## Courtship
 
 _Courtship is available to characters from S1 to S8._
+_Requirements: chrisos, an engaged companion, or being in the same location as an NPC_
+_Benefits: companionship, engagement_
 
-Commonwealth depicts a world where, much like ours, love and romance are heavily policed and often transactional. These systems are not held up as an ideal, they are meant to model these characters. These are the type of people who see romance as a means to accrue more wealth and status.
+In the presence of an non-player character at a pleasure house or fete, a player may attempt courtship to engage a companion. Engaged companions satisfy the monthly companionship requirement. Without this, a character's status will rapidly decline. Companions also grant a monthly favor equal to their station.
 
-You are invited to infer what these mechanics "mean" -- whether romance is soap opera melodrama or ice cold and for appearances only. You are also free to add or subtract rules to suit your taste, for example: penalizing or prohibiting multiple attempts at courting the same companion.
+#### The Courtship Action
 
-Physical attraction, gender presentation and gender roles are intentionally left open for players to decide - decide them! You may designate certain pairings as forbidden - creating enemies and levying appropriate penalties to status if discovered - or stick with the default where any character is capable of courting any other character without consequences.
+Player characters typically court companions by encountering them at a pleasure house or fete. Once a companion is engaged, they may write the **Courtship** action to deepen a relationship without spending money for the pleasure house or fete - the extra time, attention, and chrisos will be devoted to their companion, surely.
 
-### Benefits
+You may repeatedly court characters to a maximum Amor of +5. At Amor +3, you no longer have to pay companion upkeep. At Amor +5, no other character may attempt to court this character.
 
-Attached companions satisfy companionship requirements. Without this, a character's status will rapidly decline. Companions grant a monthly favor equal to their station.
+#### Procedure
 
-### Resolution
+1. Make overtures
+2. Resolve conflicts
+3. Engage in courtship
+4. Check for indiscretion
 
-In the presence of an non-player character at a pleasure house or fete, a player may attempt courtship. To court a character, you must show that you can support their lifestyle by paying their station in chrisos. This amount is consumed regardless of whether or not your attempt is successful.
+### Make overtures
 
-Roll 1d6 and add the following modifiers:
+To court a character, you must show that you can support their lifestyle by paying their station in chrisos. This amount is consumed regardless of whether or not your attempt is successful.
 
-Add your Amor bonus with the NPC if you have one.
+If you are already engaged with this character, your romantic gestures must increase proportionately - increase the cost in chrisos by your Amor.
+
+### Resolve conflicts
+
+If more than one player attempts to court the same companion at the same time, only one may make the attempt, the rest must back down. If a player backs down from a suitor with a lower station, they lose 2 status. If no player is willing to back down, they must fight a duel to determine who gets the chance to court.
+
+If a duel is fought, the winner gains a +1 bonus to courtship.
+If the fight is a draw, neither combatant may court.
+If the winner is dismembered, they may not court.
+
+\pagebreak
+
+### Engage in courtship
+
+At last, it is time for romance. Throw 1d6 and add the following modifiers:
+
+Add your Amor with the NPC if you have one. It may be negative if you are courting an enemy.
 Subtract 1 if the character is already engaged to another character.
-You may spend a favor equal to their station to gain a +1 on this roll. This bonus is increased by +1 for each level the favor exceeds their station.
+You may spend a favor equal to the companion's station to gain a +1 on this roll. This bonus is increased by +1 for each level the favor exceeds their station.
 Add a courting bonus based on the difference in station with the character.
 
 | Station Difference | Courting Bonus |
@@ -879,113 +966,245 @@ Add a courting bonus based on the difference in station with the character.
 | -2, -3             | -1             |
 | -4 or less         | -2             |
 
-You must roll 4+ to succeed. If you succeed, modify their Amor by +1. The character becomes engaged, and may gain the benefits of their companionship each round simply by paying companion upkeep.
+You must roll 4+ to succeed. If you succeed, modify their Amor by +1. The character becomes engaged, and you gain the benefits of their companionship each round simply by paying companion upkeep in the Station phase.
 
-If your total is less than 1, you have blundered spectacularly. Modify the character's Amor by -1.
+If you succeeded at courting an enemy, set your Amor/Hatred score to +1/-1.
 
-### Repeated Courtship
+If the rolled result was less than 1, you have blundered spectacularly. Modify the character's Amor by -1.
 
-If you are already engaged to a character, you may court them further by taking the Courtship action. You do not need to gain entry to a pleasure house - only time, attention, and chrisos are required.
+### Check for indiscretion
 
-You may repeatedly court characters to a maximum Amor of +5. However, your romantic gestures must increase proportionately - increase the cost in chrisos by your Amor. At Amor +3, you no longer have to pay companion upkeep. At Amor +5, no other character may attempt to court this character.
+If you are engaged and courting another character, roll 1d6. On a roll of 1, your existing engagements discover the indiscretion. Your Amor/Hatred with previous engagements is reversed.
 
-### Courtship and Conflict
+If you courted an engaged companion, their lover gains grounds for monomachy.
 
-You may court other characters while you are currently engaged. If you do, roll 1d6. On a roll of 1, your existing engagements discover the indiscretion. Your Amor/Hatred with previous engagements is reversed.
+\pagebreak
 
-You may court enemies. If you succeed, set your Amor/Hatred score to +1/-1.
+## Enlisting
 
-You may court engaged companions. This is grounds for monomachy.
+_Enlisting is available to characters from S1 to S6._
+_Requirements: fighting skill_
+_Benefits: regimental membership, which grants status and chrisos_
 
-If more than one player attempts to court the same companion at the same time, only one may make the attempt, the rest must back down. If a player has a higher station than the other suitor and backs down, then they lose 2 status. If no player is willing to back down, they must fight a duel to determine who gets the chance to court.
+**Enlisting** is used to join a prestigious regiment. Each regiment confers monthly income, status, and a chance at plunder at the risk of death.
 
-If a duel is fought, the winner gains a +1 bonus to courtship.
-If the fight is a draw, neither combatant may court.
-If the winner is dismembered, they may not court.
+To enlist, first choose a regiment. Throw 2d6 and add your station and fighting skill, and compare the result to the target number for the regiment.
+
+| Regiment | Throw to Enlist | Max. Station |
+| :------- | --------------- | ------------ |
+| Dimarchi | 7+              | 3            |
+| Hastarii | 8+              | 3            |
+| Contarii | 10+             | 4            |
+| Lance    | 11+             | 4            |
+| Jezail   | 13+             | 5            |
+| Fusil    | 15+             | 6            |
+
+Each regiment has a maximum station limit. You may only be a member of a single regiment at a time. You are a member of a regiment until you are dismissed - either by exceeding the station limit, through cowardice on assignment, or by sustaining a grievous injury.
+
+\pagebreak
+
+### Regiments
+
+#### The Dimarchi
+
+- Maximum station: S3
+- Monthly income: 3c
+- Monthly status: +2s
+- Enlist target: 7+
+- Deploys on: 6+
+
+#### Hastarii of the Eminent House
+
+- Maximum station: S3
+- Monthly income: 2c
+- Monthly status: +4s
+- Enlist target: 8+
+- Deploys on: 6+
+
+#### The Bacellae of Irregular Contarii
+
+- Maximum station: S4
+- Monthly income: 4c
+- Monthly status: +2s
+- Enlist target: 10+
+- Deploys on: 7+
+
+#### Illustrious Uhlans of the 7th Lance
+
+- Maximum station: S4
+- Monthly income: 3c
+- Monthly status: +5s
+- Enlist target: 11+
+- Deploys on: 8+
+
+#### Their Sublime Presence's Divine Sisterhood of Jezail
+
+- Maximum station: S5
+- Monthly income: 6c
+- Monthly status: +6s
+- Enlist target: 13+
+- Deploys on: 8+
+
+#### Their August Judgment's Most Exalted Battery of Fusiliers
+
+- Maximum station: S6
+- Monthly income: 5c
+- Monthly status: +8s
+- Enlist target: 15+
+- Deploys on: 9+
 
 \pagebreak
 
 ## Fetes
 
 _Fetes are available to characters from S3 to S8._
+_Requirements: chrisos_
+_Benefits: status, chrisos, and courtship_
 
-Hosts and attendees alike may record which activities they intend to take part in at a fete: gambling or courting a specific companion.
+**Fetes** allow a character to temporarily turn their household into a pleasure house, featuring gambling and chances for courtship.
 
-### Host Fete
+#### Procedure
 
-Characters between stations 3 and 8 may host fetes. Hosts must extend invitations to other players at the beginning of the intrigue phase so others can plan to attend. NPC companions should be written down as invited at the beginning of the Intrigue phase.
+1. (at the beginning of the phase) Extend invitations
+2. Bid for spectacle and pay expenses
+3. Set gambling price and prizes
+4. Gain status
+5. (guests only) Play Tabla
+6. Engage in courtship
+7. Collect the house's edge
 
-Pay the fee to hold the fete, three times your station. Gain status points equal to your station, rounded up.
+### Extend invitations
 
-The host may offer gambling at fetes. They set a ticket price of 1c to 3c, rolling as many 1d6 for the proceeds. Additionally, the proceeds from tickets purchased by player characters are paid directly to the host. The host must set an odd, even, and grand prize - money and favors being typical, holdings being extravagant but not unheard of. These prizes must be paid to any player character who wins them - failure to do so is grounds for monomachy.
+Hosts must extend invitations to other players at the beginning of the Intrigue phase so other players can plan to attend. To attend a fete, other players must write the **Carousing** action. Once at the fete, they can engage in gambling and courtship in the same manner as a pleasure house.
 
-Fetes may offer a chance at companionship. You may invite companions to fetes, they will attend the fete instead of their usual location if one of three conditions is met:
+You may invite NPCs to fetes, they will attend the fete instead of their usual location if any one of three conditions is met:
 
-- you are currently engaged with the companion
+- you are currently engaged
 - your status level is equal to or greater than theirs
 - your status level is equal to or greater than the minimum status requirement of their usual location
 
+### Bid for spectacle and pay expenses
+
+If two fetes are hosted in the same turn, and a character is invited to both, the character will attend the fete hosted by the character with the greater station. If this doesn't resolve the issue, the hosts must take turns bidding chrisos to increase the spectacle of their fete until one host fails to raise. These chrisos are spent even if the host is the loser.
+
+The base expense for a fete is three times the host's station. Deduct this amount and any bids for spectacle from your wealth. If you are unable to pay, the fete is cancelled.
+
+### Set gambling price and prizes
+
+The host may choose to offer gambling at fetes. They set a ticket price of 1c to 3c. After the fete is over, they will collect proceeds from gambling proportional to the ticket price.
+
+The host must set an Odd, Even, and Grand prize - money and favors being typical, holdings being extravagant but not unheard of.
+
+The host may offer any favors they currently have as prizes. These may be favors from titles, companions, or the Influence action. The host loses these even if no player character wins them while gambling.
+
+Cash prizes must be paid by the host to any player character who wins them - failure to do so is grounds for monomachy. Cash prizes from the "Straight" result are exempt from this requirement, only the Odd, Even, and Grand prize must be paid out by the host. Cash prizes are paid at the end of the fete.
+
+### Gain status
+
+Hosts gain status points equal to their station. Guests gain status points equal to 2/3rds the station of the host, rounded up.
+
+### Play Tabla
+
+If gambling is offered, guests may purchase Tabla tickets at the price determined by the host, and gamble as normal. These proceeds are collected by the host at the end of the fete.
+
+It is unseemly for hosts to gamble at their own parties.
+
+### Engage in courtship
+
+Guests and hosts alike may court characters at fetes, as per the normal rules.
+
+The host gains a +1 to courting rolls.
+
 If gambling is not offered at a fete, all courting rolls at the fete are increased by +1.
 
-If two fetes are hosted in the same turn, and a companion is invited to both, the companion will attend the fete with the greater station. If this doesn't resolve the issue, the hosts must take turns bidding gold to increase the spectacle of their fete, until one host fails to raise. This gold is spent even if the host is the loser.
+### Collect the house's edge
 
-### Attend Fete
+The host may collect proceeds from gambling and settle accounts. Throw a number of 1d6 equal to the ticket price and collect chrisos equal to the result. Additionally, collect chrisos equal to the amount that guests spent on Tabla tickets.
 
-A character may attend fetes to which they are invited, gaining the opportunities for gambling and companionship provided.
-
-Attending a fete grants status equal to 2/3rds the station of the host.
+Finally, pay out any cash prizes won by player characters, or renege on this obligation and face consequences.
 
 \pagebreak
 
 ## Finance
 
 _Finance is available to characters from S1 to S8._
+_Requirements: chrisos_
+_Benefits: trusts, holdings, and chrisos from dissolved trusts_
 
-### Create and dissolve trusts
+**Finance** is used to create and dissolve trusts, and to purchase holdings from the market.
 
-You may create and dissolve any number of trusts. To create a trust, spend five times your station to convert it into a holding which is the same size as your station. This holding is always equal to the creator's station.
+#### Procedure
 
-Only the trust's creator may dissolve it, and they may only dissolve trusts in their unassigned holdings. When dissolving a trust, gain four times your station and remove the trust from the game.
+1. Create trusts
+2. Dissolve trusts
+3. Purchase a holding
+
+### Create trusts
+
+You may create any number of trusts. To create a trust, spend five times your station to create a trust holding which is the same size as your station. This holding is always equal to the creator's station.
+
+### Dissolve trusts
+
+You may dissolve any number of trusts. When dissolving a trust, gain four times your station in chrisos and remove the trust from the game.
 
 ### Purchase a holding
 
-A holding may be purchased from the market by spending five times its size in chrisos. It may also be purchased by spending a trust of equal or greater size.
+You may purchase a holding from the market by spending five times its size in chrisos. It may also be purchased by spending a trust of equal or greater size.
 
 \pagebreak
 
 ## Influence
 
 _Influence is available to characters from S2 to S8._
+_Requirements: none_
+_Benefits: favors, changes to relationships, titles_
 
-Influence allows the procurement and expenditure of favors. A character gains 1 favor equal to their station by taking the Influence action. This is lost at the end of the Intrigue phase if it is not spent. Taking the influence action allows a character to Gain Favors, Call in Favors, and Claim Titles, in any order.
+**Influence** allows a character to procure and spend favors, and to claim titles.
 
-### Gain favors
+#### Procedure
 
-To gain a favor from a character, subtract their station from your own. It is unseemly to interact with persons far outside your station, and you cannot gain favors from characters whose station differs by more than 2, unless you spend a favor.
+1. Gain a temporary favor
+2. Seek a permanent favor
+3. Call in favors
+4. Claim title
 
-If spending a favor, it must be equal to or greater than the target's station. Spending a favor equal to the target's station grants +1 to the roll. An additional +1 is granted for every level the favor exceeds the target's station. You may spend as many favors as you wish.
+### Gain a temporary favor
 
-Roll 1d6, adding the difference in station and any bonus from spent favors. If the result is 4+, you gain a permanent favor from the target.
+A character gains a temporary favor equal to their station by taking the Influence action. This favor is lost at the end of the Intrigue phase if it is not spent.
+
+### Seek a permanent favor
+
+You may seek a permanent favor from another character. Roll 1d6 and add your relative station, determined by subtracting the target's station from your own. If the result is 4+, you gain a permanent favor from the target.
+
+It is unseemly to interact with persons far outside your station, and you cannot seek favors from a character whose station differs from yours by more than 2.
 
 ### Call in favors
 
-You may spend any number of favors.
+You may spend any number of favors to take any of the following actions.
 
-**Clear the Air** - Modify an enemy's Hatred with you by -1. The favor must be from the character directly or it must equal the enemy's station plus their Hatred.
+#### Clear the air
 
-**Spread Rumors** - Modify an NPC's Hatred with any player by +1. The favor may not be from either character and it must exceed the NPC's station. Roll 1d6. On a 2+, you have succeeded. On a 1, the rumor gets traced back to you, and the NPC's Hatred is increased by +1 with you instead.
+Spend a favor to modify an enemy's Hatred with you by -1. The spent favor must be from the character directly or it must equal or exceed the enemy's station plus their Hatred.
 
-**Arrange a "Chance" Meeting** - Immediately court an NPC with whom you aren't already engaged. The favor must exceed the character's station, and it doesn't apply to the courtship roll.
+#### Spread rumors
 
-**Other Uses** - You may spend favors to subvert rules and grant bonuses, provided all players agree. As a rule of thumb, if the favor is affecting a holding or character the favor's level must meet or exceed that holding or character's station.
+Spend a favor to modify an NPC's Hatred with any player by +1. The favor may not be from either character and it must exceed the NPC's station. Roll 1d6. On a 2+, you have succeeded. On a 1, the rumor gets traced back to you, and the NPC's Hatred is increased by +1 with you instead.
+
+#### Arrange a "chance" meeting
+
+Spend a favor to court an NPC with whom you aren't already engaged. The favor must exceed the character's station, and it doesn't apply to the courtship roll. You must spend chrisos as normal.
+
+#### Other uses
+
+You may spend favors to subvert rules and grant bonuses, provided all players agree. As a rule of thumb, if the favor is affecting a holding or character, the favor's level should meet or exceed that holding's size or character's station.
 
 \pagebreak
 
 ### Claim title
 
-You may claim one title per Influence action. To claim a title, roll 1d6 and add your station. You may spend a favor to increase this amount by the station of the favor.
+You may claim one title per Influence action. First, choose a title. Each title has a target number. You may spend a favor to help meet this target.
 
-If the amount is at least the target number of the title, you claim it.
+Throw 1d6 and add your station and the level of the favor, and compare the result to the target number.
 
 | Title                     | Type     | Target |
 | :------------------------ | -------- | ------ |
@@ -1003,11 +1222,11 @@ If the amount is at least the target number of the title, you claim it.
 | Chief of Dimarchi         | Military | 10+    |
 | Hogreeve                  | Civil    | 8+     |
 
-Claiming a title which another character already holds is grounds for monomachy.
-
 You may not claim a title which has already been claimed this round.
 
 You may not claim a military title from a regiment that is currently deployed.
+
+Claiming a title which another character already holds is grounds for monomachy.
 
 \pagebreak
 
@@ -1122,48 +1341,68 @@ You may not claim a military title from a regiment that is currently deployed.
 ## Militias
 
 _Militias are available to characters from S3 to S6._
+_Requirements: chrisos_
+_Benefits: steal holdings from other characters_
 
-A band of irregulars may be raised by characters between stations 3 and 6. Irregulars cost 12 to raise and 6 for upkeep.
+**Militias** allows a character to raise a band of irregulars and attack holdings.
 
-When raising a band it is assumed that you lead it personally. You cannot raise a band if you have joined a regiment and you cannot raise more than one band.
+#### Procedure
 
-After raising a band you may immediately engage in harassment of any holding. Doing so increases its owner's Hatred by one.
+1. Raise a militia
+2. Harass holdings
 
-When harassing a holding, roll 1d6. Add 1 to this roll if your household is a fortress. Subtract 1 from this roll if the targeted holding is a fortress. Subtract 1 if the targeted player has a militia raised.
+### Raise a militia
 
-On a roll of 5+ you take the holding by force, adding it to your assigned holdings. Gain status equal to its size.
+If you have already raised a militia, you may skip this step and proceed to **Harass holdings**.
+
+Irregulars cost 12c to raise and 6c for upkeep in the Station phase.
+
+When raising a band it is assumed that you lead it personally - therefore you cannot raise a band if you have joined a regiment, and you cannot raise more than one band.
+
+### Harass holdings
+
+After raising a band you may immediately harass any holding. Throw 1d6.
+
+Add 1 to this roll if your household is a fortress.
+Subtract 1 from this roll if the targeted holding is a fortress.
+Subtract 1 if the targeted player has a militia raised.
+
+On a roll of 5+ you take the holding by force. Add it to your assigned holdings and gain status equal to its size. Harassing a holding increases its owner's Hatred of you by +1 and is grounds for monomachy.
 
 \pagebreak
 
 ## Monomachy
 
 _Monomachy is available to characters from S3 to S7._
+_Requirements: grounds for monomachy_
+_Benefits: crush enemies, gain holdings, status and fighting skill_
 
-Single combat in the commonwealth is highly ritualized. Characters need good cause to initiate a duel and can only initiate them with their enemies.
+**Monomachy** allows a character to duel enemies. Single combat in the commonwealth is highly ritualized, and characters need good cause to force a duel.
 
 #### Grounds for monomachy
 
 When a decision or result is described as "grounds for monomachy," and the aggrieved party is a non-player character, increase their Hatred by +1.
 
-Monomachy takes place over five phases.
+#### Procedure
 
 1. Challenge
-2. Initiative
-3. Maneuver
-4. Attack
-5. Surrender or Flee
+2. Wager and weaponry
+3. Initiative
+4. Maneuver
+5. Attack
+6. Surrender or Flee
 
 ### Challenge
 
-This text describes many actions as "grounds for monomachy." In these cases, the character who has been wronged has the privilege of issuing the challenge, the offending character cannot issue one. If you do not have grounds for monomachy, the challenged party may either accept or decline with no consequences.
+This text describes many actions as "grounds for monomachy." In these cases, the character who has been wronged has the privilege of issuing the challenge, the offending character cannot issue one. If you do not have grounds for monomachy, the challenged party may accept or decline with no consequences.
 
 When a player issues a challenge to a non-player character with whom they have no grounds, throw 1d6 + Hatred. On a result of 6+, the challenged party accepts.
 
-Determine if the challenge is accepted before determining the wager and weapons.
+Determine if the challenge is accepted before determining the wager and weaponry.
 
-If the challenge is accepted, the difference in skill between combatants. This is added to your attack roll. Relative skill level can never be lower than -5 or higher than +5.
+### Wager and weaponry
 
-You must wager either your life, or holdings equal to or greater than the station of the enemy. You may demand certain holdings of a size equal to or less than their station. You may spend favors from the enemy to increase the size of your demand by one per favor.
+You must wager either your life, or holdings equal to or greater than the station of the enemy. You may demand holdings of a size equal to or less than their station. You may spend favors from the enemy to increase the size of your demand by one per favor.
 
 The challenged party chooses the weapons to be used. These grant a bonus to both players attack rolls. Players may choose, NPCs can roll on the following table.
 
@@ -1176,54 +1415,57 @@ The challenged party chooses the weapons to be used. These grant a bonus to both
 
 The challenger may not back out of the duel after weapons are chosen.
 
-Enemies with a Hatred of +3 or higher will always choose deadly weapons. They will not accept holdings as a wager, the wager is always life.
+Enemies with a Hatred of +5 or higher will always choose deadly weapons. They will not accept holdings as a wager, the wager is always life.
 
-Victory modifies Hatred by -2, to a minimum of 0. A loss modifies Hatred by -1, to a minimum of +1. If the wager was life, the loser is killed.
+\pagebreak
 
 ### Initiative
 
-Each combatant rolls 1d6 with the following modifiers. The combatant with the highest initiative can maneuver this round. If initiative is tied, neither combatant maneuvers - proceed to the Attack phase.
+Each combatant rolls 1d6 with the following modifiers.
 
 +2 if you lost initiative last round
 -1 if you took a wound last round
+
+The combatant with the highest initiative can maneuver this round. If initiative is tied, neither combatant maneuvers - proceed to the Attack phase.
 
 ### Maneuver
 
 The combatant with initiative chooses a maneuver.
 
-**No maneuver.** Proceed to the Attack phase.
-**Charge.** Test Aggressive. On a success, use the Charge table in the Attack phase.
-**Parry.** Test Conservative. On a success, you may ignore wound results from your opponent this round.
-**Hew.** Test Strong. On a success, use the Hew table in the Attack phase.
-**Dodge.** Test Quick. On a success, you may ignore Kill and Dismember results from your opponent this round.
-**Focus.** Test Emptiness. On a success, you enter a focused state. You may add 1 to your attack roll in this round and the next. You cannot be made to flee this round.
+**Focus** - If you have the **Empty** trait you may ignore Flee results from your opponent this round and the next.
+**Charge** - If you have the **Aggressive** trait you may use the Charge table in the Attack phase.
+**Dodge** - If you have the **Quick** trait you may ignore Kill and Dismember results from your opponent this round and the next.
+**Hew** - If you have the **Strong** trait you may use the Hew table in the Attack phase.
+**Secret Fire** - If you have no special traits, you may add 1 to your attack roll this round.
 
 ### Attack
 
-Both combatants throw 2d6 and add their relative skill level and weapon bonus.
+Before attacking, determine the relative skill level - the difference in fighting skill between combatants. Relative skill level can never be lower than -5 or higher than +5.
 
-| 2d6 + rel | Attack | Charge | Hew |
-| :-------- | ------ | ------ | --- |
-| 5-        | --     | --     | --  |
-| 6         | w      | w      | --  |
-| 7         | w      | w      | w   |
-| 8         | ww     | ww     | ww  |
-| 9         | ww     | F      | ww  |
-| 10        | F      | F      | D   |
-| 11        | D      | D      | K   |
-| 12+       | K      | K      | K   |
+Both combatants throw 2d6 and add their relative skill level and weapon bonus. If both combatants throw the same numeric result, the result is a **Clash**. Ignore results from the attack table and see below.
 
-If both combatants throw the same numeric result (after adding skill level) the result is a **Clash**, ignore results from the attack table and see below. Otherwise, each combatant inflicts their result on the enemy.
+Otherwise, each combatant inflicts their result on the enemy based on their maneuver.
+
+| Result | Attack | Charge | Hew |
+| :----- | ------ | ------ | --- |
+| 5-     | --     | --     | --  |
+| 6      | w      | w      | --  |
+| 7      | w      | w      | w   |
+| 8      | ww     | ww     | ww  |
+| 9      | ww     | F      | ww  |
+| 10     | F      | F      | D   |
+| 11     | D      | D      | K   |
+| 12+    | K      | K      | K   |
 
 **w** - The enemy receives a wound. A combatant with 5 wounds is unable to continue the fight.
 **ww** - Same as above, but the enemy receives two wounds.
 **F** - The enemy is frightened and forced to flee.
-**D** - The enemy is dismembered. Roll on the Dismemberment table below.
+**D** - The enemy is dismembered. Roll on the Dismemberment table.
 **K** - The enemy is killed outright.
 
 #### Clash
 
-In a clash each opponent tests Strong.
+In a clash each opponent throws 2d6 and adds their Fighting skill, succeeding on a 7+.
 
 **If both fail** sparks fly but there is no other effect.
 **If one succeeds** their opponent's weapon shatters and they are forced to surrender.
@@ -1232,6 +1474,8 @@ In a clash each opponent tests Strong.
 #### Dismemberment
 
 Dismemberment ends a duel and begins a feud. If both combatants are simultaneously dismembered and survive, the duel is considered a draw. Use the dismemberment procedure to determine its exact nature and if the character dies.
+
+\pagebreak
 
 ### Surrender or Flee
 
@@ -1249,13 +1493,16 @@ When the duel is finished, apply all relevant consequences.
 
 Both combatants recover all wounds. Only a kill or dismemberment result has permanent consequences.
 
+If a player character was victorious against an non-player character, reduce Hatred by -2, to a minimum of 0.
 The victorious combatant increases their skill by 1.
-The victorious combatant gains status equal to the station of their opponent.
+The victorious combatant gains status equal to their opponent's station.
 The victorious combatant gains additional status if their opponent is of a higher station, equal to the difference in station.
 
-If the combatants have fought to a draw, both gain status equal to their own station.
+If the combatants have fought to a draw, both gain status equal to their opponent's station.
 If the combatants have fought to a draw, and are not evenly matched in fighting skill, the one with the lesser skill increases their skill by 1.
 
+If a player character lost to a non-player character, reduce Hatred by -1, to a minimum of +1.
+If the wager was life, the defeated combatant is killed.
 The defeated combatant loses status equal to their own station if the victor was of a lesser station.
 
 A combatant who has fled the duel loses status equal to their own station.
@@ -1263,88 +1510,26 @@ A combatant who has fled the duel decreases their skill by 1 to a minimum of 0.
 
 \pagebreak
 
-## Soldiering
-
-_Soldiering is available to characters from S1 to S6._
-
-Soldiering can be used to enlist in a highly regarded regiment. Each regiment confers monthly income and status, and a chance at plunder at the risk of death.
-
-To enlist, choose a regiment, throw 2d6 and add your station and fighting skill, and compare to the target number for the regiment.
-
-| Regiment | Throw to Enlist | Max Station |
-| :------- | --------------- | ----------- |
-| Dimarchi | 7+              | 3           |
-| Hastarii | 8+              | 3           |
-| Contarii | 10+             | 4           |
-| Lance    | 11+             | 4           |
-| Jezail   | 13+             | 5           |
-| Fusil    | 15+             | 6           |
-
-Each regiment has a station limit. You may only be a member of a single regiment at a time. You are a member of a regiment until you are dismissed - either by exceeding the station limit, through cowardice on assignment, or by sustaining a grievous injury.
-
-\pagebreak
-
-### Regiments
-
-#### The Dimarchi
-
-- Maximum station: S3
-- Monthly income: 3c
-- Monthly status: +2s
-- Enlist target: 7+
-- Deploys on: 6+
-
-#### Hastarii of the Eminent House
-
-- Maximum station: S3
-- Monthly income: 2c
-- Monthly status: +4s
-- Enlist target: 8+
-- Deploys on: 6+
-
-#### The Bacellae of Irregular Contarii
-
-- Maximum station: S4
-- Monthly income: 4c
-- Monthly status: +2s
-- Enlist target: 10+
-- Deploys on: 7+
-
-#### Illustrious Uhlans of the 7th Lance
-
-- Maximum station: S4
-- Monthly income: 3c
-- Monthly status: +5s
-- Enlist target: 11+
-- Deploys on: 8+
-
-#### Their Sublime Presence's Divine Sisterhood of Jezail
-
-- Maximum station: S5
-- Monthly income: 6c
-- Monthly status: +6s
-- Enlist target: 13+
-- Deploys on: 8+
-
-#### Their August Judgment's Most Exalted Battery of Fusiliers
-
-- Maximum station: S6
-- Monthly income: 5c
-- Monthly status: +8s
-- Enlist target: 15+
-- Deploys on: 9+
-
-\pagebreak
-
 ## Spying
 
 _Spying is available to characters from S2 to S8._
+_Requirements: none_
+_Benefits: gain favors from any character_
 
-Spying may be used to gain favors from characters of any station, at the risk of gaining an enemy as well.
+**Spying** is used to gain favors from characters of any station, at the risk of gaining an enemy as well.
 
-Roll 1d6. If the result is 4+, you gain a permanent blackmail favor.
+#### Procedure
 
-Determine difference in station by subtracting the targets station from your own. Roll a second 1d6 and add the discovery bonus from the table below based on the difference in station. If the result is 3-, the target has discovered the attempt, add them to the enemies list, or increase the hostility of an existing enemy by one.
+1. Spy on a character
+2. Avoid discovery
+
+### Spy on a character
+
+Choose any character and throw 1d6. If the result is 4+, you gain a permanent blackmail favor from this character.
+
+### Avoid discovery
+
+Determine difference in station by subtracting the target's station from your own. Roll a second 1d6 and add the discovery bonus from the table below based on the difference in station. If the result is 3-, the target has discovered the attempt. Add them to the enemies list, or increase the hostility of an existing enemy by one.
 
 | Station Difference | Discovery Bonus |
 | :----------------- | --------------- |
