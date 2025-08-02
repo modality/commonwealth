@@ -651,28 +651,48 @@ Trusts shed to the market are dissolved. The player receives the usual amount as
 
 At the height of summer, the weak rays of the dying sun induce a slight thaw, allowing the Commonwealth's armies to pursue war against its megatherian enemies. Following the third month of the Social Season, a new Campaign Season begins.
 
-Character who are not members of a regiment will determine their actions at home, affecting the outlook of the war.
+Each military regiment has a chance of being deployed. Character who are not deployed with a regiment will determine their actions at home, affecting the outlook of the war.
 
-Each military regiment has a chance of being deployed. If a regiment is deployed, determine its assignment. Then each character in the regiment determines their personal outcome based on the assignment.
+Characters in deployed regiments will determine their personal outcome based on the regiment's assignment.
 
 Finally, depending on the result of each combatant's personal outcome, the overall campaign result is determined.
 
 #### Procedure
 
 1. NPCs join the war effort
-2. Civilian activities
-3. Campaign outlook
-4. Deployment and assignment
-5. Personal outcomes
-6. Campaign outcome
+2. Deployment
+3. Civilian activities
+4. Campaign outlook
+5. Assignment
+6. Personal outcomes
+7. Campaign outcome
 
 ## NPCs join the war effort
 
-Two NPCs, determined randomly, join the war effort.
+Two NPCs, determined randomly, will join the war effort.
+
+## Deployment
+
+If a character holds the title of Supreme Commander of the Armies of the Commonwealth, they may choose which regiments are deployed and their assignments.
+
+If no character holds this title, a player may spend F7 to force or halt deployment of a specific regiment, or to choose its assignment.
+
+To determine deployment, throw 2d6 for each regiment and compare it to the deployment target.
+
+| Regiment | Deploys on |
+| :------- | ---------- |
+| Fusil    | 9+         |
+| Jezail   | 8+         |
+| Lance    | 8+         |
+| Contarii | 7+         |
+| Hastarii | 6+         |
+| Dimarchi | 6+         |
+
+\pagebreak
 
 ## Civilian activities
 
-All player characters who are not members of a regiment must decide their activities during the war.
+All player characters who are not deployed with a regiment are deemed civilians, and must decide their activities during the war.
 
 ### Appropriation
 
@@ -686,17 +706,17 @@ Arms dealing is a pro-war activity.
 
 The character invests in the arms trade. They may immediately form any number of trusts using their wealth. They then choose any number of their trusts to commit to the war effort.
 
-Arms dealers will receive chrisos based on how many regiments are deployed. Their committed trusts have a chance of dissolution depending on whether the campaign results in victory or defeat.
+Arms dealers will receive dividends based on the success of the war. A victory results in a large payout, while defeat will necessitate an additional investment in insolvent trusts.
 
 ### Conscription
 
 Conscription is a pro-war activity.
 
-The character helps to drive recruitment of warm bodies for the war effort, possibly placing their enemies in harm's way. The recruiter may choose up to three characters and draft them into the war.
-
-Player characters chosen must not be members of a regiment. Players are drafted into the Contarii, regardless of station, and must determine their personal outcome if the regiment is deployed. At the end of the Campaign Season, if the conscript exceeds the station requirement, they are discharged. Conscripted players still receive the benefit of their civilian activity.
+The character helps to drive recruitment of warm bodies for the war effort, possibly placing their enemies in harm's way. The recruiter may choose up to three NPCs or civilians and draft them into the war.
 
 If an NPC is chosen, increase their Hatred with the player character by 1. They are added to the pool of NPCs in the war effort.
+
+Civilian characters may be drafted into any deployed regiment, regardless of station. At the end of the Campaign Season, if the conscript exceeds the station requirement, they will be discharged. Otherwise, they remain a member of the regiment. Conscripted players still receive the benefit of their civilian activity.
 
 ### Debauchery
 
@@ -716,13 +736,15 @@ Surveillance is a pro-war activity.
 
 The character gathers intelligence to ensure the internal security of the Commonwealth. Gain a permanent blackmail favor from everyone engaging in Looting, Appropriation and Debauchery. Gain 1 blackmail favor from any NPC not in the war effort.
 
+\pagebreak
+
 ## Campaign outlook
 
 Determine the outlook of the war based on the actions of civilians. Civilians are either pro-war (Arms Dealing, Conscription, and Surveillance) or anti-war (Appropriation, Debauchery, and Looting).
 
 #### Excellent
 
-If all civilians are pro-war, the outlook is Excellent. Combatants in the war gain +2 to their Survival throw.
+If the number of civilians who are pro-war is at least double the anti-war civilians, the outlook is Excellent. Combatants in the war gain +2 to their Survival throw.
 
 #### Good
 
@@ -734,28 +756,22 @@ If the number anti-war civilians meets or exceeds pro-war civilians, the outlook
 
 #### Terrible
 
-If all civilians are anti-war, the outlook is Terrible. Combatants in the war suffer -2 to their Survival throw.
+If the number of civilians who are anti-war is at least double the pro-war civilians, the outlook is Terrible. Combatants in the war suffer -2 to their Survival throw.
 
-\pagebreak
+## Assignment
 
-## Deployment and assignment
+Before regiments are given their assignments, players characters must determine which regiment they are ultimately deploying with. If they are associated with multiple deployed regiments, via title or enlistment, they must choose one of them.
 
-If a character holds the title of Supreme Commander of the Armies of the Commonwealth, they may choose which regiments are deployed and their assignments.
+When a character is deployed with a regiment they lose enlisted status in all other regiments, regardless of whether or not those regiments are deployed. They lose the regimental titles for other regiments only if the regiment is deployed.
 
-If no character holds this title, a player may spend F7 to force or halt deployment of a specific regiment, or to choose its assignment.
+> **Example**
+> Ultran is enlisted in the Hastarii, and holds the titles of Chief of Dimarchi and Hetman of Contarii.
+>
+> The Dimarchi and Jezail are deployed. Hastur, a civilian hoping to tempt Ultran into an early grave, recruits Ultran into the Jezail with the Conscription action.
+>
+> Ultran must choose to deploy with the lowly Dimarchi or prestigious Jezail. They choose the Jezail, losing enlistment status in the Hastarii and the Chief of the Dimarchi title. They do not lose the Hetman of Contarii title since the Contarii were not deployed.
 
-Otherwise, determine the deployment and assignment randomly. To determine deployment, throw 2d6 for each regiment and compare it to the deployment target.
-
-| Regiment | Deploys on |
-| :------- | ---------- |
-| Fusil    | 9+         |
-| Jezail   | 8+         |
-| Lance    | 8+         |
-| Contarii | 7+         |
-| Hastarii | 6+         |
-| Dimarchi | 6+         |
-
-If a character is a member of a regiment which is deployed, throw 1d6 for its assignment.
+After everyone has settled into their regiment, throw 1d6 on the following table for each deployed regiment to determine its assignment.
 
 | 1d6 | Fusil    | Jezail   | Lance  | Contarii     | Hastarii     | Dimarchi     |
 | :-- | -------- | -------- | ------ | ------------ | ------------ | ------------ |
@@ -765,22 +781,6 @@ If a character is a member of a regiment which is deployed, throw 1d6 for its as
 | 4   | Siege    | Raid     | Battle | Battle       | Pacification | Patrol       |
 | 5   | Siege    | Raid     | Raid   | Battle       | Battle       | Patrol       |
 | 6   | Siege    | Siege    | Raid   | Raid         | Battle       | Pacification |
-
-### Arms dealing dividend
-
-Civilians engaged in Arms Dealing now collect a payout per trust based on the number of regiments deployed. If the amount is negative, they must spend that amount or dissolve the trust.
-
-| Regiments | Payout per Trust |
-| :-------- | ---------------- |
-| 0         | -10c             |
-| 1         | -5c              |
-| 2         | 0c               |
-| 3         | 10c              |
-| 4         | 20c              |
-| 5         | 30c              |
-| 6         | 40c              |
-
-_NOTE: 81% of deployments result in 2 to 4 regiments being deployed. 11.5% of deployments result in 5 or 6 regiments being deployed. 7.5% of deployments result in 0 or 1 regiments being deployed._
 
 \pagebreak
 
@@ -868,9 +868,9 @@ If the number of dead and dismembered player characters meets or exceeds the num
 
 ### Victory and defeat
 
-For those characters who are alive, including those suffering dismemberment, count the number of promotions and decorations. If the number exceeds the number of characters living, the war is considered a Victory. If the war additionally had High Casualties, the result is Total Victory.
+For those characters who are alive, including those suffering dismemberment, count the number of promotions and decorations. If the number meets or exceeds the number of characters living, the war is considered a Victory. If the war additionally had High Casualties, the result is Total Victory.
 
-If the number of promotions or decorations is less than or equal to the number living, the war is a Defeat. If the war additionally had Low Casualties, the result is Crushing Defeat.
+If the number of promotions or decorations is less than the number of characters living, the war is a Defeat. If the war additionally had Low Casualties, the result is Crushing Defeat.
 
 If no player characters participated in the war, throw 1d6 and add the survival bonus based on the war's outlook to determine the result.
 
@@ -883,26 +883,28 @@ If no player characters participated in the war, throw 1d6 and add the survival 
 
 ### Crushing Defeat
 
-- Civilians who engaged in Conscription and Security lose 1 Station.
-- Civilians who engaged in Arms Dealing dissolve all committed Trusts.
+- Civilians who engaged in Conscription and Surveillance lose 1 Station.
+- Trusts committed to Arms Dealing crash in value. Each trust must be made whole by an investment of chrisos equal to the station of its owner or be dissolved.
 - Two NPCs in the war effort die, and their holdings are moved to the market.
 - Surviving NPCs gain 1 Hatred for all civilians.
 
 ### Defeat
 
-- Civilians who engaged in Arms Dealing dissolve half their committed Trusts (rounded up).
+- Trusts committed to Arms Dealing become insolvent. Each trust must be made whole by an investment of 1c or be dissolved.
 - One NPC in the war dies, their holdings are moved to the market
 - Surviving NPCs gain 1 Hatred for all pro-war characters.
 
 ### Victory
 
 - Incomes are doubled for all characters in the next month.
+- Arms Dealers gain a dividend of 10c for each trust committed to the war effort.
 - Surviving NPCs gain 1 Hatred for all anti-war characters.
 - Remove 1 holding from the market as wealthy NPCs return home and buy property.
 
 ### Total Victory
 
 - Incomes are doubled for all players for the next three months.
+- Arms Dealers gain a dividend of 30c for each trust committed to the war effort.
 - Surviving NPCs gain 1 Hatred for all anti-war characters.
 - The market is cleared as wealthy NPCs return home and buy property.
 
