@@ -8,7 +8,7 @@ papersize: letter
 \newpage
 
 _Commonwealth_ was created by Michael Hansen.
-Many thanks to ICBMoose and Brendan McLeod for playtesting and feedback.
+Many thanks to ICBMoose, Brendan McLeod, Nic Tringali, and Danni for playtesting and feedback.
 
 _Commonwealth_ draws from _En Garde!_ by Frank Chadwick and Darryl Hany, _Traveller_ by Marc Miller, _The Book of the New Sun_ by Gene Wolfe, and the _Lone Wolf and Cub_ films.
 
@@ -20,9 +20,7 @@ _Commonwealth_ draws from _En Garde!_ by Frank Chadwick and Darryl Hany, _Travel
 
 # Commonwealth
 
-Commonwealth is a simulation and resource management game depicting social climbers in a dying world. The object of this game is to tell an interesting story of power and intrigue.
-
-To play this game you will need:
+_Commonwealth_ is a simulation and resource management game depicting social climbers in a dying world. To play this game you will need:
 
 - Paper and pencils
 - Three six-sided dice
@@ -30,6 +28,14 @@ To play this game you will need:
 Index cards can help to track titles and holdings which frequently change hands. Counters or cubes in different colors can help to track chrisos and status.
 
 These rules assume basic knowledge of tabletop roleplaying games and dice notation.
+
+## How and why to play
+
+_Commonwealth_ is built to tell an interesting story of power and intrigue. No one player takes the role of game master or referee in this game. Instead, the story unfolds as you interpret throws of the dice.
+
+There are plenty of opportunities for conflict between players in this game. But it is easy enough to make enemies among the contingent of non-player characters. You will find that you have an easier time in low stations if you align yourself with the other players.
+
+There is no end goal, but you may decide on one such as "the first character to reach S9" or "the first character to buy an H10 palace." As you will see, these goals are outside what the game can produce on its own. However, there is no reason you cannot interpret the rules just as you read the results of the dice.
 
 ## What is best in life?
 
@@ -41,13 +47,11 @@ This is a number from 1 to 8 that measures your place in society - 1 represents 
 
 ### Status
 
-Status is an elusive resource which is built up every month as you visit exclusive pleasure houses, gamble vast sums of money, court out-of-your-league paramours, and fight in deadly duels and battles. You must accrue a minimum amount of status each month or your station will decline.
+Status is an elusive resource which is built up every month as you visit exclusive pleasure houses, gamble vast sums of money, court out-of-your-league paramours, and fight in deadly duels and battles. You must accrue a minimum amount of status each month or your station will decline. Status resets at the end of every month.
 
 ### Wealth
 
-Characters leverage their wealth to gain status and station, which they can in turn use to accumulate more wealth.
-
-Chrisos, gold coins stamped with the profile of the Autarch, are the main unit of currency in this game. Holdings are property - land, businesses, and trusts. Trusts are financial instruments - chrisos which have been converted into holdings.
+Characters leverage their wealth to gain status and station, which they can in turn use to accumulate more wealth. **Chrisos**, gold coins stamped with the profile of the Autarch, are the main unit of currency in this game. **Holdings** are property - land, businesses, and trusts. **Trusts** are financial instruments - chrisos which have been converted into holdings.
 
 ### Favors
 
@@ -59,13 +63,20 @@ Ambition attracts enemies. They want what you have, and want to prevent you from
 
 \pagebreak
 
-## Sex and romance in Commonwealth
+## Game setup
 
-Commonwealth depicts a world where, much like ours, sex and romance are heavily policed and often transactional. These systems are not held up as an ideal, they are meant to model characters who see romance as a means to accrue wealth and status.
+To set up a game, generate characters and holdings according to **Characters and the World**.
 
-Throughout this game, you will find that you are telling yourself stories that explain what happened following a throw of the dice. You are invited to interpret what the courtship rules mean, and what world they depict - whether romance is heavy, soap opera melodrama or ice cold and for appearances only. Does a failed courtship roll mean that you failed to impress your companion, or does it mean that you could not find a moment alone, away from prying eyes? You are also free to add and subtract rules to suit your taste, for example: penalizing or prohibiting multiple attempts at courting the same companion after a failed attempt.
+1. Create player characters and their holdings.
+2. Create enemies for players who have them.
+3. Create six neutral characters as possible companions.
+4. Generate three random holdings for the Holdings Market.
+5. Create and shuffle the civil servant deck.
+   - This is a set of 6 index cards with the civil servant titles: Vizier, Cerberus, Escheator, Dragoman, Claviger, and Hogreeve.
+   - Instead of a deck, you can write each name on a slip of paper and draw them from a coffee mug.
 
-Physical attraction, gender presentation and gender roles are intentionally left open for players to decide - decide them. You may designate certain pairings as forbidden, creating enemies and levying appropriate penalties to status if discovered. Or you may stick with the default where any character is capable of courting any other character without consequences.
+This online aid can speed along the process of generating characters and holdings:
+https://modality.github.io/commonwealth/
 
 ## Terms and abbreviations
 
@@ -80,8 +91,16 @@ $tabularray columns=1,7
 | 5c, 10c  | Wealth in chrisos, i.e. "5 chrisos" and "10 chrisos"                                                |
 | H2, H7   | Holdings of a certain size, i.e "size 2 holding" and "size 7 holding"                               |
 | F2, F8   | Favors of a certain station, i.e. "station 2 favor" and "station 8 favor"                           |
-| Round    | A month in game time, represented by an entire sequence of the Income, Intrigue, and Station phases |
+| Month    | A month in game time, represented by an entire sequence of the Income, Intrigue, and Station phases |
 | Turn     | A week, represented in the Intrigue phase by all players taking an action                           |
+
+## Sex and romance in Commonwealth
+
+Commonwealth depicts a world where, much like ours, sex and romance are heavily policed and often transactional. These systems are not held up as an ideal, they are meant to model characters who see romance as a means to accrue wealth and status.
+
+Throughout this game, you will find that you are telling yourself stories that explain what happened following a throw of the dice. You are invited to interpret what the courtship rules mean, and what world they depict - whether romance is heavy, soap opera melodrama or ice cold and for appearances only. Does a failed courtship roll mean that you failed to impress your companion, or does it mean that you could not find a moment alone, away from prying eyes? You are also free to add and subtract rules to suit your taste, for example: penalizing or prohibiting multiple attempts at courting the same companion after a failed attempt.
+
+Physical attraction, gender presentation and gender roles are intentionally left open for players to decide - decide them. You may designate certain pairings as forbidden, creating enemies and levying appropriate penalties to status if discovered. Or you may stick with the default where any character is capable of courting any other character without consequences.
 
 \pagebreak
 
@@ -169,13 +188,9 @@ The total size of all holdings controlled by a character must meet a certain thr
 
 To create holdings:
 
-1. Determine size
-2. Determine type
+1. Determine type
+2. Determine size
 3. Roll for special traits
-
-### Size
-
-To determine the size of a holding, roll 1d6+1 twice and take the lower of the two results.
 
 ### Type
 
@@ -191,7 +206,7 @@ To determine the holding type, roll 3d6.
 | 14-15 | Mine         |
 | 16-18 | Fortress     |
 
-If the type is "trust," ignore the size rolled in step 1 - it is replaced by your character's station. Trusts do not have special traits. If you're generating a random holding for the Holdings market, ignore the "trust" type and use "land" instead.
+If the type is "trust," the size is your character's station. Trusts do not have special traits. If you're generating a random holding for the Holdings market, ignore the "trust" type and use "land" instead.
 
 These holding types have the following properties.
 
@@ -200,6 +215,10 @@ These holding types have the following properties.
 **Garden** - Grants +1s each month.
 **Library** - Grants a monthly favor equal to its size.
 **Mine** - Grants +1c income each month.
+
+### Size
+
+To determine the size of a holding, roll 1d6+1 twice and take the lower of the two results.
 
 \pagebreak
 
@@ -221,7 +240,7 @@ Determine if the holding has any special traits. Roll 1d6 twice on the following
 **Popular** - Grants a monthly favor equal to its size.
 
 > **Example**
-> Ultran's player rolls a 3 and a 7 for size, taking the 3. They roll a 7 for the type - the holding is a garden. For special traits they roll 2 and 3. The garden is both prestigious and popular!
+> Ultran's player rolls a 7 for the type - the holding is a garden. They roll a 3 and a 7 for size, taking the 3. For special traits they roll 2 and 3. The garden is both prestigious and popular!
 >
 > Ultran's player notes the holding and its properties on the character sheet:
 > "Garden, prestigious, popular - H3, +2s, F3"
@@ -310,32 +329,22 @@ Each of the civilian positions entitles the bearer to make decisions during the 
 
 With the exception of Supreme Commander, a military title entails membership in the regiment. Check for deployment during the Campaign Season. Restrictions are somewhat relaxed and there is no maximum station constraint for the leader of a regiment.
 
-The leader is deployed with the regiment. If a character holds titles for one or more regiments which are being deployed, they must lose all but one of their regimental titles.
+The leader is deployed with the regiment. If a character would be deployed with multiple regiments, they choose which regiment to deploy with, but lose titles and membership from the other regiments.
 
-A character with a military title cannot join another regiment with the Enlisting action, and a character in a regiment cannot take a military title except the leadership title for that regiment.
+> **Example**
+> Ultran is a member of the Contarii, and astonishingly carries the titles of Centurion of the Hastarii, Chief of the Dimarchi, and Hipparch of the Uhlans.
+>
+> The Contarii, Hastarii, and Uhlans are being deployed. Ultran chooses to deploy with the Uhlans, losing the Centurion title and membership in the Contarii. Ultran keeps the Hipparch title, and additionally keeps the title of Chief since the Dimarchi were not deployed.
+
+A character with a military title cannot join regiments with the Enlisting action.
 
 If a character loses a military title, they are considered honorably discharged and may rejoin it. If a character is drummed out of the regiment for cowardice, they additionally lose the title. They may not rejoin the regiment by Enlisting, but they may rejoin by retaking the title.
 
 \pagebreak
 
-# The Game
+# Social Season
 
-## Preparation
-
-To set up a game, generate characters and holdings according to **Characters and the World**.
-
-1. Create player characters and their holdings.
-2. Create enemies for players who have them.
-3. Create six neutral characters as possible companions.
-4. Generate three random holdings for the Holdings Market.
-5. Create and shuffle the civil servant deck.
-   - This is a set of 6 index cards with the civil servant titles: Vizier, Cerberus, Escheator, Dragoman, Claviger, and Hogreeve.
-   - Instead of a deck, you can write each name on a slip of paper and draw them from a coffee mug.
-
-This online aid can speed along the process of generating characters and holdings:
-https://modality.github.io/commonwealth/
-
-\pagebreak
+The Social Season takes place during the three months of the year when the climate is favorable for parties. Each month is divided into three phases: Income, Intrigue, and Station. Following the Social Season, the Campaign Season begins.
 
 ## Income Phase
 
@@ -344,6 +353,7 @@ In the Income Phase, two steps are resolved for every player.
 1. Collect income
 2. Note favors
 3. Choose household
+4. Introduce new NPCs
 
 | Station | Min. Holdings | Max. Holdings |
 | :------ | ------------- | ------------- |
@@ -377,6 +387,10 @@ Note all monthly favors received from holdings, titles, and companions.
 
 You may designate one of your holdings as your new household. It will grant income in the next Income Phase.
 
+### Introduce new NPCs
+
+If necessary, generate new NPCs until there are at least as many NPCs as players.
+
 \pagebreak
 
 ## Intrigue Phase
@@ -387,17 +401,18 @@ Each turn is then resolved one at a time. Each player's actions are resolved sim
 
 The actions a character may write depend on their station.
 
-| Action     | S1  | S2  | S3  | S4  | S5  | S6  | S7  | S8  |
-| :--------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Carousing  | o   | o   | o   | o   | o   | o   |     |     |
-| Courtship† | o   | o   | o   | o   | o   | o   | o   | o   |
-| Enlisting  | o   | o   | o   | o   | o   | o   |     |     |
-| Finance    | o   | o   | o   | o   | o   | o   | o   | o   |
-| Influence  |     | o   | o   | o   | o   | o   | o   | o   |
-| Spying     |     | o   | o   | o   | o   | o   | o   | o   |
-| Fetes††    |     |     | o   | o   | o   | o   | o   | o   |
-| Militias   |     |     | o   | o   | o   | o   |     |     |
-| Monomachy  |     |     | o   | o   | o   | o   | o   |     |
+| Action        | S1  | S2  | S3  | S4  | S5  | S6  | S7  | S8  |
+| :------------ | --- | --- | --- | --- | --- | --- | --- | --- |
+| Carousing     | o   | o   | o   | o   | o   | o   |     |     |
+| Courtship†    | o   | o   | o   | o   | o   | o   | o   | o   |
+| Enlisting     | o   | o   | o   | o   | o   | o   |     |     |
+| Finance       | o   | o   | o   | o   | o   | o   | o   | o   |
+| This and That | o   | o   | o   | o   |     |     |     |     |
+| Influence     |     | o   | o   | o   | o   | o   | o   | o   |
+| Spying        |     | o   | o   | o   | o   | o   | o   | o   |
+| Militias      |     |     | o   | o   | o   | o   |     |     |
+| Monomachy     |     |     | o   | o   | o   | o   | o   |     |
+| Fetes††       |     |     |     |     | o   | o   | o   | o   |
 
 † A player must be engaged to write the Courtship action.
 †† Characters of any station may attend fetes, if invited.
@@ -406,7 +421,7 @@ The actions a character may write depend on their station.
 
 In order to maintain your station, you must gain status points equal to twice your station. To be promoted, you must gain status points equal to four times the next higher station.
 
-An S1 character needs 2 status to maintain their station and 8 status to be promoted to S2. The best way to gain status is to see and be seen while **Carousing** at pleasure houses. To avoid a status penalty from lack of companionship, visit Orchid House at least once per round. If you don't have enough chrisos for multiple visits and courting attempts, you may consider **Enlisting** early - this guarantees status and income each round.
+An S1 character needs 2 status to maintain their station and 8 status to be promoted to S2. The best way to gain status is to see and be seen while **Carousing** at pleasure houses. To avoid a status penalty from lack of companionship, visit Orchid House at least once per month. If you don't have enough chrisos for multiple pleasure house visits and courting attempts, you might occupy yourself with **This and That** or consider **Enlisting** in a regiment - membership in a regiment guarantees status and income each month.
 
 S1 characters are unlikely to be able to afford holdings from the market, but can create trusts cheaply with the **Finance** action - these holdings grow along with their station and may generate income.
 
@@ -432,12 +447,13 @@ $tabularray columns=2,2,8
 | Militias       | Chrisos                               | Raise vigilante groups and steal holdings from other characters                                                           |
 | Monomachy      | Fighting skill, grounds for monomachy | Duel characters, take their holdings, and gain status and fighting skill, but risk your life                              |
 | Spying         |                                       | Seek favors from any character, but risk making enemies                                                                   |
+| This and That  |                                       | Gain a small amount of chrisos                                                                                            |
 
 \pagebreak
 
 ## Station Phase
 
-The Station Phase sums up the the round. Characters are buffeted by the events of the external world, and ultimately determine whether they have accumulated enough status to maintain their station or be promoted.
+The Station Phase sums up the the month. Characters are buffeted by the events of the external world, and ultimately determine whether they have accumulated enough status to maintain their station or be promoted.
 
 1. Actions of civil servants
 2. Actions of enemies
@@ -466,11 +482,11 @@ Throw 1d6 for group A and group B. If any character holds one of these titles, t
 | 5   | Claviger          | Centurion |
 | 6   | Hogreeve          | Chief     |
 
-A player-vizier may instead choose from each list. With a non-player character as the vizier, a dismissal or appointment may be invalidated with an F8. Following dismissals and appointments, the vizier may be dismissed with an F8.
+A player-vizier may instead choose from each list. A dismissal or appointment may be invalidated by any player by spending an F8. Following dismissals and appointments, the vizier may be dismissed by spending an F8.
 
 #### Cerberus of the Polychrome Vault
 
-The cerberus is responsible for monetary policy in the commonwealth which affects the performance of trusts. Roll 1d6 to see the consequences of their policy.
+The cerberus is responsible for monetary policy in the Commonwealth which affects the performance of trusts. Roll 1d6 to see the consequences of their policy.
 
 | 1d6 | Performance of Trusts                                                                 |
 | :-- | ------------------------------------------------------------------------------------- |
@@ -479,27 +495,27 @@ The cerberus is responsible for monetary policy in the commonwealth which affect
 | 3-4 | Break even                                                                            |
 | 5-6 | Boom - Gain funds equal to station for each trust you hold.                           |
 
-A player-cerberus may manipulate finances to benefit a certain character, granting a result as if the die roll were two higher. This may be achieved with a non-player cerberus by spending an F7 or higher.
+A player-cerberus may manipulate finances to benefit a certain character, granting a result as if the die roll were two higher. This benefit may be achieved by any player by spending an F7 or higher.
 
 \pagebreak
 
 #### Escheator of the Northern Reach
 
-The escheator ensures that property from dead characters is quickly and efficiently redistributed. Roll 1d6 to see what happens to the holdings market.
+The escheator ensures that the property of the dead is quickly and efficiently redistributed. Roll 1d6 to see what happens to the holdings market.
 
 | 1d6 | Holdings Market                                                     |
 | :-- | ------------------------------------------------------------------- |
 | 1   | Dead - Add no holdings and remove an additional holding this month. |
 | 2   | Thin - Add no holdings this month.                                  |
-| 3-4 | Neutral - No change.                                                |
-| 5   | Hot - Add an additional holding this month.                         |
+| 3   | Neutral - As normal - add one and remove one.                       |
+| 4-5 | Hot - Add an additional holding this month.                         |
 | 6   | Boom - Add two additional holdings this month.                      |
 
-When drawing a holding to place into the market, a player-escheator may choose to immediately pay twice its size in chrisos to obtain it instead of the normal amount. This may be achieved by a non-player escheator by spending an F6 or higher.
+When a holding is added to the market, from any source, a player-escheator may choose to immediately pay twice its size in chrisos to obtain it instead of the normal amount. This benefit may be achieved by any player by spending an F6 or higher.
 
 #### Dragoman of the Sublime Gate
 
-The dragoman determines whether the commonwealth's roads are open or closed. Roll 1d6 to see what the policy is.
+The dragoman determines whether the Commonwealth's roads are open or closed. Roll 1d6 to see what the policy is.
 
 | 1d6 | Roads                                                                                             |
 | :-- | ------------------------------------------------------------------------------------------------- |
@@ -510,7 +526,7 @@ The dragoman determines whether the commonwealth's roads are open or closed. Rol
 
 The policy remains in effect until the next time the dragoman is drawn. These rules are enforced by the dimarchi, who are known to be self-dealing.
 
-A player-dragoman may choose from the list instead. This may be achieved with a non-player dragoman by spending an F5 or higher.
+A player-dragoman may choose from the list instead. When a non-player character is dragoman, this power may be used by any player by spending an F5 or higher.
 
 #### Claviger of the Hedonic Quarter
 
@@ -525,7 +541,7 @@ The claviger has determined that a certain pleasure house has failed to remit a 
 | 5   | The Sixth House     |
 | 6   | Dome of Delectation |
 
-A player--claviger may choose from the list instead of rolling. This may be achieved with a non-player claviger by spending an F4 or higher.
+A player-claviger may choose from the list instead of rolling. When a non-player character is claviger, this power may be used by any player by spending an F4 or higher.
 
 #### Hogreeve of the Pampas
 
@@ -533,37 +549,37 @@ The hogreeve ensures that the rules of vendetta are closely followed, an outgrow
 
 The hogreeve calls for Settlement. Characters must engage in a duel with all of their enemies, in any order they desire. Any character suffering dismemberment is exempt from subsequent duels. Following the Settlement, all grounds for monomachy are nullified.
 
-A player-hogreeve may take issue with any character's standing for monomachy, vetoing duels. This may be achieved with a non-player hogreeve by spending an F3 or higher.
+A player-hogreeve may take issue with any character's standing for monomachy, vetoing duels. When a non-player character is hogreeve, this power may be used by any player by spending an F3 or higher.
 
 \pagebreak
 
 ### Actions of enemies
 
-If the Hogreeve of the Pampas has been drawn, your enemies are satisfied and do not lash out this round. No new enemies are made this round.
+If the Hogreeve of the Pampas has been drawn, your enemies are satisfied and do not lash out this month. No new enemies are made this month.
 
 Otherwise, throw 2d6 for each enemy and consult the following table.
 
 | 2d6 | Enemy Action                                                                              |
 | :-- | ----------------------------------------------------------------------------------------- |
-| 2   | Treachery - If the enemy S3 or higher, they duel your companion if you have one.          |
+| 2   | Treachery - If the enemy is S3 or higher, they duel your companion if you have one.       |
 | 3   | Lechery - Your companion gets Amor -1 with you an Amor +1 with the enemy.                 |
 | 4   | Self-aggrandizement - The enemy increases a level in Station.                             |
-| 5   | Vile Slander - You lose status this round equal to your enemy's Station.                  |
-| 6-8 | Venomous Correspondence - Your enemy send you nasty and insulting letters.                |
+| 5   | Vile Slander - You lose status this month equal to your enemy's Station.                  |
+| 6-8 | Venomous Correspondence - Your enemy sends you nasty and insulting letters.               |
 | 9   | Swindling - The enemy has stolen an amount of chrisos equal to their station.             |
 | 10  | Augmentation - The enemy has increased their Fighting Skill by 1.                         |
-| 11  | Usurpation - The enemy steals a title you hold provided you did not claim it this round.  |
+| 11  | Usurpation - The enemy steals a title you hold provided you did not claim it this month.  |
 | 12  | Annexation - If the enemy is S3 or higher, their militias steal a holding of your choice. |
 
 All actions besides Self-aggrandizement, Venemous Correspondence, and Augmentation are grounds for monomachy.
 
 #### New friends
 
-Player characters without any enemies should throw 1d6. On a 5+, their actions during the intrigue round have offended a random non-player character, increasing their Hatred by +1.
+Player characters without any enemies should throw 1d6. On a 5+, their actions during the intrigue phase have offended a random non-player character, increasing their Hatred by +1.
 
 ### Performance of trusts
 
-If the Cerberus of the Polychrome Vault has been drawn, follow their instructions to determine how trusts perform. Player characters must spend chrisos to stabilize insolvent trusts if they are able. If trusts were successful this round, collect income from them.
+If the Cerberus of the Polychrome Vault has been drawn, follow their instructions to determine how trusts perform. Player characters must spend chrisos to stabilize insolvent trusts if they are able. If trusts were successful this month, collect income from them.
 
 If the Cerberus was not drawn, players gain 1c from each of their trusts.
 
@@ -605,17 +621,17 @@ Each title grants status.
 
 #### Lack of companionship
 
-Subtract -2s if you had no companionship this round. This is cumulative - the second round without companionship subtracts -4s, the third round -6s, and so on.
+Subtract -2s if you had no companionship this month. This is cumulative - the second month without companionship subtracts -4s, the third month -6s, and so on.
 
 ### Promotion and demotion
 
 Player characters who are deployed with a regiment are exempt from status requirements, and cannot be promoted or demoted.
 
-If the sum of your holdings is less than the minimum holdings for your station, your station decreases by one.
+If the sum of the size of your holdings is less than the minimum holdings for your station, your station decreases by one.
 
 If you meet the minimum holdings threshold, but you have failed to gain status points equal to twice your station, your station decreases by one.
 
-If a character has achieved status equal to four times the next higher level of station, they are raised to that level of station. This may put them below the minimum holdings threshold for their new station, affecting their income - they have one round to rectify the situation. Good luck!
+If a character has achieved status equal to four times the next higher level of station, they are raised to that level of station. This may put them below the minimum holdings threshold for their new station, affecting their income - they have one month to rectify the situation. Good luck!
 
 ### Update the holdings market
 
@@ -625,27 +641,110 @@ If the Escheator of the Northern Reach has been drawn, follow their instructions
 
 At this time, players with holdings which exceed the maximum amount for their station must return holdings to the market until they fall below the maximum amount. They receive chrisos equal to the size of holdings returned this way.
 
+#### Shedding trusts
+
+Trusts shed to the market are dissolved. The player receives the usual amount as in the Finance action - four times your station in chrisos.
+
 \pagebreak
 
-## Campaign Season
+# Campaign Season
 
-After every third round, a new campaign season begins. If no characters are in a regiment, this phase is skipped.
+At the height of summer, the weak rays of the dying sun induce a slight thaw, allowing the Commonwealth's armies to pursue war against its megatherian enemies. Following the third month of the Social Season, a new Campaign Season begins.
 
-Each military regiment has a chance of being deployed for three months until the next campaign season. If a regiment is deployed, determine its assignment. Then each character in the regiment determines their personal outcome based on the assignment.
+Character who are not members of a regiment will determine their actions at home, affecting the outlook of the war.
 
-1. Deployment and assignment
-2. Survival
-3. Decoration
-4. Promotion
-5. Rewards
+Each military regiment has a chance of being deployed. If a regiment is deployed, determine its assignment. Then each character in the regiment determines their personal outcome based on the assignment.
 
-### Deployment and assignment
+Finally, depending on the result of each combatant's personal outcome, the overall campaign result is determined.
+
+#### Procedure
+
+1. NPCs join the war effort
+2. Civilian activities
+3. Campaign outlook
+4. Deployment and assignment
+5. Personal outcomes
+6. Campaign outcome
+
+## NPCs join the war effort
+
+Two NPCs, determined randomly, join the war effort.
+
+## Civilian activities
+
+All player characters who are not members of a regiment must decide their activities during the war.
+
+### Appropriation
+
+Appropriation is an anti-war activity.
+
+The character takes a position in the distribution and rationing of goods and uses it to divert scarce commodities to the black market for their own benefit. They immediately receive 30 chrisos.
+
+### Arms Dealing
+
+Arms dealing is a pro-war activity.
+
+The character invests in the arms trade. They may immediately form any number of trusts using their wealth. They then choose any number of their trusts to commit to the war effort.
+
+Arms dealers will receive chrisos based on how many regiments are deployed. Their committed trusts have a chance of dissolution depending on whether the campaign results in victory or defeat.
+
+### Conscription
+
+Conscription is a pro-war activity.
+
+The character helps to drive recruitment of warm bodies for the war effort, possibly placing their enemies in harm's way. The recruiter may choose up to three characters and draft them into the war.
+
+Player characters chosen must not be members of a regiment. Players are drafted into the Contarii, regardless of station, and must determine their personal outcome if the regiment is deployed. At the end of the Campaign Season, if the conscript exceeds the station requirement, they are discharged. Conscripted players still receive the benefit of their civilian activity.
+
+If an NPC is chosen, increase their Hatred with the player character by 1. They are added to the pool of NPCs in the war effort.
+
+### Debauchery
+
+Debauchery is an anti-war activity.
+
+The character ignores the war effort and engages in underground revelry. Their station is immediately increased by 1.
+
+### Looting
+
+Looting is an anti-war activity.
+
+The character takes the opportunity to reallocate the holdings of those in the war effort. They may take one holding from up to three players and NPCs in the war effort. Increase Hatred by 1 with each NPC looted.
+
+### Surveillance
+
+Surveillance is a pro-war activity.
+
+The character gathers intelligence to ensure the internal security of the Commonwealth. Gain a permanent blackmail favor from everyone engaging in Looting, Appropriation and Debauchery. Gain 1 blackmail favor from any NPC not in the war effort.
+
+## Campaign outlook
+
+Determine the outlook of the war based on the actions of civilians. Civilians are either pro-war (Arms Dealing, Conscription, and Surveillance) or anti-war (Appropriation, Debauchery, and Looting).
+
+#### Excellent
+
+If all civilians are pro-war, the outlook is Excellent. Combatants in the war gain +2 to their Survival throw.
+
+#### Good
+
+If the number of pro-war civilians exceeds anti-war civilians, the outlook is Good. Combatants in the war gain +1 to their Survival throw.
+
+#### Bad
+
+If the number anti-war civilians meets or exceeds pro-war civilians, the outlook is Bad. Combatants in the war suffer -1 to their Survival throw.
+
+#### Terrible
+
+If all civilians are anti-war, the outlook is Terrible. Combatants in the war suffer -2 to their Survival throw.
+
+\pagebreak
+
+## Deployment and assignment
 
 If a character holds the title of Supreme Commander of the Armies of the Commonwealth, they may choose which regiments are deployed and their assignments.
 
 If no character holds this title, a player may spend F7 to force or halt deployment of a specific regiment, or to choose its assignment.
 
-Otherwise, determine the deployment and assignment randomly. To determine deployment, throw 2d6 and compare it to the deployment target.
+Otherwise, determine the deployment and assignment randomly. To determine deployment, throw 2d6 for each regiment and compare it to the deployment target.
 
 | Regiment | Deploys on |
 | :------- | ---------- |
@@ -656,7 +755,7 @@ Otherwise, determine the deployment and assignment randomly. To determine deploy
 | Hastarii | 6+         |
 | Dimarchi | 6+         |
 
-If the regiment is deployed, throw 1d6 for its assignment.
+If a character is a member of a regiment which is deployed, throw 1d6 for its assignment.
 
 | 1d6 | Fusil    | Jezail   | Lance  | Contarii     | Hastarii     | Dimarchi     |
 | :-- | -------- | -------- | ------ | ------------ | ------------ | ------------ |
@@ -667,11 +766,25 @@ If the regiment is deployed, throw 1d6 for its assignment.
 | 5   | Siege    | Raid     | Raid   | Battle       | Battle       | Patrol       |
 | 6   | Siege    | Siege    | Raid   | Raid         | Battle       | Pacification |
 
-If a character is a member of a regiment which is deployed, they are away on assignment for the next three rounds. They collect income in the Income phase, though it may be affected if their holdings have been stolen out from under them. They are exempt from status and minimum holding requirements in the Station phase.
+### Arms dealing dividend
 
-After the next Campaign Season, if they are not deployed again, they return to normal play and can again take actions in the Intrigue Phase.
+Civilians engaged in Arms Dealing now collect a payout per trust based on the number of regiments deployed. If the amount is negative, they must spend that amount or dissolve the trust.
+
+| Regiments | Payout per Trust |
+| :-------- | ---------------- |
+| 0         | -10c             |
+| 1         | -5c              |
+| 2         | 0c               |
+| 3         | 10c              |
+| 4         | 20c              |
+| 5         | 30c              |
+| 6         | 40c              |
+
+_NOTE: 81% of deployments result in 2 to 4 regiments being deployed. 11.5% of deployments result in 5 or 6 regiments being deployed. 7.5% of deployments result in 0 or 1 regiments being deployed._
 
 \pagebreak
+
+## Personal outcomes
 
 Deployed characters use the following table to check for survival, decoration, promotion, and rewards. Each entry is a target number that must be met by throwing two dice and adding appropriate modifiers.
 
@@ -698,7 +811,7 @@ Conversely, a character may choose to act with cowardice before this roll and de
 
 If the character misses their survival roll by only 1 or 2, they have merely been dismembered. Use the dismemberment procedure to determine its exact nature. If they escape with their life, the character is awarded the **Order of the Rosa Litora** and may proceed to decoration, promotion, and rewards.
 
-After receiving their due, they are honorably discharged from their regiment. They may rejoin at a later time. Throw 1d6 to determine when they re-enter social life and begin writing actions for the Intrigue Phase: 1-2: after one round, 3-4 after two rounds, 5-6 after three rounds.
+After receiving their due, they are honorably discharged from their regiment. They may rejoin at a later time.
 
 ### Decoration
 
@@ -745,6 +858,56 @@ Chrisos, favors, and trusts are marked normally.
 
 \pagebreak
 
+## Campaign outcome
+
+The overall campaign result is based on the number of casualties and the number of decorations and promotions. This result will have serious effects on the next Intrigue Phase.
+
+### High and low casualties
+
+If the number of dead and dismembered player characters meets or exceeds the number who succeeded at their Survival throw, it is said that the war had High Casualties. Otherwise, the war has Low Casualties.
+
+### Victory and defeat
+
+For those characters who are alive, including those suffering dismemberment, count the number of promotions and decorations. If the number exceeds the number of characters living, the war is considered a Victory. If the war additionally had High Casualties, the result is Total Victory.
+
+If the number of promotions or decorations is less than or equal to the number living, the war is a Defeat. If the war additionally had Low Casualties, the result is Crushing Defeat.
+
+If no player characters participated in the war, throw 1d6 and add the survival bonus based on the war's outlook to determine the result.
+
+| Throw | Result          |
+| :---- | --------------- |
+| <0    | Crushing Defeat |
+| 1-3   | Defeat          |
+| 4-6   | Victory         |
+| 7+    | Total Victory   |
+
+### Crushing Defeat
+
+- Civilians who engaged in Conscription and Security lose 1 Station.
+- Civilians who engaged in Arms Dealing dissolve all committed Trusts.
+- Two NPCs in the war effort die, and their holdings are moved to the market.
+- Surviving NPCs gain 1 Hatred for all civilians.
+
+### Defeat
+
+- Civilians who engaged in Arms Dealing dissolve half their committed Trusts (rounded up).
+- One NPC in the war dies, their holdings are moved to the market
+- Surviving NPCs gain 1 Hatred for all pro-war characters.
+
+### Victory
+
+- Incomes are doubled for all characters in the next month.
+- Surviving NPCs gain 1 Hatred for all anti-war characters.
+- Remove 1 holding from the market as wealthy NPCs return home and buy property.
+
+### Total Victory
+
+- Incomes are doubled for all players for the next three months.
+- Surviving NPCs gain 1 Hatred for all anti-war characters.
+- The market is cleared as wealthy NPCs return home and buy property.
+
+\pagebreak
+
 # Procedures
 
 ## General Procedures
@@ -766,6 +929,12 @@ To determine the results of dismemberment, throw 2d6 and consult the following t
 A combatant who suffers dismemberment incurs a penalty of -2 to their fighting skill. Cosmetic disfigurement does not incur this consequence.
 
 Characters may eliminate this penalty by being fitted with an expensive prosthesis. Mechanical prostheses can be had by any character for 20c. Stellar-tier prostheses may be purchased for 40c by characters S6 or higher. These negate the penalty to fighting skill and increase it by an additional +1.
+
+### Tiebreaking
+
+In any circumstance where order of simulataneous operations cannot be decided amicably amongst players, the characters must engage in monomachy. The duel is fought with normal weapons and the only wager is the right to decide who goes first.
+
+If the result is a draw or the winner is dismembered, the action is skipped.
 
 \pagebreak
 
@@ -966,7 +1135,7 @@ Add a courting bonus based on the difference in station with the character.
 | -2, -3             | -1             |
 | -4 or less         | -2             |
 
-You must roll 4+ to succeed. If you succeed, modify their Amor by +1. The character becomes engaged, and you gain the benefits of their companionship each round simply by paying companion upkeep in the Station phase.
+You must roll 4+ to succeed. If you succeed, modify their Amor by +1. The character becomes engaged, and you gain the benefits of their companionship each month simply by paying companion upkeep in the Station phase.
 
 If you succeeded at courting an enemy, set your Amor/Hatred score to +1/-1.
 
@@ -1057,7 +1226,7 @@ Each regiment has a maximum station limit. You may only be a member of a single 
 
 ## Fetes
 
-_Fetes are available to characters from S3 to S8._
+_Fetes are available to characters from S5 to S8._
 _Requirements: chrisos_
 _Benefits: status, chrisos, and courtship_
 
@@ -1141,7 +1310,7 @@ _Benefits: trusts, holdings, and chrisos from dissolved trusts_
 
 ### Create trusts
 
-You may create any number of trusts. To create a trust, spend five times your station to create a trust holding which is the same size as your station. This holding is always equal to the creator's station.
+You may create any number of trusts. To create a trust, spend five times your station to create a trust holding which is the same size as your station. This holding's size grows as your station changes and is always equal to the creator's station.
 
 ### Dissolve trusts
 
@@ -1174,9 +1343,15 @@ A character gains a temporary favor equal to their station by taking the Influen
 
 ### Seek a permanent favor
 
-You may seek a permanent favor from another character. Roll 1d6 and add your relative station, determined by subtracting the target's station from your own. If the result is 4+, you gain a permanent favor from the target.
+You may seek a permanent favor from another character. Roll 1d6 and add the influence bonus from the table below based on the difference in station. If the result is 4+, you gain a permanent favor from the target.
 
-It is unseemly to interact with persons far outside your station, and you cannot seek favors from a character whose station differs from yours by more than 2.
+| Station Difference | Influence Bonus |
+| :----------------- | --------------- |
+| +3 or more         | +2              |
+| +1, +2             | +1              |
+| +0, -1             | +0              |
+| -2, -3             | -1              |
+| -4 or less         | -2              |
 
 ### Call in favors
 
@@ -1215,14 +1390,14 @@ Throw 1d6 and add your station and the level of the favor, and compare the resul
 | Escheator                 | Civil    | 14+    |
 | Captain of Jezail         | Military | 14+    |
 | Dragoman                  | Civil    | 12+    |
-| Hipparch of Lance         | Military | 12+    |
+| Hipparch of Uhlans        | Military | 12+    |
 | Hetman of the Contarii    | Military | 12+    |
 | Claviger                  | Civil    | 10+    |
 | Centurion of the Hastarii | Military | 10+    |
 | Chief of Dimarchi         | Military | 10+    |
 | Hogreeve                  | Civil    | 8+     |
 
-You may not claim a title which has already been claimed this round.
+You may not claim a title which has already been claimed this month.
 
 You may not claim a military title from a regiment that is currently deployed.
 
@@ -1357,12 +1532,13 @@ If you have already raised a militia, you may skip this step and proceed to **Ha
 
 Irregulars cost 12c to raise and 6c for upkeep in the Station phase.
 
-When raising a band it is assumed that you lead it personally - therefore you cannot raise a band if you have joined a regiment, and you cannot raise more than one band.
+It is assumed that you lead your militia personally - therefore you cannot raise more than one band.
 
 ### Harass holdings
 
 After raising a band you may immediately harass any holding. Throw 1d6.
 
+Add 1 to this roll if you are a decorated war hero.
 Add 1 to this roll if your household is a fortress.
 Subtract 1 from this roll if the targeted holding is a fortress.
 Subtract 1 if the targeted player has a militia raised.
@@ -1377,7 +1553,7 @@ _Monomachy is available to characters from S3 to S7._
 _Requirements: grounds for monomachy_
 _Benefits: crush enemies, gain holdings, status and fighting skill_
 
-**Monomachy** allows a character to duel enemies. Single combat in the commonwealth is highly ritualized, and characters need good cause to force a duel.
+**Monomachy** allows a character to duel enemies. Single combat in the Commonwealth is highly ritualized, and characters need good cause to force a duel.
 
 #### Grounds for monomachy
 
@@ -1402,7 +1578,7 @@ Determine if the challenge is accepted before determining the wager and weaponry
 
 ### Wager and weaponry
 
-You must wager either your life, or holdings equal to or greater than the station of the enemy. You may demand holdings of a size equal to or less than their station. You may spend favors from the enemy to increase the size of your demand by one per favor.
+You must wager either your life, or holdings of a size equal to or greater than the station of the enemy. You may demand holdings of a size equal to or less than their station. You may spend favors from the enemy to increase the size of your demand by one per favor.
 
 The challenged party chooses the weapons to be used. These grant a bonus to both players attack rolls. Players may choose, NPCs can roll on the following table.
 
@@ -1525,7 +1701,7 @@ _Benefits: gain favors from any character_
 
 ### Spy on a character
 
-Choose any character and throw 1d6. If the result is 4+, you gain a permanent blackmail favor from this character.
+Choose any character and throw 1d6. If the result is 3+, you gain a permanent blackmail favor from this character.
 
 ### Avoid discovery
 
@@ -1538,3 +1714,17 @@ Determine difference in station by subtracting the target's station from your ow
 | +0, -1             | +0              |
 | -2, -3             | -1              |
 | -4 or less         | -2              |
+
+\pagebreak
+
+## This and That
+
+_This and That is available to characters from S1 to S4._
+_Requirements: none_
+_Benefits: chrisos_
+
+Those who will not stoop to menial labor might still engage with the vestiges of a previous life from time to time - immersing themselves in discourse, plying the trade of their ancestors, or practicing the mysteries of their former guild.
+
+#### Procedure
+
+You may choose between an inoffensive occupation - gain +2c and +1s - or something more unsavory - gain +4c and lose -1s.
