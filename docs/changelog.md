@@ -1,5 +1,9 @@
 # Changelog
 
+## v7 - 2025-08-02
+
+Baseline for post-play-by-post-playtest feedback.
+
 ## v6 - 2025-06-18
 
 Updated campaign season rules based on feedback during the play-by-post game. These rules landed right before the start of the first campaign season.

@@ -8,7 +8,7 @@ papersize: letter
 \newpage
 
 _Commonwealth_ was created by Michael Hansen.
-Many thanks to ICBMoose, Brendan McLeod, Nic Tringali, and Danni for playtesting and feedback.
+Many thanks to ICBMoose, Brendan McLeod, Nic Tringali, Danni, evelorien, and Matt for playtesting and feedback.
 
 _Commonwealth_ draws from _En Garde!_ by Frank Chadwick and Darryl Hany, _Traveller_ by Marc Miller, _The Book of the New Sun_ by Gene Wolfe, and the _Lone Wolf and Cub_ films.
 
@@ -70,7 +70,7 @@ To set up a game, generate characters and holdings according to **Characters and
 1. Create player characters and their holdings.
 2. Create enemies for players who have them.
 3. Create six neutral characters as possible companions.
-4. Generate three random holdings for the Holdings Market.
+4. Generate holdings for the Holdings Market equal to the number of players.
 5. Create and shuffle the civil servant deck.
    - This is a set of 6 index cards with the civil servant titles: Vizier, Cerberus, Escheator, Dragoman, Claviger, and Hogreeve.
    - Instead of a deck, you can write each name on a slip of paper and draw them from a coffee mug.
@@ -491,7 +491,7 @@ The cerberus is responsible for monetary policy in the Commonwealth which affect
 | 1d6 | Performance of Trusts                                                                 |
 | :-- | ------------------------------------------------------------------------------------- |
 | 1   | Crash - Trusts must be made whole by an investment equal to the station of the owner. |
-| 2   | Insolvent - Invest 1c for each each trust you hold or dissolve it.                    |
+| 2   | Insolvent - Invest 1c for each trust you hold or dissolve it.                         |
 | 3-4 | Break even                                                                            |
 | 5-6 | Boom - Gain funds equal to station for each trust you hold.                           |
 
@@ -593,7 +593,7 @@ Player characters must spend 6c if they have a militia raised if they are able. 
 
 ### Tally status
 
-Player characters who have been deployed with a regiment are exempt from status requirements, and don't need to tally status.
+Tally up status points from all sources.
 
 #### Current events
 
@@ -934,7 +934,7 @@ Characters may eliminate this penalty by being fitted with an expensive prosthes
 
 ### Tiebreaking
 
-In any circumstance where order of simulataneous operations cannot be decided amicably amongst players, the characters must engage in monomachy. The duel is fought with normal weapons and the only wager is the right to decide who goes first.
+In any circumstance where order of simultaneous operations cannot be decided amicably amongst players, the characters must engage in monomachy. The duel is fought with normal weapons and the only wager is the right to decide who goes first.
 
 If the result is a draw or the winner is dismembered, the action is skipped.
 
@@ -1127,7 +1127,7 @@ At last, it is time for romance. Throw 1d6 and add the following modifiers:
 Add your Amor with the NPC if you have one. It may be negative if you are courting an enemy.
 Subtract 1 if the character is already engaged to another character.
 You may spend a favor equal to the companion's station to gain a +1 on this roll. This bonus is increased by +1 for each level the favor exceeds their station.
-Add a courting bonus based on the difference in station with the character.
+Determine difference in station by subtracting the target's station from your own. Add the courting bonus from the table below based on the difference in station.
 
 | Station Difference | Courting Bonus |
 | :----------------- | -------------- |
@@ -1137,11 +1137,11 @@ Add a courting bonus based on the difference in station with the character.
 | -2, -3             | -1             |
 | -4 or less         | -2             |
 
-You must roll 4+ to succeed. If you succeed, modify their Amor by +1. The character becomes engaged, and you gain the benefits of their companionship each month simply by paying companion upkeep in the Station phase.
+If the result is 4+, modify the character's Amor by +1. Your characters become engaged, and you gain the benefits of their companionship each month simply by paying companion upkeep in the Station phase.
 
 If you succeeded at courting an enemy, set your Amor/Hatred score to +1/-1.
 
-If the rolled result was less than 1, you have blundered spectacularly. Modify the character's Amor by -1.
+If result was less than 1, you have blundered spectacularly. Modify the character's Amor by -1.
 
 ### Check for indiscretion
 
@@ -1341,11 +1341,11 @@ _Benefits: favors, changes to relationships, titles_
 
 ### Gain a temporary favor
 
-A character gains a temporary favor equal to their station by taking the Influence action. This favor is lost at the end of the Intrigue phase if it is not spent.
+A character gains a temporary favor equal to their station by taking the Influence action. This favor is lost at the end of the month if it is not spent.
 
 ### Seek a permanent favor
 
-You may seek a permanent favor from another character. Roll 1d6 and add the influence bonus from the table below based on the difference in station. If the result is 4+, you gain a permanent favor from the target.
+You may seek a permanent favor from another character. Determine difference in station by subtracting the target's station from your own. Roll 1d6 and add the influence bonus from the table below based on the difference in station. If the result is 4+, you gain a permanent favor from the target.
 
 | Station Difference | Influence Bonus |
 | :----------------- | --------------- |
@@ -1358,6 +1358,10 @@ You may seek a permanent favor from another character. Roll 1d6 and add the infl
 ### Call in favors
 
 You may spend any number of favors to take any of the following actions.
+
+#### Pull some strings
+
+Spend two favors of the same level to produce a temporary favor of the next highest level. The new favor expires at the end of the month if it is not used.
 
 #### Clear the air
 
@@ -1400,8 +1404,6 @@ Throw 1d6 and add your station and the level of the favor, and compare the resul
 | Hogreeve                  | Civil    | 8+     |
 
 You may not claim a title which has already been claimed this month.
-
-You may not claim a military title from a regiment that is currently deployed.
 
 Claiming a title which another character already holds is grounds for monomachy.
 
@@ -1620,7 +1622,7 @@ The combatant with initiative chooses a maneuver.
 
 Before attacking, determine the relative skill level - the difference in fighting skill between combatants. Relative skill level can never be lower than -5 or higher than +5.
 
-Both combatants throw 2d6 and add their relative skill level and weapon bonus. If both combatants throw the same numeric result, the result is a **Clash**. Ignore results from the attack table and see below.
+Both combatants throw 2d6 and add their relative skill level and weapon bonus. If both combatants throw the same result, the result is a **Clash**. Ignore results from the attack table and see below.
 
 Otherwise, each combatant inflicts their result on the enemy based on their maneuver.
 
