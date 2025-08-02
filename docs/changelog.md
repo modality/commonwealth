@@ -1,5 +1,36 @@
 # Changelog
 
+## v5 - 2025-05-19
+
+Version used in play-by-post playtest.
+
+- Added thanks to second playtesters.
+- Introduction
+  - Added "How and why to play" section to explicitly state that this is a cooperative game.
+  - Moved "Preparation" section into the intro, and renamed it "Game Setup", so you can see it sooner. Previously it was after "Characters and the World."
+- Characters and the World
+  - Holding Creation - Switched order of "Determine size" and "Determine type" steps to reduce clunkiness when you create a trust.
+  - Titles - Added an example of deployment.
+- Renamed "The Game" to "Social Season"
+- Replaced all instances of "round" with "month" throughout the rules.
+- Income Phase
+  - Added step to create NPCs until there are at least as many as players.
+- Intrigue Phase
+  - Added "This and That." Players can write "This and That" action from S1 to S4.
+  - Players can write "Fetes" action from S5 to S8. Previously: S3 to S8.
+- Station Phase
+  - Escheator table results in a Neutral market on a 3, previously 3-4.
+  - Escheator table results has a Hot market on a 4-5, previously 5.
+  - Escheator can exercise power when a Holding enters the market for any reason.
+  - Added "Shedding trusts" rules.
+- Added Campaign Season. Instead of soldiers being out of the game for three months when they are called up (yikes!), now everyone participates in the Campaign Season. Some go to war, some stay home.
+- Procedures
+  - Added "Tiebreaking" rule. If you cannot proceed in an orderly fashion, you must fight.
+  - Influence - Seeking a permanent favor uses the same Station Difference table as Spying and Courtship.
+  - Militias - Characters harassing holdings receive a bonus if they are a decorated war hero.
+  - Spying - You gain a blackmail favor on a roll of 3+, down from 4+.
+  - This and That - Added a pressure valve for low station characters to make a guaranteed amount money and status.
+
 ## v4 - 2024-04-24
 
 Second playtest version.
