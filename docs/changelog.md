@@ -4,6 +4,10 @@
 
 Baseline for post-play-by-post-playtest feedback.
 
+- Several wording changes and typo fixes.
+- Game setup - Holdings are generated equal to the number of players, updated from 3.
+- Influence - Added "Pull som strings" action to combine two favors of the same level to get a temporary favor of a higher level.
+
 ## v6 - 2025-06-18
 
 Updated campaign season rules based on feedback during the play-by-post game. These rules landed right before the start of the first campaign season.
