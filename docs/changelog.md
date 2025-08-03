@@ -1,5 +1,7 @@
 # Changelog
 
+## v8 - 2025-08-03
+
 ## v7 - 2025-08-02
 
 Baseline for post-play-by-post-playtest feedback.
