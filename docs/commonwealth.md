@@ -493,14 +493,14 @@ The hideous vizier dismisses and appoints officials.
 
 Throw 1d6 for group A and group B. If any character holds one of these titles, they are dismissed from their position. Then throw 1d6 again for group A and group B. If the title is not already filled, assign it to a non-player character at random.
 
-| 1d6 | Group A           | Group B   |     |
-| :-- | ----------------- | --------- | --- |
-| 1   | Supreme Commander | Marshal   |     |
-| 2   | Cerberus          | Captain   |     |
-| 3   | Escheator         | Hipparch  |     |
-| 4   | Dragoman          | Hetman    |     |
-| 5   | Claviger          | Centurion |     |
-| 6   | Hogreeve          | Chief     |     |
+| 1d6 | Group A           | Group B   |
+| :-- | ----------------- | --------- |
+| 1   | Supreme Commander | Marshal   |
+| 2   | Cerberus          | Captain   |
+| 3   | Escheator         | Hipparch  |
+| 4   | Dragoman          | Hetman    |
+| 5   | Claviger          | Centurion |
+| 6   | Hogreeve          | Chief     |
 
 A player-vizier may instead choose from each list. A dismissal or appointment may be invalidated by any player by spending an F8. Following dismissals and appointments, the vizier may be dismissed by spending an F8.
 
