@@ -402,8 +402,6 @@ If your sum of holdings by size is at least the "Min. Holdings" for your station
 
 Note all temporary favors received from holdings, titles, and companions.
 
-### Wheel and deal
-
 \pagebreak
 
 ## Intrigue Phase
