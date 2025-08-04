@@ -84,15 +84,15 @@ export function rollHolding(station: number, skipTrust: boolean): Holding {
       ? `${typeString} - ${properties[typeString]}`
       : "",
     isRich ? "Rich - +1c" : "",
-    isPrestigious ? "Prestigious - +1s" : "",
-    isPopular ? `Popular - F${size}` : "",
+    isPrestigious ? `Prestigious - F${size}` : "",
+    isPopular ? "Popular - +1s" : "",
   ].filter((s) => s != "");
 
   const benefits = [
     properties.hasOwnProperty(typeString) ? properties[typeString] : "",
     isRich ? "+1c" : "",
-    isPrestigious ? "+1s" : "",
-    isPopular ? `F${size}` : "",
+    isPrestigious ? `F${size}` : "",
+    isPopular ? "+1s" : "",
   ].filter((s) => s != "");
 
   return {

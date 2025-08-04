@@ -2,13 +2,77 @@
 
 ## v8 - 2025-08-03
 
+Most playtest feedback integrated.
+
+- Characters and the World
+  - Swapped the Popular and Prestigious holding traits.
+  - Fixed ambiguous language for Rich NPCs. Their companion benefits are not based on difference in station, instead they just require no upkeep.
+  - Clarified that holdings should be generated for NPCs.
+  - Clarified that NPCs are exempt from all requirements to maintain their station.
+  - Added rules for Special Holdings.
+- Income Phase
+  - Removed "Choose household" and "Introduce new NPCs."
+- Intrigue Phase
+  - Added "Wheel and deal" section. Players may exchange holdings and favors only during this time.
+- Station Phase
+  - Uhlans are now the Dragoman's pet regiment, instead of the Dimarchi.
+  - Dragoman table results in a Closed road policy on a 2-4, previously 2.
+  - Dragoman table results in Tolls policy on a 5, previously 3-4.
+  - Dragoman table results in Open policy on a 6, previously 5-6.
+  - In the "Actions of enemies" section, moved the policy about making enemies before the table to make it more prominent. Enemies you make immediately take an action.
+  - Clarified when you gain status from an engaged companion - it happens if you are engaged, not if you pay upkeep, since Rich companions don't require upkeep.
+  - Changed status requirement to four times current station instead of four times next station.
+  - Added "End of the month" section with all cleanup activities: shedding holdings, shedding trusts, losing regimental membership, losing temporary favors, choosing household, and introducing new NPCs.
+- Campaign Season
+  - Clarified ambiguous Surveillance action - you gain blackmail from one NPC, not from from every NPC.
+  - Upgraded campaign rewards
+    - Two entries on the Training reward table now grant +2 Fighting Skill
+    - All favor rewards grant two or three of those favors.
+  - Destrier death is treated as a dismemberment result.
+- Carousing
+  - Players can now wager a holding to purchase Tabla Tickets.
+  - The "Straight" payout is tripled at the Mirror Galleries.
+- Influence
+  - When seeking a permanent favor, you gain hatred if the result is less than one.
+  - You can spread rumors between NPCs.
+  - Added more guidance around "Other uses" of favors.
+  - Divided title benefits in to Immediate and Ongoing. You gain all immediate benefits when you gain the title.
+  - You can have at most one civil and one military title.
+  - Re-ordered the titles to match their order in the table, which is based on their claim target.
+- Monomachy
+  - Under certain circumstances, you can wager your life to gain a +3 bonus to attack rolls.
+  - Relative skill bonuses are clamped from -3 to +3, previously -5 to +5.
+  - Attack table results are shifted "up" such that a Kill on the attack table happens on a result of 13+.
+  - 6- on a regular attack results in a single wound. Since someone will always be making a regular attack, Monomachy is now guaranteed to end if the characters keep swinging long enough.
+- Title Benefits
+  - Special holdings
+    - Vizier gains an H8 Popular Library, "The Eminent House."
+    - Supreme Commander gains an H8 Prestigious Fotress, "The Citadel Insuperable."
+    - Cerberus gains an H7 Rich Mine, "The Polychrome Vault."
+    - Escheator gains an H6 Rich Villa, "Chancery-in-Bone."
+    - Dragoman gains an H5 Rich Fortress, "The Sublime Gate."
+    - Hogreeve gains an H3 Popular Garden, "The Rust Garden."
+  - Expanded powers
+    - Vizier may appoint the Centurion.
+    - Escheator may exercise the ability to buy holdings at a reduced rate whenever a holding enters the market.
+    - Dragoman may appoint the Hipparch.
+    - Hipparch may ignore the Dragoman's Closed or Tolls policy, and may allow others to ignore the policy as well.
+    - Hetman may raise a militia regardless of station and does not have to pay upkeep for it.
+    - Claviger may ignore the station requirement or entry fee when carousing at a pleasure house.
+    - Claviger may appoint the Chief.
+    - Chief may ignore the station requirement or entry fee when carousing at a pleasure house.
+    - Hogreeve may always veto monomachy.
+  - Other tweaks
+    - Hipparch of the Illustrious Uhlans of the 7th Lance gains 7c in the Income Phase and 7s in the Station Phase, previously 6c and 7s.
+    - Chief of the Dimarchi's income and status reduce to 4c and 1s, previously 6c and 3s.
+
 ## v7 - 2025-08-02
 
 Baseline for post-play-by-post-playtest feedback.
 
 - Several wording changes and typo fixes.
 - Game setup - Holdings are generated equal to the number of players, updated from 3.
-- Influence - Added "Pull som strings" action to combine two favors of the same level to get a temporary favor of a higher level.
+- Influence - Added "Pull some strings" action to combine two favors of the same level to get a temporary favor of a higher level.
 
 ## v6 - 2025-06-18
 
@@ -49,7 +113,7 @@ Version used in play-by-post playtest.
   - Added the "This and That" action. Players can write "This and That" from S1 to S4.
   - Players can write "Fetes" action from S5 to S8. Previously: S3 to S8.
 - Station Phase
-  - Escheator table result in a Neutral market on a 3, previously 3-4.
+  - Escheator table results in a Neutral market on a 3, previously 3-4.
   - Escheator table results in a Hot market on a 4-5, previously 5.
   - Escheator can exercise power whenever a Holding enters the market for any reason.
   - Added the "Shedding trusts" rules.

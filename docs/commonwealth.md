@@ -229,8 +229,8 @@ Determine if the holding has any special traits. Roll 1d6 twice on the following
 | 1d6 | Trait       |
 | :-- | ----------- |
 | 1   | Rich        |
-| 2   | Prestigious |
-| 3   | Popular     |
+| 2   | Popular     |
+| 3   | Prestigious |
 | 4   | -           |
 | 5   | -           |
 | 6   | -           |
