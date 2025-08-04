@@ -229,15 +229,15 @@ Determine if the holding has any special traits. Roll 1d6 twice on the following
 | 1d6 | Trait       |
 | :-- | ----------- |
 | 1   | Rich        |
-| 2   | Prestigious |
-| 3   | Popular     |
+| 2   | Popular     |
+| 3   | Prestigious |
 | 4   | -           |
 | 5   | -           |
 | 6   | -           |
 
 **Rich** - Grants +1c each month.
-**Prestigious** - Grants +1s each month.
-**Popular** - Grants a monthly favor equal to its size.
+**Popular** - Grants +1s each month.
+**Prestigious** - Grants a monthly favor equal to its size.
 
 > **Example**
 > Ultran's player rolls a 7 for the type - the holding is a garden. They roll a 3 and a 7 for size, taking the 3. For special traits they roll 2 and 3. The garden is both prestigious and popular!
@@ -249,12 +249,15 @@ Determine if the holding has any special traits. Roll 1d6 twice on the following
 
 ## Non-player Characters
 
+Non-player characters offer a chance for romance or rivalry, and offer a common enemy for player characters to conspire against.
+
 Non-player characters are created in much the same way as player characters:
 
 1. Determine station and fighting skill
 2. Mark amor/hatred for enemies
 3. Determine their location
 4. Roll for special traits and add flavor
+5. Generate holdings
 
 ### Station and fighting skill
 
@@ -302,12 +305,20 @@ Determine if the character has any special traits. Roll 1d6 twice on the followi
 **Strong** - The character may use the **Hew** maneuver in combat.
 **Vicious** - Increase their fighting skill by 1.
 **Beautiful** - Grants +2s each month.
-**Rich** - If their station is higher than the player, they require no upkeep and will pay the difference in station each month.
+**Rich** - Require no upkeep.
 **Influential** - Their monthly favor is one level higher than their station.
 
 The bonuses for **Beautiful**, **Rich**, and **Influential** are granted to player characters when they are engaged in courtship with this NPC.
 
 Finally, based on the above, give the character a name and description. The world abounds with rich widows, bored exultants slumming it at the Pavonine Gate, and chiseled but naïve hunks.
+
+### Generate holdings
+
+Players should generate holdings for non-player characters until the total size of all holdings reaches their minimum holdings threshold. If a newly generated holding would cause them to exceed the maximum holdings for their station, discard it and generate a new one.
+
+Non-player character holdings exist to be acquired by player characters. If this is your first game, you may delay holding creation for non-player characters until Campaign Season or when a player-character writes the Militias or Monomachy action.
+
+Non-player characters are exempt from status and holdings requirements to maintain their station.
 
 \pagebreak
 
@@ -319,7 +330,17 @@ Thirteen civilian and military roles affect daily life in the Commonwealth. Play
 
 #### Benefits
 
-Each title grants the holder income, status and a monthly favor. The favor must be used or it is lost. It is refreshed in the Income Phase.
+Each title grants the holder income, status, and favors. Some titles grant holdings and powers. When you claim a title, gain its immediate benefits. You may exercise its ongoing benefits so long as you hold the title.
+
+#### Special Holdings
+
+Some titles have associated holdings. These enter play as soon as a character receives the title.
+
+Whenever a character receives a title, associated holding moves to that character. If you lose a title, but no other character holds it, you may keep the holding until the next time someone acquires the title.
+
+Special holdings do not count against the holding maximum if you hold the their associated title.
+
+Special holdings are not inexorably bound to the title holder. They may be stolen, wagered, traded, and sold - they are in all ways usable as regular holdings, except for the conditions above.
 
 #### Civil Servants
 
@@ -352,8 +373,6 @@ In the Income Phase, two steps are resolved for every player.
 
 1. Collect income
 2. Note favors
-3. Choose household
-4. Introduce new NPCs
 
 | Station | Min. Holdings | Max. Holdings |
 | :------ | ------------- | ------------- |
@@ -381,23 +400,23 @@ If your sum of holdings by size is at least the "Min. Holdings" for your station
 
 ### Note favors
 
-Note all monthly favors received from holdings, titles, and companions.
-
-### Choose household
-
-You may designate one of your holdings as your new household. It will grant income in the next Income Phase.
-
-### Introduce new NPCs
-
-If necessary, generate new NPCs until there are at least as many NPCs as players.
+Note all temporary favors received from holdings, titles, and companions.
 
 \pagebreak
 
 ## Intrigue Phase
 
-An Intrigue Phase proceeds over a month in four turns, one turn per week of time. Each player writes four actions at the beginning of the phase, negotiating with other players if that is desired. Players do not have to uphold bargains, but must do what they have written.
+An Intrigue Phase proceeds over a month in four turns, one turn per week of time. Each player writes four actions at the beginning of the phase, negotiating with other players if that is desired. Players do not have to uphold bargains, but must do what they have written. Each turn is then resolved one at a time. Each player's actions are resolved simultaneously.
 
-Each turn is then resolved one at a time. Each player's actions are resolved simultaneously.
+### Wheel and deal
+
+Before actions are committed for the month, the players should discuss and coordinate their actions. At this time, players may exchange holdings and favors based on mutual agreements. Any favors which are exchanged become temporary if they are not already, and will expire at the end of the month.
+
+This is the only time that holdings and favors may be exchanged during the game. Chrisos may change hands at any time.
+
+Players may also promise to use favors, take actions, or pay others in the future. These promises are not binding, but failing to uphold an agreement is grounds for monomachy. If the agreement is subsequently fulfilled after the agreed upon time, the aggrieved party loses grounds for monomachy. Players may also waive grounds for monomachy at any time.
+
+### Write actions
 
 The actions a character may write depend on their station.
 
@@ -462,6 +481,7 @@ The Station Phase sums up the the month. Characters are buffeted by the events o
 5. Tally status
 6. Promotion and demotion
 7. Update the holdings market
+8. End of the month
 
 ### Actions of civil servants
 
@@ -519,12 +539,12 @@ The dragoman determines whether the Commonwealth's roads are open or closed. Rol
 
 | 1d6 | Roads                                                                                             |
 | :-- | ------------------------------------------------------------------------------------------------- |
-| 1   | Truly Closed - Militias cannot harass holdings, and the dimarchi must enforce the rule.           |
-| 2   | Closed - Militias cannot harass holdings, at the dimarchi's discretion.                           |
-| 3-4 | Tolls - Militias must pay the dragoman 1d6c each time they harass a holding, or they are stopped. |
-| 5-6 | Open - No restrictions.                                                                           |
+| 1   | Truly Closed - Militias cannot harass holdings, and the uhlans must enforce the rule.             |
+| 2-4 | Closed - Militias cannot harass holdings, at the uhlans' discretion.                              |
+| 5   | Tolls - Militias must pay the dragoman 1d6c each time they harass a holding, or they are stopped. |
+| 6   | Open - No restrictions.                                                                           |
 
-The policy remains in effect until the next time the dragoman is drawn. These rules are enforced by the dimarchi, who are known to be self-dealing.
+The policy remains in effect until the next time the dragoman is drawn. These rules are enforced by the uhlans, who are known to be self-dealing.
 
 A player-dragoman may choose from the list instead. When a non-player character is dragoman, this power may be used by any player by spending an F5 or higher.
 
@@ -557,7 +577,9 @@ A player-hogreeve may take issue with any character's standing for monomachy, ve
 
 If the Hogreeve of the Pampas has been drawn, your enemies are satisfied and do not lash out this month. No new enemies are made this month.
 
-Otherwise, throw 2d6 for each enemy and consult the following table.
+Player characters without any enemies should throw 1d6. On a 5+, their actions during the Intrigue Phase have offended a random non-player character, increasing their Hatred by +1.
+
+Then, throw 2d6 for each of your enemies and consult the following table.
 
 | 2d6 | Enemy Action                                                                              |
 | :-- | ----------------------------------------------------------------------------------------- |
@@ -572,10 +594,6 @@ Otherwise, throw 2d6 for each enemy and consult the following table.
 | 12  | Annexation - If the enemy is S3 or higher, their militias steal a holding of your choice. |
 
 All actions besides Self-aggrandizement, Venemous Correspondence, and Augmentation are grounds for monomachy.
-
-#### New friends
-
-Player characters without any enemies should throw 1d6. On a 5+, their actions during the intrigue phase have offended a random non-player character, increasing their Hatred by +1.
 
 ### Performance of trusts
 
@@ -601,7 +619,7 @@ Add up all status achieved by events in the Intrigue phase and duels won or lost
 
 #### Engaged companion
 
-If you paid upkeep for your engaged companion, they grant status equal to their station, and +2s if they are beautiful. If you failed to keep up your companion, you lose this amount of status.
+If you are engaged to a companion, they grant status equal to their station, and +2s if they are beautiful. If you failed to keep up your companion (and they are not Rich), you instead lose this amount of status.
 
 #### Holdings
 
@@ -631,11 +649,13 @@ If the sum of the size of your holdings is less than the minimum holdings for yo
 
 If you meet the minimum holdings threshold, but you have failed to gain status points equal to twice your station, your station decreases by one.
 
-If a character has achieved status equal to four times the next higher level of station, they are raised to that level of station. This may put them below the minimum holdings threshold for their new station, affecting their income - they have one month to rectify the situation. Good luck!
+If a character has achieved status equal to four times their station, they are raised to the next level of station. This may put them below the minimum holdings threshold for their new station, affecting their income - they have one month to rectify the situation. Good luck!
 
 ### Update the holdings market
 
 If the Escheator of the Northern Reach has been drawn, follow their instructions for updating the holdings market. Otherwise, remove the oldest holding from the market, if one exists. Generate a new holding and add it to the market.
+
+### End of the month
 
 #### Shed holdings
 
@@ -644,6 +664,22 @@ At this time, players with holdings which exceed the maximum amount for their st
 #### Shedding trusts
 
 Trusts shed to the market are dissolved. The player receives the usual amount as in the Finance action - four times your station in chrisos.
+
+#### Lose regimental membership
+
+If a character's station exceeds the maximum station for their regiment, they are discharged from the regiment.
+
+#### Lose temporary favors
+
+Lose any temporary favors you hold.
+
+#### Choose household
+
+You may designate one of your holdings as your new household. It will grant income in the next Income Phase.
+
+#### Introduce new NPCs
+
+If necessary, generate new NPCs until there are at least as many NPCs as players.
 
 \pagebreak
 
@@ -692,7 +728,7 @@ To determine deployment, throw 2d6 for each regiment and compare it to the deplo
 
 ## Civilian activities
 
-All player characters who are not deployed with a regiment are deemed civilians, and must decide their activities during the war.
+All player characters who are not deployed with a regiment are deemed civilians, and must decide their activity during the war.
 
 ### Appropriation
 
@@ -734,7 +770,7 @@ The character takes the opportunity to reallocate the holdings of those in the w
 
 Surveillance is a pro-war activity.
 
-The character gathers intelligence to ensure the internal security of the Commonwealth. Gain a permanent blackmail favor from everyone engaging in Looting, Appropriation and Debauchery. Gain 1 blackmail favor from any NPC not in the war effort.
+The character gathers intelligence to ensure the internal security of the Commonwealth. Gain a permanent blackmail favor from everyone engaging in Looting, Appropriation and Debauchery. Choose one NPC not involved in the war effort and gain a blackmail favor from them.
 
 \pagebreak
 
@@ -843,17 +879,18 @@ Once the number of rewards is determined, roll 1d6 for each reward depending on 
 
 | 1d6 | Training    | Garrison    | Patrol      | Pacification | Battle      | Raid    | Siege   |
 | :-- | ----------- | ----------- | ----------- | ------------ | ----------- | ------- | ------- |
-| 1   | Fighting +1 | Fighting +1 | Fighting +1 | Fighting +1  | Fighting +1 | 30c     | 30c     |
+| 1   | Fighting +1 | Fighting +1 | Fighting +1 | Fighting +1  | Fighting +2 | 30c     | 30c     |
 | 2   | Fighting +1 | 10c         | Destrier    | Destrier     | Destrier    | 30c     | Trust   |
 | 3   | Fighting +1 | 10c         | 10c         | 20c          | Trust       | 40c     | Trust   |
 | 4   | Fighting +1 | 20c         | 10c         | 20c          | Holding     | 50c     | Holding |
-| 5   | Fighting +1 | 20c         | F4          | F5           | Holding     | Holding | Holding |
-| 6   | Fighting +1 | Trust       | F4          | F5           | F5          | F6      | F7      |
+| 5   | Fighting +2 | 20c         | F4 x2       | F5 x2        | Holding     | Holding | Holding |
+| 6   | Fighting +2 | Trust       | F4 x3       | F5 x3        | F5 x3       | F6 x3   | F7 x3   |
 
 Chrisos, favors, and trusts are marked normally.
 
 **Fighting +1** - Increase fighting skill by 1. Fighting skill can only be increased one time per Campaign Season, no matter how many times this result is achieved as a reward.
-**Destrier** - You are granted a fine steed capable of sprinting an entire league in under a minute. Should you fail your survival roll in a subsequent campaign, you survive but the destrier is killed.
+**Fighting +2** - Increase fighting skill by 2. If this reward is rolled after rolling Fighting +1, you may choose it instead.
+**Destrier** - You are granted a fine steed capable of sprinting an entire league in under a minute. Should you fail your survival roll in a subsequent campaign, you survive but the destrier is killed. Treat the roll as the dismemberment result.
 **Holding** - Immediately generate a new random holding.
 
 \pagebreak
@@ -953,7 +990,7 @@ _Benefits: status, chrisos and prizes from gambling, companionship_
 1. Meet the station requirement
 2. Pay the entry fee
 3. Gain status
-4. Play Tabla
+4. Gamble
 5. Courtship and companionship
 
 ### Meet the station requirement
@@ -974,9 +1011,17 @@ If you have obtained entry to a pleasure house with a higher station requirement
 
 \pagebreak
 
-### Play Tabla
+### Gamble
 
-Tabla is the most popular form of gambling in the Commonwealth. Players purchase Tabla Tickets which are then wagered. Up to 9 Tabla Tickets may be purchased in a single visit. To play Tabla, wager at least one ticket and throw 3d6. Arrange the dice in ascending order:
+Tabla is the most popular form of gambling in the Commonwealth. Players purchase Tabla Tickets which are then wagered. Up to 9 Tabla Tickets may be purchased in a single visit.
+
+#### Betting the farm
+
+In addition to purchasing tickets, players may wager a holding, gaining tickets equal to its size. After gambling is concluded, they must either reimburse the pleasure house for the cost of the tickets or lose the holding. Holdings lost this way are added to the market. Trusts are destroyed.
+
+#### Playing Tabla
+
+To play Tabla, wager at least one ticket and throw 3d6. Arrange the dice in ascending order and compare to the table of results.
 
 | Throw              | Result                                          |
 | :----------------- | ----------------------------------------------- |
@@ -1079,7 +1124,7 @@ Anonymous companionship may be had at Orchid House and the Dome of Delectation. 
   - "Odd" prize: "A Blind Eye", F6
   - "Even" prize: "Ear of the Vizier", F7
   - Grand Prize: "How Hideous", Gain the Vizier title
-  - Special: Gain status equal to the largest wager placed this visit
+  - Special: Gain status equal to the largest wager placed this visit. The payout for the "Straight" result is tripled.
 
 \pagebreak
 
@@ -1141,7 +1186,7 @@ If the result is 4+, modify the character's Amor by +1. Your characters become e
 
 If you succeeded at courting an enemy, set your Amor/Hatred score to +1/-1.
 
-If result was less than 1, you have blundered spectacularly. Modify the character's Amor by -1.
+If result is less than 1, you blunder spectacularly. Modify the character's Amor by -1.
 
 ### Check for indiscretion
 
@@ -1345,7 +1390,9 @@ A character gains a temporary favor equal to their station by taking the Influen
 
 ### Seek a permanent favor
 
-You may seek a permanent favor from another character. Determine difference in station by subtracting the target's station from your own. Roll 1d6 and add the influence bonus from the table below based on the difference in station. If the result is 4+, you gain a permanent favor from the target.
+You may seek a permanent favor from another character. Permanent favors do not expire at the end of a month. Determine difference in station by subtracting the target's station from your own. Roll 1d6 and add the influence bonus from the table below based on the difference in station.
+
+If the result is 4+, you gain a permanent favor from the target. If result is less than 1, you insult the target. Modify the character's Hatred by +1.
 
 | Station Difference | Influence Bonus |
 | :----------------- | --------------- |
@@ -1369,7 +1416,7 @@ Spend a favor to modify an enemy's Hatred with you by -1. The spent favor must b
 
 #### Spread rumors
 
-Spend a favor to modify an NPC's Hatred with any player by +1. The favor may not be from either character and it must exceed the NPC's station. Roll 1d6. On a 2+, you have succeeded. On a 1, the rumor gets traced back to you, and the NPC's Hatred is increased by +1 with you instead.
+Spend a favor to modify an NPC's Hatred with any character by +1. The favor may not be from either character and it must exceed the NPC's station. Roll 1d6. On a 2+, you have succeeded. On a 1, the rumor gets traced back to you, and the NPC's Hatred is increased by +1 with you instead.
 
 #### Arrange a "chance" meeting
 
@@ -1377,15 +1424,23 @@ Spend a favor to court an NPC with whom you aren't already engaged. The favor mu
 
 #### Other uses
 
-You may spend favors to subvert rules and grant bonuses, provided all players agree. As a rule of thumb, if the favor is affecting a holding or character, the favor's level should meet or exceed that holding's size or character's station.
+You may spend favors to subvert rules, grant bonuses, and move or change titles and holdings, provided all players agree. The following rules of thumb can help you adjudicate these uses.
+
+If the favor affects a holding or character, the favor's level should meet or exceed that holding's size or character's station.
+
+If you spend a favor to produce an effect similar to an existing rule, the cost in chrisos and favors should be higher than the existing rule, or you should expend an additional cost not normally required by the rule.
+
+You may introduce an element of chance and require a die roll to meet a certain target number. You may use character station, favor level, chrisos, and holding size to modify this roll.
+
+The cost of subverting the rules should be thematically appropriate. You may describe your action in fictional terms and work backwards to the arrive at the cost.
 
 \pagebreak
 
 ### Claim title
 
-You may claim one title per Influence action. First, choose a title. Each title has a target number. You may spend a favor to help meet this target.
+You may claim one title per Influence action.
 
-Throw 1d6 and add your station and the level of the favor, and compare the result to the target number.
+First, choose a title. Each title has a target number. You may spend a favor to help meet this target. Throw 1d6 and add your station and the level of the favor, and compare the result to the target number.
 
 | Title                     | Type     | Target |
 | :------------------------ | -------- | ------ |
@@ -1403,6 +1458,10 @@ Throw 1d6 and add your station and the level of the favor, and compare the resul
 | Chief of Dimarchi         | Military | 10+    |
 | Hogreeve                  | Civil    | 8+     |
 
+When you claim a title, you gain all of its immediate benefits.
+
+You may have at most one civil and one military title. If you claim a second title in either category, lose your previous title.
+
 You may not claim a title which has already been claimed this month.
 
 Claiming a title which another character already holds is grounds for monomachy.
@@ -1411,101 +1470,19 @@ Claiming a title which another character already holds is grounds for monomachy.
 
 ### Titles
 
-#### Captain of Their Sublime Presence's Divine Sisterhood of Jezail
-
-- Military title, regimental leader
-- Monthly income: 12c
-- Monthly status: +8s
-- Claim title target: 14+
-- Benefits: monthly F6
-
-#### Centurion of the Hastarii of the Eminent House
-
-- Military title, regimental leader
-- Monthly income: 4c
-- Monthly status: +6s
-- Claim title target: 10+
-- Benefits: monthly F4
-
-#### Cerberus of Polychrome Vault
-
-- Civil servant title
-- Monthly income: 7c
-- Monthly status: +7s
-- Claim title target: 15+
-- Benefits: monthly F7
-
-#### Chief of the Dimarchi
-
-- Military title, regimental leader
-- Monthly income: 6c
-- Monthly status: +3s
-- Claim title target: 10+
-- Benefits: monthly F4
-
-#### Claviger of the Hedonic Quarter
-
-- Civil servant title
-- Monthly income: 4c
-- Monthly status: +4s
-- Claim title target: 10+
-- Benefits: monthly F4
-
-#### Dragoman of the Sublime Gate
-
-- Civil servant title
-- Monthly income: 5c
-- Monthly status: +5s
-- Claim title target: 12+
-- Benefits: monthly F5
-
-#### Escheator of the Northern Reach
-
-- Civil servant title
-- Monthly income: 6c
-- Monthly status: +6s
-- Claim title target: 14+
-- Benefits: monthly F6
-
-#### Hetman of the Bacellae of Irregular Contarii
-
-- Military title, regimental leader
-- Monthly income: 8c
-- Monthly status: +3s
-- Claim title target: 12+
-- Benefits: monthly F4
-
 #### Hideous Vizier
 
 - Civil servant title
 - Monthly income: 8c
 - Monthly status: +8s
 - Claim title target: 16+
-- Benefits: monthly F8
-
-#### Hipparch of the Illustrious Uhlans of the 7th Lance
-
-- Military title, regimental leader
-- Monthly income: 6c
-- Monthly status: +7s
-- Claim title target: 12+
-- Benefits: monthly F5
-
-#### Hogreeve of the Pampas
-
-- Civil servant title
-- Monthly income: 3c
-- Monthly status: +3s
-- Claim title target: 8+
-- Benefits: monthly F3
-
-#### Marshal of Their August Judgment's Most Exalted Battery of Fusiliers
-
-- Military title, regimental leader
-- Monthly income: 10c
-- Monthly status: +12s
-- Claim title target: 15+
-- Benefits: monthly F6
+- Immediate benefits:
+  - Gain a temporary F8.
+  - Gain the H8 Popular Library, "The Eminent House."
+  - May appoint another character as Centurion of the Hastarii of the Eminent House if the title is not already held.
+- Ongoing benefits:
+  - Gain a temporary F8 in the Income Phase.
+  - May choose dismissals and appointments when the Vizier is drawn in the Station Phase.
 
 #### Supreme Commander of the Armies of the Commonwealth
 
@@ -1513,7 +1490,151 @@ Claiming a title which another character already holds is grounds for monomachy.
 - Monthly income: 12c
 - Monthly status: +12s
 - Claim title target: 16+
-- Benefits: monthly F8
+- Immediate benefits:
+  - Gain a temporary F8.
+  - Gain the H8 Prestigious Fortress, "The Citadel Insuperable."
+- Ongoing benefits:
+  - Gain a temporary F8 in the Income Phase.
+  - May choose deployments and assignments during Campaign Season.
+
+#### Cerberus of Polychrome Vault
+
+- Civil servant title
+- Monthly income: 7c
+- Monthly status: +7s
+- Claim title target: 15+
+- Immediate benefits:
+  - Gain a temporary F7.
+  - Gain the H7 Rich Mine, "The Polychrome Vault."
+- Ongoing benefits:
+  - Gain a temporary F7 in the Income Phase.
+  - May choose monetary policy when the Cerberus is drawn in the Station Phase.
+
+#### Marshal of Their August Judgment's Most Exalted Battery of Fusiliers
+
+- Military title, regimental leader
+- Monthly income: 10c
+- Monthly status: +12s
+- Claim title target: 15+
+- Immediate benefits:
+  - Gain a temporary F6.
+- Ongoing benefits:
+  - Gain a temporary F6 in the Income Phase.
+
+#### Escheator of the Northern Reach
+
+- Civil servant title
+- Monthly income: 6c
+- Monthly status: +6s
+- Claim title target: 14+
+- Immediate benefits:
+  - Gain a temporary F6.
+  - Gain the H6 Rich Villa, "Chancery-in-Bone."
+- Ongoing benefits:
+  - Gain a temporary F6 in the Income Phase.
+  - May choose the activity of the holdings market when the Escheator is drawn in the Station Phase.
+  - When a holding is added to the market from any source, may pay twice its size in chrisos to obtain it.
+
+#### Captain of Their Sublime Presence's Divine Sisterhood of Jezail
+
+- Military title, regimental leader
+- Monthly income: 12c
+- Monthly status: +8s
+- Claim title target: 14+
+- Immediate benefits:
+  - Gain a temporary F6.
+- Ongoing benefits:
+  - Gain a temporary F6 in the Income Phase.
+
+#### Dragoman of the Sublime Gate
+
+- Civil servant title
+- Monthly income: 5c
+- Monthly status: +5s
+- Claim title target: 12+
+- Immediate benefits:
+  - Gain a temporary F5.
+  - Gain the H5 Rich Fortress, "The Sublime Gate."
+  - May appoint another character as Hipparch of the Illustrious Uhlans of the 7th Lance if the title is not already held.
+- Ongoing benefits:
+  - Gain a temporary F5 in the Income Phase.
+  - May choose the road policy when the Dragoman is drawn in the Station Phase.
+
+#### Hipparch of the Illustrious Uhlans of the 7th Lance
+
+- Military title, regimental leader
+- Monthly income: 7c
+- Monthly status: +7s
+- Claim title target: 12+
+- Immediate benefits:
+  - Gain a temporary F5.
+- Ongoing benefits:
+  - Gain a temporary F5 in the Income Phase.
+  - May ignore the Dragoman's road policy when the policy is Closed or Tolls.
+  - May confer the benefit of ignoring Closed roads or Tolls to other characters at their discretion and with suitable inducement.
+
+#### Hetman of the Bacellae of Irregular Contarii
+
+- Military title, regimental leader
+- Monthly income: 8c
+- Monthly status: +3s
+- Claim title target: 12+
+- Immediate benefits:
+  - Gain a temporary F4.
+- Ongoing benefits:
+  - Gain a temporary F4 in the Income Phase.
+  - May raise a militia at any station level.
+  - Does not have to pay upkeep for a raised militia in the station phase.
+
+#### Claviger of the Hedonic Quarter
+
+- Civil servant title
+- Monthly income: 4c
+- Monthly status: +4s
+- Claim title target: 10+
+- Immediate benefits:
+  - Gain a temporary F4.
+  - May appoint another character as Chief of the Dimarchi if the title is not already held.
+- Ongoing benefits:
+  - Gain a temporary F4 in the Income Phase.
+  - May choose which pleasure house is closed when the Claviger is drawn in the Station Phase.
+  - May ignore either the station requirement or the entry fee when carousing at a pleasure house.
+
+#### Centurion of the Hastarii of the Eminent House
+
+- Military title, regimental leader
+- Monthly income: 4c
+- Monthly status: +6s
+- Claim title target: 10+
+- Immediate benefits:
+  - Gain a temporary F4.
+- Ongoing benefits:
+  - Gain a temporary F4 in the Income Phase.
+
+#### Chief of the Dimarchi
+
+- Military title, regimental leader
+- Monthly income: 4c
+- Monthly status: +1s
+- Claim title target: 10+
+- Immediate benefits:
+  - Gain a temporary F4.
+- Ongoing benefits:
+  - Gain a temporary F4 in the Income Phase.
+  - May ignore either the station requirement or the entry fee when carousing at a pleasure house.
+
+#### Hogreeve of the Pampas
+
+- Civil servant title
+- Monthly income: 3c
+- Monthly status: +3s
+- Claim title target: 8+
+- Immediate benefits:
+  - Gain a temporary F3.
+  - Gain the H3 Popular Garden, "The Rust Garden."
+- Ongoing benefits:
+  - Gain a temporary F3 in the Income Phase.
+  - May veto any bout of monomachy.
 
 \pagebreak
 
@@ -1597,6 +1718,8 @@ The challenger may not back out of the duel after weapons are chosen.
 
 Enemies with a Hatred of +5 or higher will always choose deadly weapons. They will not accept holdings as a wager, the wager is always life.
 
+If you are challenged to a duel in which you are outmatched in Fighting Skill, you may choose to wager your life in addition to the challengers demands. If you do, you gain a +3 bonus to your attack rolls.
+
 \pagebreak
 
 ### Initiative
@@ -1620,7 +1743,7 @@ The combatant with initiative chooses a maneuver.
 
 ### Attack
 
-Before attacking, determine the relative skill level - the difference in fighting skill between combatants. Relative skill level can never be lower than -5 or higher than +5.
+Before attacking, determine the relative skill level - the difference in fighting skill between combatants. Relative skill level can never be lower than -3 or higher than +3.
 
 Both combatants throw 2d6 and add their relative skill level and weapon bonus. If both combatants throw the same result, the result is a **Clash**. Ignore results from the attack table and see below.
 
@@ -1628,14 +1751,13 @@ Otherwise, each combatant inflicts their result on the enemy based on their mane
 
 | Result | Attack | Charge | Hew |
 | :----- | ------ | ------ | --- |
-| 5-     | --     | --     | --  |
-| 6      | w      | w      | --  |
-| 7      | w      | w      | w   |
-| 8      | ww     | ww     | ww  |
-| 9      | ww     | F      | ww  |
-| 10     | F      | F      | D   |
-| 11     | D      | D      | K   |
-| 12+    | K      | K      | K   |
+| 7-     | w      | --     | --  |
+| 8      | w      | w      | w   |
+| 9      | ww     | ww     | ww  |
+| 10     | ww     | F      | ww  |
+| 11     | F      | F      | D   |
+| 12     | D      | D      | K   |
+| 13+    | K      | K      | K   |
 
 **w** - The enemy receives a wound. A combatant with 5 wounds is unable to continue the fight.
 **ww** - Same as above, but the enemy receives two wounds.
