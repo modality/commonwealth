@@ -2,7 +2,29 @@
 
 ## v9 - 2025-08-09
 
-Additional enhancements before the big NPC actions update.
+Solidify the rules around precious things before the big NPC actions update.
+
+- Added the Precious Things section to contain rules for non-holding items.
+  - Destriers and Prostheses are described here
+  - Added Dolls, inanimate companions you can pay to enhance.
+  - Added Salamanders, terrifying creatures you can unleash on enemies.
+  - Added Tokens, important totems you must protect.
+- Station Phase
+  - Held tokens grant +4s, or +2s if the owner is dead.
+- Campaign Season
+  - Added the Sailing civilian action, which allows a character to determine a personal outcome with the Sailing assignment.
+  - NPCs in the war effort must roll to survive, based on the campaign outcome, and they now explicitly claim holdings from the market.
+  - Crashing trusts must be made whole by an investment equal to twice the station of their owner, previously the station of their owner.
+  - Insolvent trusts must be made whole by an investment equal to the station of their owner, previously 1c.
+- Dismemberment - Removed the description of how prostheses work.
+- Finance
+  - Added the ability to sell any number of holdings for 4 times their size.
+  - Moved "Create Trusts" after sell holdings.
+  - Added the ability to purchase precious things - destriers, prostheses, dolls, and salamanders.
+- Militias
+  - If you take the owner's household, you gain all dolls and tokens in their possession.
+- Monomachy
+  - Tweaked the attack table to make it easier to hit by inserting another F-F-D row at 10 and decrementing the results.
 
 ## v8 - 2025-08-03
 

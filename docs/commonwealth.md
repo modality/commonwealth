@@ -828,7 +828,7 @@ The character takes the opportunity to reallocate the holdings of those in the w
 
 Sailing is neither pro- nor anti-war. The character is not counted when determining the campaign outlook.
 
-The character takes a voyage on a ship for the duration of the campaign season, returning at the end of it having aged considerably more than three months.
+The character takes a voyage on a ship for the duration of the campaign season, returning at the end of it having aged considerably more than three months. The character determines their personal outcome using the Sailing assignment.
 
 ### Surveillance
 
@@ -897,7 +897,9 @@ Deployed characters use the following table to check for survival, decoration, p
 
 ### Survival
 
-To survive a deployment, a character must meet the target number by throwing 2d6 and adding their fighting skill. The player may choose to modify this roll for bravery or cowardice. Failure indicates death, unless in the case of a near miss - see dismemberment below.
+To survive a deployment, a character must meet the target number by throwing 2d6 and adding their fighting skill and the campaign outlook. The player may choose to modify this roll for bravery or cowardice. Failure indicates death, unless in the case of a near miss - see dismemberment below.
+
+Survival for the Sailing assignment is unaffected by the campaign outlook, and the character may not modify their roll for bravery or cowardice.
 
 #### Reckless Bravery
 
@@ -1008,7 +1010,7 @@ To survive the war effort, NPC must meet a target number based on the war's resu
 
 - Incomes are doubled for all players for the next three months.
 - Arms Dealers gain a dividend of 30c for each trust committed to the war effort.
-- NPCs must roll 6+ to survive. Surviving NPCs gain 1 Hatred for all anti-war characters.
+- NPCs must roll 5+ to survive. Surviving NPCs gain 1 Hatred for all anti-war characters.
 - After all NPC survival rolls are made, move 2 holdings from the market to each surviving NPC as they return home wealthy and buy property.
 
 \pagebreak
@@ -1758,6 +1760,8 @@ Subtract 1 from this roll if the targeted holding is a fortress.
 Subtract 1 if the targeted player has a militia raised.
 
 On a roll of 5+ you take the holding by force. Add it to your assigned holdings and gain status equal to its size. Harassing a holding increases its owner's Hatred of you by +1 and is grounds for monomachy.
+
+If you take the owner's household, you gain all dolls and tokens in their possession.
 
 \pagebreak
 
