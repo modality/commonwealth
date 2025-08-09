@@ -116,6 +116,7 @@ To create characters:
 4. Determine starting wealth
 5. Generate enemies
 6. Generate holdings
+7. Create token
 
 ### Social Class and Station
 
@@ -177,6 +178,12 @@ Characters should generate holdings until the total size of all holdings reaches
 | 1       | 2             | 6             |
 
 Choose one of your holdings to be your household. Rules for generating holdings follow this section.
+
+### Create token
+
+Each character has a important personal token - a sword, a gem, a keepsake - which serves as the focal point for their psychic and emotional life. Describe your token, which should be a reflection of the character.
+
+Tokens and the rules surrounding them are described in the Precious Things section.
 
 \pagebreak
 
@@ -240,10 +247,57 @@ Determine if the holding has any special traits. Roll 1d6 twice on the following
 **Prestigious** - Grants a monthly favor equal to its size.
 
 > **Example**
-> Ultran's player rolls a 7 for the type - the holding is a garden. They roll a 3 and a 7 for size, taking the 3. For special traits they roll 2 and 3. The garden is both prestigious and popular!
+> Ultran's player rolls a 7 for the type - the holding is a garden. They roll a 3 and a 7 for size, taking the 3. For special traits they roll 2 and 3. The garden is both popular and prestigious !
 >
 > Ultran's player notes the holding and its properties on the character sheet:
-> "Garden, prestigious, popular - H3, +2s, F3"
+> "Garden, popular, prestigious - H3, +2s, F3"
+
+\pagebreak
+
+## Precious Things
+
+Precious things may be acquired during the game, by purchasing or winning them in battle, or by stealing them from others. They do not count towards your holding limit, but if wagered or demanded in monomachy, they count as an H1.
+
+### Destrier
+
+A destrier is a fine steed capable of sprinting an entire league in under a minute. Should you fail your survival roll during campaign season, you survive but the destrier is killed. You gain a scar from your fall - treat the survival roll as a dismemberment resulting in a cosmetic disfigurement when resolving the rest of the Campaign Season.
+
+### Doll
+
+A doll is a person-sized construct, though it may take any shape. It satisfies the companionship requirement but the owner takes a flat -2s in the Station Phase just for owning one. The doll counts as your primary companion - if a companion is targeted by an NPC action, the doll is stolen. The doll is also stolen if its owner's household is taken.
+
+A doll may be enhanced with special traits, conferring the benefits to its owner.
+
+A beautiful doll grants +2s in the Station Phase, negating the penalty for having a doll companion.
+A rich doll grants chrisos equal to its owner's station in the Income Phase.
+An influential doll grants a favor its owner's station in the Income Phase.
+A vicious doll grants the owner +1 Fighting Skill.
+
+### Prostheses
+
+Prostheses replace limbs lost to dismemberment. Mechanical prostheses negate the penalty to fighting skill. Stellar-tier prostheses negate the penalty to fighting skill and increase it by an additional +1.
+
+### Salamander
+
+A salamander is a strange and dangerous creature with heat-generating properties. At any time, you may dispatch this creature to duel another character - it has a Fighting Skill of 2 and no special traits. The target gains Hatred +1 or grounds for monomachy. If the salamander survives to the third round of the duel, the target's household is destroyed by fire, along with their token and dolls.
+
+### Token
+
+Each character has a important personal token which serves as the focal point for their psychic and emotional life. A player may change the description of their character's token during the course of the game. A token is stolen if its owner's household is taken.
+
+A token held by anyone other than its owner indicates a strong imbalance in the social sphere. The holder gains all the benefits of the token, and additionally gains +4s in the Station Phase, or +2s if the owner is dead.
+
+The owner always has grounds for monomachy against the holder, or Hatred +5 if the owner is an NPC. If the owner initiates monomachy, their only demand may be the return of their token. The holder may return a token willingly to its owner, removing all grounds for monomachy and all Hatred. Tokens may not be demanded by an enemy nor wagered by their owner in monomachy.
+
+A token may be enhanced with special traits, conferring the benefits to the owner so long as they have the token.
+
+A beautiful token grants +2s in the Station Phase.
+A rich token grants chrisos equal to its owner's station in the Income Phase.
+An influential token grants a favor its owner's station in the Income Phase.
+A vicious token grants the owner +1 Fighting Skill.
+Empty, aggressive, quick, and strong tokens grant the use of the associated maneuver in combat.
+
+If a token is destroyed, its owner declines in station and immediately gains a new token.
 
 \pagebreak
 
@@ -328,25 +382,25 @@ Non-player characters are exempt from status and holdings requirements to mainta
 
 Thirteen civilian and military roles affect daily life in the Commonwealth. Players can acquire these titles using the Influence action in the Intrigue phase. Titles grant income and status, a prime motivator for characters in Commonwealth, and it is common for characters to seek and hold multiple offices.
 
-#### Benefits
+### Benefits
 
 Each title grants the holder income, status, and favors. Some titles grant holdings and powers. When you claim a title, gain its immediate benefits. You may exercise its ongoing benefits so long as you hold the title.
 
-#### Special Holdings
+### Special Holdings
 
 Some titles have associated holdings. These enter play as soon as a character receives the title.
 
-Whenever a character receives a title, associated holding moves to that character. If you lose a title, but no other character holds it, you may keep the holding until the next time someone acquires the title.
+Whenever a character receives a title, the associated holding moves to that character. If you lose a title, but no other character holds it, you may keep the holding until the next time someone acquires the title.
 
 Special holdings do not count against the holding maximum if you hold the their associated title.
 
 Special holdings are not inexorably bound to the title holder. They may be stolen, wagered, traded, and sold - they are in all ways usable as regular holdings, except for the conditions above.
 
-#### Civil Servants
+### Civil Servants
 
 Each of the civilian positions entitles the bearer to make decisions during the "actions of civil servants" portion of the Station phase. The Supreme Commander of the Armies of the Commonwealth position entitles the holder to make deployment decisions during the Campaign Season.
 
-#### Military Titles
+### Military Titles
 
 With the exception of Supreme Commander, a military title entails membership in the regiment. Check for deployment during the Campaign Season. Restrictions are somewhat relaxed and there is no maximum station constraint for the leader of a regiment.
 
@@ -436,6 +490,8 @@ The actions a character may write depend on their station.
 † A player must be engaged to write the Courtship action.
 †† Characters of any station may attend fetes, if invited.
 
+\pagebreak
+
 ### How to choose actions
 
 In order to maintain your station, you must gain status points equal to twice your station. To be promoted, you must gain status points equal to four times the next higher station.
@@ -447,8 +503,6 @@ S1 characters are unlikely to be able to afford holdings from the market, but ca
 Once S2 is reached, the **Influence** action allows characters to claim titles which grant status, income, and favors. Favors can be used to worm your way into pleasure houses above your station, granting access to better gambling prizes and new companions. Civil servant titles allow players to warp the rules of the Station phase in their favor.
 
 Finally, turn to your fellow players for help. Paying a high station friend for the privilege of joining them at an out-of-reach pleasure house is a great way to make a big splash. Once you reach S3, protect your meal ticket by using **Militias** and **Monomachy** to attack their enemies.
-
-\pagebreak
 
 ### Actions in brief
 
@@ -633,6 +687,10 @@ Each regiment grants a monthly status.
 
 Each kind of decoration obtained grants status. The Rosa Litora grants +1s, the Heptagonal Barque grants +2s and the Argent Fountain grants +3s. Only one of each medal counts - the maximum status you can gain from decorations is +6s.
 
+#### Tokens
+
+If you hold a token which is not your own, gain +4s, or +2s if the owner is dead.
+
 #### Titles
 
 Each title grants status.
@@ -752,7 +810,7 @@ The character helps to drive recruitment of warm bodies for the war effort, poss
 
 If an NPC is chosen, increase their Hatred with the player character by 1. They are added to the pool of NPCs in the war effort.
 
-Civilian characters may be drafted into any deployed regiment, regardless of station. At the end of the Campaign Season, if the conscript exceeds the station requirement, they will be discharged. Otherwise, they remain a member of the regiment. Conscripted players still receive the benefit of their civilian activity.
+Civilian characters may be drafted into any deployed regiment, regardless of station. At the end of the Campaign Season, if the conscript exceeds the station requirement, they will be discharged. Otherwise, they remain a member of the regiment. Conscripted players still receive the benefit of their civilian activity, except for Sailing.
 
 ### Debauchery
 
@@ -765,6 +823,12 @@ The character ignores the war effort and engages in underground revelry. Their s
 Looting is an anti-war activity.
 
 The character takes the opportunity to reallocate the holdings of those in the war effort. They may take one holding from up to three players and NPCs in the war effort. Increase Hatred by 1 with each NPC looted.
+
+### Sailing
+
+Sailing is neither pro- nor anti-war. The character is not counted when determining the campaign outlook.
+
+The character takes a voyage on a ship for the duration of the campaign season, returning at the end of it having aged considerably more than three months.
 
 ### Surveillance
 
@@ -824,12 +888,12 @@ After everyone has settled into their regiment, throw 1d6 on the following table
 
 Deployed characters use the following table to check for survival, decoration, promotion, and rewards. Each entry is a target number that must be met by throwing two dice and adding appropriate modifiers.
 
-|            | Training | Garrison | Patrol | Pacification | Battle | Raid | Siege |
-| :--------- | -------- | -------- | ------ | ------------ | ------ | ---- | ----- |
-| Survival   | 4+       | 5+       | 5+     | 6+           | 7+     | 8+   | 6+    |
-| Decoration | none     | 12+      | 11+    | 9+           | 5+     | 4+   | 10+   |
-| Promotion  | (7+)     | (9+)     | 8+     | 8+           | 7+     | 6+   | 8+    |
-| Reward     | 8+       | 10+      | 7+     | 7+           | 5+     | 4+   | (5+)  |
+|            | Training | Garrison | Patrol | Pacification | Battle | Raid | Siege | Sailing |
+| :--------- | -------- | -------- | ------ | ------------ | ------ | ---- | ----- | ------- |
+| Survival   | 4+       | 5+       | 5+     | 6+           | 7+     | 8+   | 6+    | 7+      |
+| Decoration | none     | 12+      | 11+    | 9+           | 5+     | 4+   | 10+   | none    |
+| Promotion  | (7+)     | (9+)     | 8+     | 8+           | 7+     | 6+   | 8+    | none    |
+| Reward     | 8+       | 10+      | 7+     | 7+           | 5+     | 4+   | (5+)  | (5+)    |
 
 ### Survival
 
@@ -877,21 +941,23 @@ Reward targets in parentheses indicate that a successful check awards two throws
 
 Once the number of rewards is determined, roll 1d6 for each reward depending on the assignment.
 
-| 1d6 | Training    | Garrison    | Patrol      | Pacification | Battle      | Raid    | Siege   |
-| :-- | ----------- | ----------- | ----------- | ------------ | ----------- | ------- | ------- |
-| 1   | Fighting +1 | Fighting +1 | Fighting +1 | Fighting +1  | Fighting +2 | 30c     | 30c     |
-| 2   | Fighting +1 | 10c         | Destrier    | Destrier     | Destrier    | 30c     | Trust   |
-| 3   | Fighting +1 | 10c         | 10c         | 20c          | Trust       | 40c     | Trust   |
-| 4   | Fighting +1 | 20c         | 10c         | 20c          | Holding     | 50c     | Holding |
-| 5   | Fighting +2 | 20c         | F4 x2       | F5 x2        | Holding     | Holding | Holding |
-| 6   | Fighting +2 | Trust       | F4 x3       | F5 x3        | F5 x3       | F6 x3   | F7 x3   |
+| 1d6 | Training    | Garrison    | Patrol      | Pacification | Battle      | Raid    | Siege   | Sailing       |
+| :-- | ----------- | ----------- | ----------- | ------------ | ----------- | ------- | ------- | ------------- |
+| 1   | Fighting +1 | Fighting +1 | Fighting +1 | Fighting +1  | Fighting +2 | 30c     | 30c     | Fighting +2   |
+| 2   | Fighting +1 | 10c         | Destrier    | Destrier     | Destrier    | 30c     | Trust   | Fighting +1   |
+| 3   | Fighting +1 | 10c         | 10c         | 20c          | Trust       | 40c     | Trust   | 10c           |
+| 4   | Fighting +1 | 20c         | 10c         | 20c          | Holding     | 50c     | Holding | 10c           |
+| 5   | Fighting +2 | 20c         | F4 x2       | F5 x2        | Holding     | Holding | Holding | Doll          |
+| 6   | Fighting +2 | Trust       | F4 x3       | F5 x3        | F5 x3       | F6 x3   | F7 x3   | Salamander x2 |
 
 Chrisos, favors, and trusts are marked normally.
 
 **Fighting +1** - Increase fighting skill by 1. Fighting skill can only be increased one time per Campaign Season, no matter how many times this result is achieved as a reward.
 **Fighting +2** - Increase fighting skill by 2. If this reward is rolled after rolling Fighting +1, you may choose it instead.
-**Destrier** - You are granted a fine steed capable of sprinting an entire league in under a minute. Should you fail your survival roll in a subsequent campaign, you survive but the destrier is killed. Treat the roll as the dismemberment result.
+**Destrier** - You are granted a destrier.
+**Doll** - You have come into possession of a doll.
 **Holding** - Immediately generate a new random holding.
+**Salamander x2** - You have come into possession of two salamanders.
 
 \pagebreak
 
@@ -918,32 +984,32 @@ If no player characters participated in the war, throw 1d6 and add the survival 
 | 4-6   | Victory         |
 | 7+    | Total Victory   |
 
+To survive the war effort, NPC must meet a target number based on the war's result by throwing 2d6 and adding their fighting skill. NPCs who don't survive die in the war, and their holding are moved to the market.
+
 ### Crushing Defeat
 
 - Civilians who engaged in Conscription and Surveillance lose 1 Station.
-- Trusts committed to Arms Dealing crash in value. Each trust must be made whole by an investment of chrisos equal to the station of its owner or be dissolved.
-- Two NPCs in the war effort die, and their holdings are moved to the market.
-- Surviving NPCs gain 1 Hatred for all civilians.
+- Trusts committed to Arms Dealing crash in value. Each trust must be made whole by an investment of chrisos equal to twice the station of its owner or be dissolved.
+- NPCs must roll 9+ to survive. Surviving NPCs gain 1 Hatred for all civilians.
 
 ### Defeat
 
-- Trusts committed to Arms Dealing become insolvent. Each trust must be made whole by an investment of 1c or be dissolved.
-- One NPC in the war dies, their holdings are moved to the market
-- Surviving NPCs gain 1 Hatred for all pro-war characters.
+- Trusts committed to Arms Dealing become insolvent. Each trust must be made whole by an investment of chrisos equal to the station of its owner or be dissolved.
+- NPCs must roll 8+ to survive. Surviving NPCs gain 1 Hatred for all pro-war characters.
 
 ### Victory
 
 - Incomes are doubled for all characters in the next month.
 - Arms Dealers gain a dividend of 10c for each trust committed to the war effort.
-- Surviving NPCs gain 1 Hatred for all anti-war characters.
-- Remove 1 holding from the market as wealthy NPCs return home and buy property.
+- NPCs must roll 6+ to survive. Surviving NPCs gain 1 Hatred for all anti-war characters.
+- After all NPC survival rolls are made, move 1 holding from the market to each surviving NPC as they return home wealthy and buy property.
 
 ### Total Victory
 
 - Incomes are doubled for all players for the next three months.
 - Arms Dealers gain a dividend of 30c for each trust committed to the war effort.
-- Surviving NPCs gain 1 Hatred for all anti-war characters.
-- The market is cleared as wealthy NPCs return home and buy property.
+- NPCs must roll 6+ to survive. Surviving NPCs gain 1 Hatred for all anti-war characters.
+- After all NPC survival rolls are made, move 2 holdings from the market to each surviving NPC as they return home wealthy and buy property.
 
 \pagebreak
 
@@ -967,7 +1033,7 @@ To determine the results of dismemberment, throw 2d6 and consult the following t
 
 A combatant who suffers dismemberment incurs a penalty of -2 to their fighting skill. Cosmetic disfigurement does not incur this consequence.
 
-Characters may eliminate this penalty by being fitted with an expensive prosthesis. Mechanical prostheses can be had by any character for 20c. Stellar-tier prostheses may be purchased for 40c by characters S6 or higher. These negate the penalty to fighting skill and increase it by an additional +1.
+Characters may eliminate this penalty by purchasing an expensive prosthesis with the Finance action.
 
 ### Tiebreaking
 
@@ -1351,21 +1417,38 @@ _Benefits: trusts, holdings, and chrisos from dissolved trusts_
 
 #### Procedure
 
-1. Create trusts
-2. Dissolve trusts
-3. Purchase a holding
-
-### Create trusts
-
-You may create any number of trusts. To create a trust, spend five times your station to create a trust holding which is the same size as your station. This holding's size grows as your station changes and is always equal to the creator's station.
+1. Dissolve trusts
+2. Sell holdings
+3. Create trusts
+4. Purchase a holding
+5. Purchase precious things
 
 ### Dissolve trusts
 
 You may dissolve any number of trusts. When dissolving a trust, gain four times your station in chrisos and remove the trust from the game.
 
+### Sell holdings
+
+You may sell any number of holdings. When selling a holding, gain four times its size in chrisos and add it to the top of the market.
+
+### Create trusts
+
+You may create any number of trusts. To create a trust, spend five times your station to create a trust holding which is the same size as your station. This holding's size grows as your station changes and is always equal to the creator's station.
+
 ### Purchase a holding
 
 You may purchase a holding from the market by spending five times its size in chrisos. It may also be purchased by spending a trust of equal or greater size.
+
+### Purchase precious things
+
+You may purchase any number of precious things.
+
+Destriers may be purchased for 20c.
+Mechanical prostheses may be purchased for 20c to replace a missing limb.
+Dolls may be purchased for 30c.
+Dolls and tokens may be enhanced for 30c.
+Salamanders may be purchased for 30c by characters S6 or higher.
+Stellar-tier prostheses may be purchased for 40c by characters S6 or higher to replace a missing limb.
 
 \pagebreak
 
@@ -1422,6 +1505,8 @@ Spend a favor to modify an NPC's Hatred with any character by +1. The favor may 
 
 Spend a favor to court an NPC with whom you aren't already engaged. The favor must exceed the character's station, and it doesn't apply to the courtship roll. You must spend chrisos as normal.
 
+\pagebreak
+
 #### Other uses
 
 You may spend favors to subvert rules, grant bonuses, and move or change titles and holdings, provided all players agree. The following rules of thumb can help you adjudicate these uses.
@@ -1433,8 +1518,6 @@ If you spend a favor to produce an effect similar to an existing rule, the cost 
 You may introduce an element of chance and require a die roll to meet a certain target number. You may use character station, favor level, chrisos, and holding size to modify this roll.
 
 The cost of subverting the rules should be thematically appropriate. You may describe your action in fictional terms and work backwards to the arrive at the cost.
-
-\pagebreak
 
 ### Claim title
 
@@ -1521,6 +1604,8 @@ Claiming a title which another character already holds is grounds for monomachy.
 - Ongoing benefits:
   - Gain a temporary F6 in the Income Phase.
 
+\pagebreak
+
 #### Escheator of the Northern Reach
 
 - Civil servant title
@@ -1573,6 +1658,8 @@ Claiming a title which another character already holds is grounds for monomachy.
   - May ignore the Dragoman's road policy when the policy is Closed or Tolls.
   - May confer the benefit of ignoring Closed roads or Tolls to other characters at their discretion and with suitable inducement.
 
+\pagebreak
+
 #### Hetman of the Bacellae of Irregular Contarii
 
 - Military title, regimental leader
@@ -1610,6 +1697,8 @@ Claiming a title which another character already holds is grounds for monomachy.
   - Gain a temporary F4.
 - Ongoing benefits:
   - Gain a temporary F4 in the Income Phase.
+
+\pagebreak
 
 #### Chief of the Dimarchi
 
@@ -1751,10 +1840,11 @@ Otherwise, each combatant inflicts their result on the enemy based on their mane
 
 | Result | Attack | Charge | Hew |
 | :----- | ------ | ------ | --- |
-| 7-     | w      | --     | --  |
-| 8      | w      | w      | w   |
-| 9      | ww     | ww     | ww  |
-| 10     | ww     | F      | ww  |
+| 6-     | w      | --     | --  |
+| 7      | w      | w      | w   |
+| 8      | ww     | w      | ww  |
+| 9      | ww     | F      | ww  |
+| 10     | F      | F      | D   |
 | 11     | F      | F      | D   |
 | 12     | D      | D      | K   |
 | 13+    | K      | K      | K   |

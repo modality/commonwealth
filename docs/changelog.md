@@ -1,5 +1,9 @@
 # Changelog
 
+## v9 - 2025-08-09
+
+Additional enhancements before the big NPC actions update.
+
 ## v8 - 2025-08-03
 
 Most playtest feedback integrated.
