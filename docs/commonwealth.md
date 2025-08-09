@@ -374,6 +374,10 @@ Non-player character holdings exist to be acquired by player characters. If this
 
 Non-player characters are exempt from status and holdings requirements to maintain their station.
 
+### Create token
+
+NPCs also create a token, and it is enhanced with the same special traits they have, if any. NPCs do not gain any benefits from enhanced tokens.
+
 \pagebreak
 
 ## Titles

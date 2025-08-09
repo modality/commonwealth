@@ -4,6 +4,7 @@
 
 Solidify the rules around precious things before the big NPC actions update.
 
+- Characters and NPCs alike must create Tokens.
 - Added the Precious Things section to contain rules for non-holding items.
   - Destriers and Prostheses are described here
   - Added Dolls, inanimate companions you can pay to enhance.
