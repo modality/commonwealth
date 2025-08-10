@@ -631,27 +631,244 @@ A player-hogreeve may take issue with any character's standing for monomachy, ve
 
 \pagebreak
 
-### Actions of enemies
+### Actions of NPCs
 
-If the Hogreeve of the Pampas has been drawn, your enemies are satisfied and do not lash out this month. No new enemies are made this month.
+If the Hogreeve of the Pampas has been drawn, NPCs are satisfied and do not take an action this month. No new enemies are made this month.
 
-Player characters without any enemies should throw 1d6. On a 5+, their actions during the Intrigue Phase have offended a random non-player character, increasing their Hatred by +1.
+Player characters without any enemies should throw 1d6. On a 5+, their actions during the Intrigue Phase have offended a random non-player character, increasing their Hatred by +1. Then throw 3d6 for each NPC and arrange the dice in ascending order to determine what the enemy has been up to this month.
 
-Then, throw 2d6 for each of your enemies and consult the following table.
+Events with an asterisk are grounds for monomachy against affected players.
+If more than one character is tied for most-hated enemy, the action affects all of them.
+NPCs are not subject to title or station restrictions.
+If some part of an action is impossible, ignore that part.
+If an action affects players and NPCs, the players may determine an order of events favorable to players.
+If players cannot agree on an order of events, they can always duel.
 
-| 2d6 | Enemy Action                                                                              |
-| :-- | ----------------------------------------------------------------------------------------- |
-| 2   | Treachery - If the enemy is S3 or higher, they duel your companion if you have one.       |
-| 3   | Lechery - Your companion gets Amor -1 with you an Amor +1 with the enemy.                 |
-| 4   | Self-aggrandizement - The enemy increases a level in Station.                             |
-| 5   | Vile Slander - You lose status this month equal to your enemy's Station.                  |
-| 6-8 | Venomous Correspondence - Your enemy sends you nasty and insulting letters.               |
-| 9   | Swindling - The enemy has stolen an amount of chrisos equal to their station.             |
-| 10  | Augmentation - The enemy has increased their Fighting Skill by 1.                         |
-| 11  | Usurpation - The enemy steals a title you hold provided you did not claim it this month.  |
-| 12  | Annexation - If the enemy is S3 or higher, their militias steal a holding of your choice. |
+#### 1-1-1: Gruesome Accident
 
-All actions besides Self-aggrandizement, Venemous Correspondence, and Augmentation are grounds for monomachy.
+The NPC is dismembered twice per the usual procedure. If they survive and are S6 or higher, they replace any missing parts with stellar-tier prostheses and decline in station.
+
+#### 1-1-2: One of Us
+
+The NPC moves to The Pavonine Gate, loses all Hatred with their enemies, and declines in station.
+
+#### 1-1-3: Seething
+
+The NPC gains Hatred +1 for all enemies.
+
+#### 1-1-4: The Object of Vengeance
+
+The NPC gains Hatred +2 for their most hated enemy, and loses Hatred and Amor for all other characters.
+
+#### 1-1-5: An Upwelling of Emotion
+
+The NPC's Hatred for their most hated enemy is replaced with an equal level of Amor.
+
+#### 1-1-6: A Flood of Resentment
+
+The NPC's Amor for their most loved companion is replaced with an equal level of Hatred.
+
+#### 1-2-2: Usurpation \*
+
+The NPC steals the military title of their most hated enemy, provided they did not claim it this month.
+
+#### 1-2-3: Slumming it at the Gate
+
+The NPC moves to The Pavonine Gate.
+
+#### 1-2-4: Purchasing a Commission
+
+The NPC claims the lowest available military title, losing their previous military title if they held one.
+
+#### 1-2-5: Rusty
+
+The NPC's Fighting Skill decreases by 1.
+
+#### 1-2-6: Augmentation
+
+The NPC's Fighting Skill increases by 1.
+
+#### 1-3-3: The New Regime \*
+
+The NPC steals the civil title of their most hated enemy, provided they did not claim it this month.
+
+#### 1-3-4: Appointment
+
+The NPC claims the lowest available civil title, losing their previous civil title if they held one.
+
+#### 1-3-5: Student of the Golden Science
+
+The NPC moves to Golden Galleon.
+
+#### 1-3-6: Betting the Farm
+
+The NPC loses a random holding to the market.
+
+#### 1-4-4: Professor Midas
+
+The NPC moves to Golden Galleon, gains the Rich trait, and takes a holding from the bottom of the market.
+
+#### 1-4-5: Purchase
+
+The NPC takes a holding from the bottom of the market.
+
+#### 1-4-6: Swindle \*
+
+The NPC steals chrisos equal to their station from their most hated enemy.
+
+#### 1-5-5: Sting \*
+
+The NPC steals chrisos equal to their station from all of their enemies.
+
+#### 1-5-6: Fizzle \*
+
+The NPC attempts some scheme and fails. Their most hated enemy gains chrisos equal to the NPC's station.
+
+#### 1-6-6: Fiasco \*
+
+The NPC attempts some grand scheme and fails spectacularly. Each of their enemies gains chrisos equal to the NPCs station and the NPC loses a holding to the market.
+
+#### 2-2-2: A Very Normal Death
+
+The NPC is cracking around in their spanking new fiacre when it is overturned. They die in front of many witnesses.
+
+#### 2-2-3: New Fixation
+
+The NPC gains Amor +1 with a non-enemy player character, chosen at random.
+
+#### 2-2-4: Conduct Unbecoming \*
+
+The NPC reveals or fabricates information leading to their most hated NPC losing their highest decoration
+
+#### 2-2-5: A Slight Thaw
+
+The NPC loses one level of Hatred for their most hated enemy.
+
+#### 2-2-6: Vile Slander \*
+
+All of the NPC's enemies lose status equal to the NPC's station, and the NPC increases in station.
+
+#### 2-3-3: Faux Pas \*
+
+All of the NPCs enemies gain status equal to the NPC's station, and the NPC declines in station.
+
+#### 2-3-4: Powdered, Studded, and Scintillating
+
+The NPC moves to House Chatoyant.
+
+#### 2-3-5: Veiled Insult \*
+
+The NPC's most hated enemy loses status equal to the NPC's station.
+
+#### 2-3-6: Failed Insult \*
+
+The NPC's most hated enemy gains status equal to the NPC's station.
+
+#### 2-4-4: Glaciation
+
+The NPC moves to House Chatoyant, gains the Empty and Beautiful traits, losing all others, and loses all Amor with all their companions.
+
+#### 2-4-5: Venomous Correspondence
+
+The NPC sends nasty and insulting letters to their most hated enemy.
+
+#### 2-4-6: Red and Wet in the Pit
+
+The NPC moves to The Sixth House.
+
+#### 2-5-5: Instant Satisfaction \*
+
+The NPC duels another NPC, chosen at random, and increases in station if they win. This is grounds for monomachy if the target is your companion.
+
+#### 2-5-6: Long-awaited Satisfaction \*
+
+The NPC duels their most hated enemy, and increases in station if they win. This is grounds for monomachy if the target is your companion.
+
+#### 2-6-6: Cortex Removal Procedure
+
+The NPC moves to The Sixth House, gains the Vicious and Aggressive traits, losing all others. They lose all Amor and Hatred, and immediately duel one random player character.
+
+#### 3-3-3: A Highly-unusual Death
+
+The NPC dies under mysterious circumstances. Any of their companions with Amor gain Hatred +1 with the late NPC's most hated enemy.
+
+#### 3-3-4: Fallen
+
+The NPC declines in station.
+
+#### 3-3-5: Self-aggrandizement
+
+The NPC increases in station.
+
+#### 3-3-6: Sending a Message \*
+
+The NPC engineers the destruction of destriers owned by their most hated enemy.
+
+#### 3-4-4: Conspiracy
+
+If the NPC's most hated enemy has other enemies, the NPC gains Amor +1 with those characters.
+
+#### 3-4-5: Cavorting Cloven-hoofed
+
+The NPC moves to Dome of Delectation.
+
+#### 3-4-6: Lechery \*
+
+If the NPC's most hated enemy has a companion, the companion gets Amor -1 with the enemy and Amor +1 with the NPC.
+
+#### 3-5-5: Pleasure Principal
+
+The NPC moves to Dome of Delectation, gains the Strong and Quick traits, losing all others, and gains Amor +1 with all player characters.
+
+#### 3-5-6: New Paramour
+
+The NPC gains Amor +1 with another NPC, chosen at random.
+
+#### 3-6-6: Poppet
+
+The NPC acquires a doll and loses 1 level of Amor with all companions. If they already have a doll, it is enhanced.
+
+#### 4-4-4: The Stranger
+
+The NPC disappears. Their holdings is claimed by a new NPC with two station less than the NPC and two more Fighting Skill than the NPC. This NPC has Hatred +1 for every one of the late NPCs enemies and companions.
+
+#### 4-4-5: The Living Weapon \*
+
+The NPC dispatches a salamander to duel their most hated enemy.
+
+#### 4-4-6: Annexation \*
+
+The NPC's militias steal a holding from their most hated enemy.
+
+#### 4-5-5: Treachery \*
+
+The NPC duels the companion of their most hated enemy. This is grounds for monomachy if the target is your companion.
+
+#### 4-5-6: Betwixt
+
+The NPC moves to The Mirror Galleries.
+
+#### 4-6-6: Moving in Circles Exalted
+
+The NPC moves to The Mirror Galleries, gains the Influential trait and increases in station.
+
+#### 5-5-5: A Very Lonely Person
+
+The NPC dies, leaving 10 chrisos to all of their enemies.
+
+#### 5-5-6: Nefarious Villainry \*
+
+The NPC acquires the token of their most hated enemy, no matter who is currently holding it.
+
+#### 5-6-6: Slipping
+
+The NPC loses their token to another NPC, chosen at random.
+
+#### 6-6-6: A Secret Shrine
+
+The NPC dies, leaving 20 chrisos, their household, and their token to their most hated enemy.
+
+\pagebreak
 
 ### Performance of trusts
 
@@ -664,8 +881,6 @@ If the Cerberus was not drawn, players gain 1c from each of their trusts.
 Player characters must spend chrisos equal to the station of any attached companions if they are able. Rich companions do not require upkeep. Companions which are not kept up take an Amor -1 penalty, and become unengaged if Amor/Hatred reaches 0/0.
 
 Player characters must spend 6c if they have a militia raised if they are able. Militias which are not kept up are disbanded.
-
-\pagebreak
 
 ### Tally status
 
@@ -947,19 +1162,19 @@ Reward targets in parentheses indicate that a successful check awards two throws
 
 Once the number of rewards is determined, roll 1d6 for each reward depending on the assignment.
 
-| 1d6 | Training    | Garrison    | Patrol      | Pacification | Battle      | Raid    | Siege   | Sailing       |
-| :-- | ----------- | ----------- | ----------- | ------------ | ----------- | ------- | ------- | ------------- |
-| 1   | Fighting +1 | Fighting +1 | Fighting +1 | Fighting +1  | Fighting +2 | 30c     | 30c     | Fighting +2   |
-| 2   | Fighting +1 | 10c         | Destrier    | Destrier     | Destrier    | 30c     | Trust   | Fighting +1   |
-| 3   | Fighting +1 | 10c         | 10c         | 20c          | Trust       | 40c     | Trust   | 10c           |
-| 4   | Fighting +1 | 20c         | 10c         | 20c          | Holding     | 50c     | Holding | 10c           |
-| 5   | Fighting +2 | 20c         | F4 x2       | F5 x2        | Holding     | Holding | Holding | Doll          |
-| 6   | Fighting +2 | Trust       | F4 x3       | F5 x3        | F5 x3       | F6 x3   | F7 x3   | Salamander x2 |
+| 1d6 | Training | Garrison | Patrol   | Pacification | Battle   | Raid    | Siege   | Sailing       |
+| :-- | -------- | -------- | -------- | ------------ | -------- | ------- | ------- | ------------- |
+| 1   | FS +1    | FS +1    | FS +1    | FS +1        | FS +2    | 30c     | 30c     | FS +2         |
+| 2   | FS +1    | 10c      | Destrier | Destrier     | Destrier | 30c     | Trust   | FS +1         |
+| 3   | FS +1    | 10c      | 10c      | 20c          | Trust    | 40c     | Trust   | 10c           |
+| 4   | FS +1    | 20c      | 10c      | 20c          | Holding  | 50c     | Holding | 10c           |
+| 5   | FS +2    | 20c      | F4 x2    | F5 x2        | Holding  | Holding | Holding | Doll          |
+| 6   | FS +2    | Trust    | F4 x3    | F5 x3        | F5 x3    | F6 x3   | F7 x3   | Salamander x2 |
 
 Chrisos, favors, and trusts are marked normally.
 
-**Fighting +1** - Increase fighting skill by 1. Fighting skill can only be increased one time per Campaign Season, no matter how many times this result is achieved as a reward.
-**Fighting +2** - Increase fighting skill by 2. If this reward is rolled after rolling Fighting +1, you may choose it instead.
+**FS +1** - Increase fighting skill by 1. Fighting skill can only be increased once per Campaign Season, no matter how many times this result is achieved as a reward.
+**FS +2** - Increase fighting skill by 2. If this reward is rolled after rolling Fighting +1, you may choose it instead.
 **Destrier** - You are granted a destrier.
 **Doll** - You have come into possession of a doll.
 **Holding** - Immediately generate a new random holding.
