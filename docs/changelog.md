@@ -1,5 +1,12 @@
 # Changelog
 
+## v10 - 2025-08-09
+
+NPC actions update.
+
+- Changed Enemy Actions to NPC actions. Each NPC takes one action at the end of the month, instead of a character rolling for all of their enemies.
+- Changed NPC actions from a 2d6 table to a list of 56 actions based on a Tabla-style die roll.
+
 ## v9 - 2025-08-09
 
 Solidify the rules around precious things before the big NPC actions update.
