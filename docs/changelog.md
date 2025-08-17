@@ -1,5 +1,7 @@
 # Changelog
 
+## v11 - 2025-08-17
+
 ## v10 - 2025-08-09
 
 NPC actions update.
