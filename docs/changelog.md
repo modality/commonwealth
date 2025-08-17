@@ -2,6 +2,24 @@
 
 ## v11 - 2025-08-17
 
+How to play update.
+
+- The rules no longer assume a basic knowledge of tabletop roleplaying games and dice notation.
+- Added a section on how to read dice results.
+- Added a section on how to interpret dice results as a narrative
+- Added multiple descriptions of different ways to play
+  - Added a tutorial for solo play
+  - Added a section on playing with friends
+  - Added a section on play-by-post
+- Removed "Sex and romance in Commonwealth" - I don't want an audience that can't grasp subtext
+- Removed rules for enhancing tokens - too fiddly
+- Tied up loose ends by including dolls and tokens in Income and Station Phase rules
+- Carousing
+  - House Chatoyant Tabla prizes now grant two of the favor instead of one
+  - The Mirror Galleries Tabla prizes now grant two of the favor instead of one
+- Enlisting
+  - Enlisting in a regiment improves Fighting Skill by 1
+
 ## v10 - 2025-08-09
 
 NPC actions update.
