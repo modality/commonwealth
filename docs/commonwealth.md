@@ -25,17 +25,143 @@ _Commonwealth_ is a simulation and resource management game depicting social cli
 - Paper and pencils
 - Three six-sided dice
 
-Index cards can help to track titles and holdings which frequently change hands. Counters or cubes in different colors can help to track chrisos and status.
-
-These rules assume basic knowledge of tabletop roleplaying games and dice notation.
-
-## How and why to play
+Index cards can help to track titles and holdings which frequently change hands. Counters or cubes in different colors can help to track chrisos and status. If you are playing over the internet, you can use a drawing app, shared document, or spreadsheet instead of physical tokens to track this information.
 
 _Commonwealth_ is built to tell an interesting story of power and intrigue. No one player takes the role of game master or referee in this game. Instead, the story unfolds as you interpret throws of the dice.
 
 There are plenty of opportunities for conflict between players in this game. But it is easy enough to make enemies among the contingent of non-player characters. You will find that you have an easier time in low stations if you align yourself with the other players.
 
 There is no end goal, but you may decide on one such as "the first character to reach S9" or "the first character to buy an H10 palace." As you will see, these goals are outside what the game can produce on its own. However, there is no reason you cannot interpret the rules just as you read the results of the dice.
+
+## How to read dice results
+
+This game only uses six-sided dice.
+
+"Xd6" means to throw X six-sided dice, adding the values to produce the result. A throw of 2d6 with the dice displaying 2 and 5 would be a result of 7.
+
+"3d6 arranged in ascending order" produces a wide variety of results. Dice displaying 4, 1, and 2 would be a result of "1-2-4." Dice displaying 3, 5, and 3 would be a result of "3-3-5."
+
+This game has many tables to look up the meaning of a numeric result. When a table has an entry of "6+" it means "6 or higher." An entry of "3-" means "3 or lower." An entry of "6-8" means "between 6 and 8, inclusive."
+
+## How to "read" dice results
+
+_Commonwealth_'s procedures answer simple questions about what happened in the world of the game, but players must interpret the numeric results in order to understand the color and meaning of these events.
+
+Many procedures ask you to roll some dice and compare the numeric result to a target number. If the result meets or exceeds the target, the character is successful at their task. But it is the degree to which the numeric result exceeded or missed the target number reflects the tenor of the event.
+
+> **Example**
+> Ultran is attempting to enlist in the Hastarii of the Eminent House. Ultran will roll 2d6 and add their station and fighting skill, hoping to achieve 8+.
+>
+> Ultran rolls a 1 and a 4 on the dice, add their station (2), and fighting skill (1), for a result of exactly 8. This is a dismal showing on Ultran's part - they are accepted into the Hastarii, but just barely. Perhaps they thought they could breeze into the regiment, but it turns out they can't even tell which side is the business end of the energy spear!
+
+The true nature of events might also be revealed when taken together.
+
+> **Example**
+> Elpidius, of low station and great ambition, writes the Enlisting action three times, hoping that at least one attempt will net him a spot in the Illustrious Uhlans of the 7th Lance. He fails miserably due to a run of bad luck on the dice.
+>
+> However, Elpidius is rich in Favors. In the next month, Elpidius writes the Influence action, rolls very well, and claims the title of Hipparch of Uhlans, becoming their chief officer.
+>
+> This reveals something about Elpidius's nature - he's a feeble paper-pusher who doesn't know his way around a horse. Later, in the Campaign Season, his failure to survive can only be interpreted as a fall from his mount as it charged across the battle plain at 150 miles per hour.
+
+## How to start playing Commonwealth
+
+Commonwealth can be played solo but it is more enjoyable with friends. It can be played with any number of players.
+
+It is likely that you have some familiarity with tabletop roleplaying. Unlike most games in that format, Commonwealth's procedures do not require one player to sit apart from the others, acting as a referee and presenting the world. All players can create and control characters in this game.
+
+It is useful for one person to familiarize themselves with the rules and act as a facilitator, saying what phase is beginning and answering questions. After about an hour of play, most players will be able to flip through the rules describing their action and follow the instructions in the order presented.
+
+It is recommended to play solo for an hour or two to get a sense of the rules, and then to create NPCs and invite your friends.
+
+### The solo game
+
+Start by flipping to the Carousing section and learning the rules of Tabla, the gambling game. See if you can win any chrisos or the grand prize by wagering multiple tickets in a single game.
+
+After playing a few rounds of Tabla, create a character and their holdings. Then create an NPC. Be sure to name the characters and their holdings. This NPC could end up being your adversary or your lover, so be respectful. For this first game, you can say the NPC is located at The Pavonine Gate, the entry level pleasure house.
+
+Now you will play through a Social Season, which is made up of three phases: Income, Intrigue, and Station. In the Income Phase, generate money and favors based on your household and station. Next, start the Intrigue Phase, writing four actions, one for each week in the month. For your first turn, write these four actions:
+
+- This and That
+- Enlisting
+- Carousing - The Pavonine Gate
+- Carousing - Orchid House
+
+Now, for each action, flip to the appropriate section and follow the procedures. In addition to your money, keep track of any status points (+1s and -1s) that you gain during the Intrigue Phase - you will gain or lose at least one with This and That.
+
+Try gambling at The Pavonine Gate and plan on Courting the NPC there. Then go to Orchid House to satisfy your need for companionship. Once you've done these actions, return to this page and continue.
+
+. . .
+
+How did it go? Did you successfully join a regiment? Did you have enough money to gamble, court, and go to Orchid House? In addition to these minor victories and setbacks, we will determine your character's overall social level in the Station Phase.
+
+Follow the procedures for the Station Phase to score status points. Draw and resolve civil servants, resolve the action for the NPC, and finally tally status points and see if you were promoted. If you went up a level in Station, you should consider that a great success. You will have new actions available to write in the next month. If your Station stayed at the same level or declined, you'll surely have better luck next month.
+
+After playing the Social Season three times, you can play a single Campaign Season. This season has even higher risks and rewards, and can drastically change the social landscape.
+
+### Playing with friends
+
+Once you have a handle on the game, invite some friends to play in-person or over the internet. You can save a lot of time by generating the NPCs and their holdings ahead of time, one for each player.
+
+Start by teaching them Tabla, then create characters and go through the Social Season. With multiple players, you can all get ahead by cooperating - coordinating actions, splitting the cost of entry at pleasure houses, and by not threatening to steal each other's titles.
+
+When playing together, make sure to "read" the events of the game and tell the story of what is happening to these characters. It should become increasingly obvious that Commonwealth characters are amoral scoundrels. Your early alliances will melt away as one player's NPC lover becomes another player's most hated enemy.
+
+This can game be frustrating due to bad luck and limited resources. You might be killed by another character in an unavoidable duel. Be ready for this. Players should gird themselves for some amount of loss, and take the stance of voyeurs relishing the lurid details of a gothic novel or exploitation film.
+
+This game encourages cooperation but allows for player vs. player competition. It is important to have everyone on the same page as to whether this is a friendly game or competitive game. It is very easy to immiserate other players, and these actions can be turned on you as well. Be respectful of one another and set expectations ahead of time.
+
+### Play-by-post
+
+Commonwealth works in an asynchronous format. It is recommended that you play synchronously for a couple of hours to teach the game before inviting someone to play-by-post. Here are the questions you need to consider when playing in this format.
+
+#### Who facilitates?
+
+One player should take the role of facilitator. Every day in the morning, announce the day's events. In the Station Phase, the facilitator resolves the Civil Servants and NPC actions. In the Campaign Phase, the facilitator resolves Deployments and Assignments, and determines the Campaign Outcome.
+
+#### How do you track dice rolls?
+
+Because people are playing unsupervised, you may get the idea that you need to keep track of each other's dice rolls in order to prevent cheating. Try to put this aside. Your friends can be trusted to do the right thing. I encourage you not to deprive them of the joy of rolling physical dice.
+
+If you are playing with anonymous and unknown quantities, you may decide to use a website such as Roll Dice With Friends or a dice rolling chatbot to supply random rolls where everyone can see them.
+
+#### What is the schedule?
+
+The schedule comes down to players' availability and desired cadence. You may want everyone to be present during a specific block of time, or you may have no fixed hours. You may proceed with the next phase as soon as everyone has finished taking their turns, or you may assign phases to specific days of the week.
+
+The following schedule plays one season per week, and has a time commitment of about an hour a day. It is flexible around weekends. If you want to play on weekends, shift the schedule to play from Thursday to Sunday.
+
+**Social Season**
+
+- Monday: Income Phase and Write Actions
+- Tuesday: Intrigue Actions 1 and 2
+- Wednesday: Intrigue Actions 3 and 4
+- Thursday: Station Phase
+
+**Campaign Season**
+
+- Monday: Deployments and Civilian Activities
+- Tuesday: Assignments and Personal Outcomes
+- Wednesday: Campaign Outcome
+
+#### How do you resolve overlapping actions?
+
+Players will need to coordinate closely for actions which occur simultaneously, and they may have to wait until someone is available to answer questions. You should encourage players to communicate when they will be available to resolve overlap.
+
+Per the rules, tiebreaking is resolved with a duel if players cannot come to an agreement on the order of operations. It's easiest to resolve duels synchronously.
+
+A facilitator can help by calling out possible areas of overlap. Following the above schedule, overlap is visible by the end of the day on Monday, and the facilitator can mention it in the morning announcement on Tuesday and Wednesday. The most common kinds of overlap are:
+
+- When visiting a Pleasure House together, ensuring that sufficient chrisos and favors are spent to gain entry
+- Courtship attempts in Pleasure Houses
+- Title claims during the Influence action
+- Purchasing the same holding with the Finance actions
+- Monomachy with NPCs or each other
+
+#### How do you handle absences?
+
+Life will intrude on a long-running game. If a player is absent for a week, consider whether you want their characters to continue with another player controlling them or if it's OK for them to fade to the background for a while. The players should agree ahead of time whether it's OK to go after another player's holdings in their absence or if they are considered "safe."
+
+There are no ill effects on the game if an absent player's character is exempt from status requirements, takes no actions, and maintains their station level during a Social Season. Campaign Season is different, and it's recommended that they allow another player to control their character.
 
 ## What is best in life?
 
@@ -93,14 +219,6 @@ $tabularray columns=1,7
 | F2, F8   | Favors of a certain station, i.e. "station 2 favor" and "station 8 favor"                           |
 | Month    | A month in game time, represented by an entire sequence of the Income, Intrigue, and Station phases |
 | Turn     | A week, represented in the Intrigue phase by all players taking an action                           |
-
-## Sex and romance in Commonwealth
-
-Commonwealth depicts a world where, much like ours, sex and romance are heavily policed and often transactional. These systems are not held up as an ideal, they are meant to model characters who see romance as a means to accrue wealth and status.
-
-Throughout this game, you will find that you are telling yourself stories that explain what happened following a throw of the dice. You are invited to interpret what the courtship rules mean, and what world they depict - whether romance is heavy, soap opera melodrama or ice cold and for appearances only. Does a failed courtship roll mean that you failed to impress your companion, or does it mean that you could not find a moment alone, away from prying eyes? You are also free to add and subtract rules to suit your taste, for example: penalizing or prohibiting multiple attempts at courting the same companion after a failed attempt.
-
-Physical attraction, gender presentation and gender roles are intentionally left open for players to decide - decide them. You may designate certain pairings as forbidden, creating enemies and levying appropriate penalties to status if discovered. Or you may stick with the default where any character is capable of courting any other character without consequences.
 
 \pagebreak
 
@@ -229,7 +347,7 @@ To determine the size of a holding, roll 1d6+1 twice and take the lower of the t
 
 \pagebreak
 
-### Special Traits
+### Special traits
 
 Determine if the holding has any special traits. Roll 1d6 twice on the following table. Ignore duplicate results, do not reroll.
 
@@ -287,21 +405,13 @@ Each character has a important personal token which serves as the focal point fo
 
 A token held by anyone other than its owner indicates a strong imbalance in the social sphere. The holder gains all the benefits of the token, and additionally gains +4s in the Station Phase, or +2s if the owner is dead.
 
-The owner always has grounds for monomachy against the holder, or Hatred +5 if the owner is an NPC. If the owner initiates monomachy, their only demand may be the return of their token. The holder may return a token willingly to its owner, removing all grounds for monomachy and all Hatred. Tokens may not be demanded by an enemy nor wagered by their owner in monomachy.
+The owner of a token always has grounds for monomachy against the holder, or Hatred +5 if the owner is an NPC. If the owner initiates monomachy, their only demand may be the return of their token. The holder may return a token willingly to its owner, removing all grounds for monomachy and all Hatred. Tokens may not be demanded by an enemy nor wagered by their owner in monomachy.
 
-A token may be enhanced with special traits, conferring the benefits to the owner so long as they have the token.
-
-A beautiful token grants +2s in the Station Phase.
-A rich token grants chrisos equal to its owner's station in the Income Phase.
-An influential token grants a favor its owner's station in the Income Phase.
-A vicious token grants the owner +1 Fighting Skill.
-Empty, aggressive, quick, and strong tokens grant the use of the associated maneuver in combat.
-
-If a token is destroyed, its owner declines in station and immediately gains a new token.
+If a token is destroyed, its owner declines in station and creates a new token.
 
 \pagebreak
 
-## Non-player Characters
+## Non-player characters
 
 Non-player characters offer a chance for romance or rivalry, and offer a common enemy for player characters to conspire against.
 
@@ -340,7 +450,7 @@ Roll 1d6 to determine the pleasure house where the character can typically be fo
 
 \pagebreak
 
-### Special Traits and Flavor
+### Special traits and flavor
 
 Determine if the character has any special traits. Roll 1d6 twice on the following table for combat traits and twice for companion traits. Ignore duplicate results, do not reroll.
 
@@ -376,7 +486,7 @@ Non-player characters are exempt from status and holdings requirements to mainta
 
 ### Create token
 
-NPCs also create a token, and it is enhanced with the same special traits they have, if any. NPCs do not gain any benefits from enhanced tokens.
+NPCs also create a token reflecting their personality
 
 \pagebreak
 
@@ -390,7 +500,7 @@ Thirteen civilian and military roles affect daily life in the Commonwealth. Play
 
 Each title grants the holder income, status, and favors. Some titles grant holdings and powers. When you claim a title, gain its immediate benefits. You may exercise its ongoing benefits so long as you hold the title.
 
-### Special Holdings
+### Special holdings
 
 Some titles have associated holdings. These enter play as soon as a character receives the title.
 
@@ -400,11 +510,11 @@ Special holdings do not count against the holding maximum if you hold the their 
 
 Special holdings are not inexorably bound to the title holder. They may be stolen, wagered, traded, and sold - they are in all ways usable as regular holdings, except for the conditions above.
 
-### Civil Servants
+### Civil servants
 
 Each of the civilian positions entitles the bearer to make decisions during the "actions of civil servants" portion of the Station phase. The Supreme Commander of the Armies of the Commonwealth position entitles the holder to make deployment decisions during the Campaign Season.
 
-### Military Titles
+### Military titles
 
 With the exception of Supreme Commander, a military title entails membership in the regiment. Check for deployment during the Campaign Season. Restrictions are somewhat relaxed and there is no maximum station constraint for the leader of a regiment.
 
@@ -449,7 +559,7 @@ If your sum of holdings by size is at least the "Min. Holdings" for your station
 
 **Base Income** - You receive chrisos equal to your station.
 **Household Income** - You receive chrisos equal to the size of your household.
-**Supplemental Income** - You receive income from holdings with special traits, titles, regimental membership, and Rich companions you are engaged with.
+**Supplemental Income** - You receive income from holdings with special traits, titles, regimental membership, and Rich companions and dolls.
 
 > **Example**
 > Ultran is S3, has an H4 household, and is a member of the Illustrious Uhlans of the 7th Lance.
@@ -458,7 +568,7 @@ If your sum of holdings by size is at least the "Min. Holdings" for your station
 
 ### Note favors
 
-Note all temporary favors received from holdings, titles, and companions.
+Note all temporary favors received from holdings, titles, companions, and dolls.
 
 \pagebreak
 
@@ -914,9 +1024,13 @@ If you hold a token which is not your own, gain +4s, or +2s if the owner is dead
 
 Each title grants status.
 
+#### Dolls
+
+Subtract -2s for each doll you own, unless it is Beautiful. Owning a doll satisfies the companionship requirement.
+
 #### Lack of companionship
 
-Subtract -2s if you had no companionship this month. This is cumulative - the second month without companionship subtracts -4s, the third month -6s, and so on.
+Subtract -2s if you had no companionship this month. This is cumulative - the second month without companionship subtracts -4s, the third month -6s, and so on. This
 
 ### Promotion and demotion
 
@@ -1236,7 +1350,7 @@ To survive the war effort, NPC must meet a target number based on the war's resu
 
 # Procedures
 
-## General Procedures
+## General procedures
 
 ### Dismemberment
 
@@ -1328,7 +1442,7 @@ Anonymous companionship may be had at Orchid House and the Dome of Delectation. 
 
 \pagebreak
 
-### Pleasure Houses
+### Pleasure houses
 
 #### Orchid House
 
@@ -1369,9 +1483,9 @@ Anonymous companionship may be had at Orchid House and the Dome of Delectation. 
 - Status gained: 2s
 - Tabla Rules:
   - Ticket price: 2c
-  - "Odd" prize: "Chalcedony", F3
-  - "Even" prize: "Sardonyx", F4
-  - Grand Prize: "Chrysoberyl", F5
+  - "Odd" prize: "Chalcedony", F3 x2
+  - "Even" prize: "Sardonyx", F4 x2
+  - Grand Prize: "Chrysoberyl", F5 x2
   - Special: +1s per win, maximum of three times per visit
 
 \pagebreak
@@ -1408,8 +1522,8 @@ Anonymous companionship may be had at Orchid House and the Dome of Delectation. 
 - Status gained: 4s
 - Tabla Rules:
   - Ticket price: 4c
-  - "Odd" prize: "A Blind Eye", F6
-  - "Even" prize: "Ear of the Vizier", F7
+  - "Odd" prize: "A Blind Eye", F6 x2
+  - "Even" prize: "Ear of the Vizier", F7 x2
   - Grand Prize: "How Hideous", Gain the Vizier title
   - Special: Gain status equal to the largest wager placed this visit. The payout for the "Straight" result is tripled.
 
@@ -1423,7 +1537,7 @@ _Benefits: companionship, engagement_
 
 In the presence of an non-player character at a pleasure house or fete, a player may attempt courtship to engage a companion. Engaged companions satisfy the monthly companionship requirement. Without this, a character's status will rapidly decline. Companions also grant a monthly favor equal to their station.
 
-#### The Courtship Action
+#### The Courtship action
 
 Player characters typically court companions by encountering them at a pleasure house or fete. Once a companion is engaged, they may write the **Courtship** action to deepen a relationship without spending money for the pleasure house or fete - the extra time, attention, and chrisos will be devoted to their companion, surely.
 
@@ -1502,7 +1616,11 @@ To enlist, first choose a regiment. Throw 2d6 and add your station and fighting 
 | Jezail   | 13+             | 5            |
 | Fusil    | 15+             | 6            |
 
-Each regiment has a maximum station limit. You may only be a member of a single regiment at a time. You are a member of a regiment until you are dismissed - either by exceeding the station limit, through cowardice on assignment, or by sustaining a grievous injury.
+When you successfully enlist in a regiment, gain 1 Fighting Skill. You may only be a member of one regiment at a time and you cannot make an enlistment throw if you are already in another regiment.
+
+Each regiment has a maximum station limit. You cannot enlist if your station is greater, and you lose membership in the Station Phase if you are promoted beyond this limit.
+
+You are a member of a regiment until you are dismissed - either by exceeding the station limit, through cowardice on assignment, or by sustaining a grievous injury.
 
 \pagebreak
 
@@ -1667,7 +1785,7 @@ You may purchase any number of precious things.
 Destriers may be purchased for 20c.
 Mechanical prostheses may be purchased for 20c to replace a missing limb.
 Dolls may be purchased for 30c.
-Dolls and tokens may be enhanced for 30c.
+Dolls may be enhanced for 30c.
 Salamanders may be purchased for 30c by characters S6 or higher.
 Stellar-tier prostheses may be purchased for 40c by characters S6 or higher to replace a missing limb.
 
