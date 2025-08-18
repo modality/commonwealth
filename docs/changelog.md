@@ -1,5 +1,20 @@
 # Changelog
 
+## v12 - 2025-08-18
+
+Reorganization.
+
+- Moves "What is best in life" ahead of "How to...".
+- Renamed "How to start playing Commonwealth" to "How to play Commonwealth."
+- Folded "Game setup" into "How to play Commonwealth."
+- Renamed "Playing solo" to "Playing your first game."
+- Moved "Tiebreaking" to end of "Commonwealth" chapter, after "Terms and abbreviations."
+- Moved "Dismemberment" to end of "Characters and the World" chapter.
+- Removed "General procedures" section.
+- Renamed "Procedures" chapter to "Intrigue Actions" chapter.
+- Moved "Intrigue Actions" to right after "Intrigue Phase" section.
+- Outdented "Income Phase," "Intrigue Phase," and "Station Phase."
+
 ## v11 - 2025-08-17
 
 How to play update.

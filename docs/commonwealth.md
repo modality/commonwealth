@@ -8,7 +8,7 @@ papersize: letter
 \newpage
 
 _Commonwealth_ was created by Michael Hansen.
-Many thanks to ICBMoose, Brendan McLeod, Nic Tringali, Danni, evelorien, and Matt for playtesting and feedback.
+Many thanks to Moose, Brendan McLeod, Nic Tringali, Danni, evelorien, and Matt for playtesting and feedback.
 
 _Commonwealth_ draws from _En Garde!_ by Frank Chadwick and Darryl Hany, _Traveller_ by Marc Miller, _The Book of the New Sun_ by Gene Wolfe, and the _Lone Wolf and Cub_ films.
 
@@ -32,6 +32,30 @@ _Commonwealth_ is built to tell an interesting story of power and intrigue. No o
 There are plenty of opportunities for conflict between players in this game. But it is easy enough to make enemies among the contingent of non-player characters. You will find that you have an easier time in low stations if you align yourself with the other players.
 
 There is no end goal, but you may decide on one such as "the first character to reach S9" or "the first character to buy an H10 palace." As you will see, these goals are outside what the game can produce on its own. However, there is no reason you cannot interpret the rules just as you read the results of the dice.
+
+## What is best in life?
+
+The characters in this world care about the following above all else.
+
+### Station
+
+This is a number from 1 to 8 that measures your place in society - 1 represents an independently wealthy optimate, while 8 represents a provincial governor.
+
+### Status
+
+Status is an elusive resource which is built up every month as you visit exclusive pleasure houses, gamble vast sums of money, court out-of-your-league paramours, and fight in deadly duels and battles. You must accrue a minimum amount of status each month or your station will decline. Status resets at the end of every month.
+
+### Wealth
+
+Characters leverage their wealth to gain status and station, which they can in turn use to accumulate more wealth. **Chrisos**, gold coins stamped with the profile of the Autarch, are the main unit of currency in this game. **Holdings** are property - land, businesses, and trusts. **Trusts** are financial instruments - chrisos which have been converted into holdings.
+
+### Favors
+
+Favors are a social currency which themselves have a certain level of station. These can improve dice rolls and provide access someone of low station wouldn't otherwise have.
+
+### Enemies
+
+Ambition attracts enemies. They want what you have, and want to prevent you from taking what is rightfully theirs. It pays to have one or two enemies, as repeatedly humiliating an enemy in courtship and single combat is a great way to gain status.
 
 ## How to read dice results
 
@@ -63,30 +87,45 @@ The true nature of events might also be revealed when taken together.
 >
 > This reveals something about Elpidius's nature - he's a feeble paper-pusher who doesn't know his way around a horse. Later, in the Campaign Season, his failure to survive can only be interpreted as a fall from his mount as it charged across the battle plain at 150 miles per hour.
 
-## How to start playing Commonwealth
+## How to play Commonwealth
 
-Commonwealth can be played solo but it is more enjoyable with friends. It can be played with any number of players.
+Commonwealth can be played solo but it is more enjoyable with friends. It can be played with any number of players. Unlike many games in the tabletop roleplaying format, Commonwealth's procedures do not require one player to sit apart from the others, acting as a referee and presenting the world. All players can create and control characters.
 
-It is likely that you have some familiarity with tabletop roleplaying. Unlike most games in that format, Commonwealth's procedures do not require one player to sit apart from the others, acting as a referee and presenting the world. All players can create and control characters in this game.
+It is useful for one person to familiarize themselves with the rules and act as a facilitator, keeping the game moving through its phases and answering rules questions. After about an hour of play, most players will be able to flip to the rules describing their actions and follow the instructions.
 
-It is useful for one person to familiarize themselves with the rules and act as a facilitator, saying what phase is beginning and answering questions. After about an hour of play, most players will be able to flip through the rules describing their action and follow the instructions in the order presented.
+I recommend playing solo for an hour or two to get a sense of the rules, and then creating NPCs and inviting your friends.
 
-It is recommended to play solo for an hour or two to get a sense of the rules, and then to create NPCs and invite your friends.
+### Game setup
 
-### The solo game
+To set up a game, generate characters and holdings according to **Characters and the World**.
 
-Start by flipping to the Carousing section and learning the rules of Tabla, the gambling game. See if you can win any chrisos or the grand prize by wagering multiple tickets in a single game.
+1. Create player characters and their holdings.
+2. Create enemies for players who have them.
+3. Create non-player characters equal to the number of players.
+4. Create holdings for the Holdings Market equal to the number of players.
+5. Create and shuffle the civil servant deck.
+   - This is a set of 6 index cards with the civil servant titles: Vizier, Cerberus, Escheator, Dragoman, Claviger, and Hogreeve.
+   - Instead of a deck, you can write each name on a slip of paper and draw them from a coffee mug.
 
-After playing a few rounds of Tabla, create a character and their holdings. Then create an NPC. Be sure to name the characters and their holdings. This NPC could end up being your adversary or your lover, so be respectful. For this first game, you can say the NPC is located at The Pavonine Gate, the entry level pleasure house.
+This online aid can speed along the process of generating characters and holdings:
+https://modality.github.io/commonwealth/
 
-Now you will play through a Social Season, which is made up of three phases: Income, Intrigue, and Station. In the Income Phase, generate money and favors based on your household and station. Next, start the Intrigue Phase, writing four actions, one for each week in the month. For your first turn, write these four actions:
+### Playing your first game
+
+Start by flipping to the Carousing section and learning the rules of Tabla, the gambling game. Assume that you have 9 tickets and see if you can win any chrisos or the grand prize by wagering multiple tickets in a single game.
+
+After playing a few rounds of Tabla, create a character and their holdings. Then create an NPC. This NPC could end up being your adversary or your lover, so be respectful when naming them. For this first game, locate the NPC at The Pavonine Gate, the lowest level pleasure house.
+
+Now you will play through the Social Season, which is made up of three phases: Income, Intrigue, and Station. In the Income Phase, you will gain chrisos and favors based on your holdings and station. Flip to the rules for the Income Phase and follow the procedures, returning here once you reach the Intrigue Phase.
+
+Next, start the Intrigue Phase, writing four actions, one for each week in the month. For your first turn, write these four actions:
 
 - This and That
 - Enlisting
 - Carousing - The Pavonine Gate
 - Carousing - Orchid House
 
-Now, for each action, flip to the appropriate section and follow the procedures. In addition to your money, keep track of any status points (+1s and -1s) that you gain during the Intrigue Phase - you will gain or lose at least one with This and That.
+For each action, flip to the appropriate section and follow the procedures. In addition to chrisos spent, keep track of any status points (+1s and -1s) that you gain during the Intrigue Phase - you will gain or lose at least one status with This and That.
 
 Try gambling at The Pavonine Gate and plan on Courting the NPC there. Then go to Orchid House to satisfy your need for companionship. Once you've done these actions, return to this page and continue.
 
@@ -94,7 +133,7 @@ Try gambling at The Pavonine Gate and plan on Courting the NPC there. Then go to
 
 How did it go? Did you successfully join a regiment? Did you have enough money to gamble, court, and go to Orchid House? In addition to these minor victories and setbacks, we will determine your character's overall social level in the Station Phase.
 
-Follow the procedures for the Station Phase to score status points. Draw and resolve civil servants, resolve the action for the NPC, and finally tally status points and see if you were promoted. If you went up a level in Station, you should consider that a great success. You will have new actions available to write in the next month. If your Station stayed at the same level or declined, you'll surely have better luck next month.
+Follow the procedures for the Station Phase to score status points. Draw and resolve civil servants, resolve the action for the NPC, and finally tally up your status points and see if you were promoted. If you went up a level in Station, you should consider that a great success. You will have new actions available to write in the next month. If your Station stayed at the same level or declined, you'll surely have better luck next month.
 
 After playing the Social Season three times, you can play a single Campaign Season. This season has even higher risks and rewards, and can drastically change the social landscape.
 
@@ -102,13 +141,13 @@ After playing the Social Season three times, you can play a single Campaign Seas
 
 Once you have a handle on the game, invite some friends to play in-person or over the internet. You can save a lot of time by generating the NPCs and their holdings ahead of time, one for each player.
 
-Start by teaching them Tabla, then create characters and go through the Social Season. With multiple players, you can all get ahead by cooperating - coordinating actions, splitting the cost of entry at pleasure houses, and by not threatening to steal each other's titles.
+Start by teaching them Tabla, then create characters and play through the Social Season. With multiple players, you can get ahead by cooperating. If you visit the same pleasure house on the same week, you can split the cost of entry.
 
-When playing together, make sure to "read" the events of the game and tell the story of what is happening to these characters. It should become increasingly obvious that Commonwealth characters are amoral scoundrels. Your early alliances will melt away as one player's NPC lover becomes another player's most hated enemy.
+When playing together, make sure to "read" the events of the game and tell the story of what is happening to your characters. It should become increasingly obvious that Commonwealth characters are amoral scoundrels. Your early alliances will melt away as one player's lover becomes another's most hated enemy.
 
 This can game be frustrating due to bad luck and limited resources. You might be killed by another character in an unavoidable duel. Be ready for this. Players should gird themselves for some amount of loss, and take the stance of voyeurs relishing the lurid details of a gothic novel or exploitation film.
 
-This game encourages cooperation but allows for player vs. player competition. It is important to have everyone on the same page as to whether this is a friendly game or competitive game. It is very easy to immiserate other players, and these actions can be turned on you as well. Be respectful of one another and set expectations ahead of time.
+This game encourages cooperation but allows for player vs. player competition. It is important to have everyone on the same page as to whether this is a friendly or competitive game. It is very easy to immiserate other players, and the same tactics can be turned against you as well. Be respectful of one another and set expectations ahead of time.
 
 ### Play-by-post
 
@@ -163,46 +202,7 @@ Life will intrude on a long-running game. If a player is absent for a week, cons
 
 There are no ill effects on the game if an absent player's character is exempt from status requirements, takes no actions, and maintains their station level during a Social Season. Campaign Season is different, and it's recommended that they allow another player to control their character.
 
-## What is best in life?
-
-The characters in this world care about the following above all else.
-
-### Station
-
-This is a number from 1 to 8 that measures your place in society - 1 represents an independently wealthy optimate, while 8 represents a provincial governor.
-
-### Status
-
-Status is an elusive resource which is built up every month as you visit exclusive pleasure houses, gamble vast sums of money, court out-of-your-league paramours, and fight in deadly duels and battles. You must accrue a minimum amount of status each month or your station will decline. Status resets at the end of every month.
-
-### Wealth
-
-Characters leverage their wealth to gain status and station, which they can in turn use to accumulate more wealth. **Chrisos**, gold coins stamped with the profile of the Autarch, are the main unit of currency in this game. **Holdings** are property - land, businesses, and trusts. **Trusts** are financial instruments - chrisos which have been converted into holdings.
-
-### Favors
-
-Favors are a social currency which themselves have a certain level of station. These can improve dice rolls and provide access someone of low station wouldn't otherwise have.
-
-### Enemies
-
-Ambition attracts enemies. They want what you have, and want to prevent you from taking what is rightfully theirs. It pays to have one or two enemies, as repeatedly humiliating an enemy in courtship and single combat is a great way to gain status.
-
 \pagebreak
-
-## Game setup
-
-To set up a game, generate characters and holdings according to **Characters and the World**.
-
-1. Create player characters and their holdings.
-2. Create enemies for players who have them.
-3. Create six neutral characters as possible companions.
-4. Generate holdings for the Holdings Market equal to the number of players.
-5. Create and shuffle the civil servant deck.
-   - This is a set of 6 index cards with the civil servant titles: Vizier, Cerberus, Escheator, Dragoman, Claviger, and Hogreeve.
-   - Instead of a deck, you can write each name on a slip of paper and draw them from a coffee mug.
-
-This online aid can speed along the process of generating characters and holdings:
-https://modality.github.io/commonwealth/
 
 ## Terms and abbreviations
 
@@ -219,6 +219,12 @@ $tabularray columns=1,7
 | F2, F8   | Favors of a certain station, i.e. "station 2 favor" and "station 8 favor"                           |
 | Month    | A month in game time, represented by an entire sequence of the Income, Intrigue, and Station phases |
 | Turn     | A week, represented in the Intrigue phase by all players taking an action                           |
+
+## Tiebreaking
+
+In any circumstance where order of simultaneous operations cannot be decided amicably amongst players, the characters must engage in monomachy. The duel is fought with normal weapons and the only wager is the right to decide who goes first.
+
+If the result is a draw or the winner is dismembered, the action is skipped.
 
 \pagebreak
 
@@ -374,7 +380,7 @@ Determine if the holding has any special traits. Roll 1d6 twice on the following
 
 ## Precious Things
 
-Precious things may be acquired during the game, by purchasing or winning them in battle, or by stealing them from others. They do not count towards your holding limit, but if wagered or demanded in monomachy, they count as an H1.
+Precious things may be acquired during the game by purchasing or winning them in battle, or by stealing them from others. They do not count towards your holding limit, but if wagered or demanded in monomachy, they count as an H1.
 
 ### Destrier
 
@@ -401,11 +407,11 @@ A salamander is a strange and dangerous creature with heat-generating properties
 
 ### Token
 
-Each character has a important personal token which serves as the focal point for their psychic and emotional life. A player may change the description of their character's token during the course of the game. A token is stolen if its owner's household is taken.
+Each character has a personal token which serves as the focal point for their psychic and emotional life. A player may change the description of their character's token during the course of the game. A token is stolen if its owner's household is taken.
 
-A token held by anyone other than its owner indicates a strong imbalance in the social sphere. The holder gains all the benefits of the token, and additionally gains +4s in the Station Phase, or +2s if the owner is dead.
+A token held by anyone other than its owner indicates a strong imbalance in the social sphere. The holder gains +4s in the Station Phase, or +2s if the owner is dead.
 
-The owner of a token always has grounds for monomachy against the holder, or Hatred +5 if the owner is an NPC. If the owner initiates monomachy, their only demand may be the return of their token. The holder may return a token willingly to its owner, removing all grounds for monomachy and all Hatred. Tokens may not be demanded by an enemy nor wagered by their owner in monomachy.
+The owner of a token always has grounds for monomachy against the holder, or Hatred +5 if the owner is an NPC. If the owner initiates monomachy, they may only demand the return of their token. The holder may return a token willingly to its owner, removing all grounds for monomachy and all Hatred. Tokens may not be demanded by an enemy nor wagered by their owner in monomachy.
 
 If a token is destroyed, its owner declines in station and creates a new token.
 
@@ -486,7 +492,7 @@ Non-player characters are exempt from status and holdings requirements to mainta
 
 ### Create token
 
-NPCs also create a token reflecting their personality
+NPCs also create a token reflecting their personality.
 
 \pagebreak
 
@@ -531,11 +537,31 @@ If a character loses a military title, they are considered honorably discharged 
 
 \pagebreak
 
+## Dismemberment
+
+To determine the results of dismemberment, throw 2d6 and consult the following table.
+
+| 2d6   | Dismemberment          |
+| :---- | ---------------------- |
+| 2-3   | Cosmetic disfigurement |
+| 4-5   | Arm                    |
+| 6     | Eye                    |
+| 7     | Hand                   |
+| 8     | Foot                   |
+| 9-10  | Leg                    |
+| 11-12 | Head, instant death    |
+
+A combatant who suffers dismemberment incurs a penalty of -2 to their fighting skill. Cosmetic disfigurement does not incur this consequence.
+
+Characters may eliminate this penalty by purchasing an expensive prosthesis with the Finance action.
+
+\pagebreak
+
 # Social Season
 
 The Social Season takes place during the three months of the year when the climate is favorable for parties. Each month is divided into three phases: Income, Intrigue, and Station. Following the Social Season, the Campaign Season begins.
 
-## Income Phase
+# Income Phase
 
 In the Income Phase, two steps are resolved for every player.
 
@@ -553,7 +579,7 @@ In the Income Phase, two steps are resolved for every player.
 | 2       | 4             | 8             |
 | 1       | 2             | 6             |
 
-### Collect income
+## Collect income
 
 If your sum of holdings by size is at least the "Min. Holdings" for your station, you receive base income and household income. You always receive supplemental income.
 
@@ -566,17 +592,17 @@ If your sum of holdings by size is at least the "Min. Holdings" for your station
 >
 > Ultran receives 3c base income, 4c household income, and 3c from their regiment, for a total of 10c.
 
-### Note favors
+## Note favors
 
 Note all temporary favors received from holdings, titles, companions, and dolls.
 
 \pagebreak
 
-## Intrigue Phase
+# Intrigue Phase
 
 An Intrigue Phase proceeds over a month in four turns, one turn per week of time. Each player writes four actions at the beginning of the phase, negotiating with other players if that is desired. Players do not have to uphold bargains, but must do what they have written. Each turn is then resolved one at a time. Each player's actions are resolved simultaneously.
 
-### Wheel and deal
+## Wheel and deal
 
 Before actions are committed for the month, the players should discuss and coordinate their actions. At this time, players may exchange holdings and favors based on mutual agreements. Any favors which are exchanged become temporary if they are not already, and will expire at the end of the month.
 
@@ -584,7 +610,7 @@ This is the only time that holdings and favors may be exchanged during the game.
 
 Players may also promise to use favors, take actions, or pay others in the future. These promises are not binding, but failing to uphold an agreement is grounds for monomachy. If the agreement is subsequently fulfilled after the agreed upon time, the aggrieved party loses grounds for monomachy. Players may also waive grounds for monomachy at any time.
 
-### Write actions
+## Write actions
 
 The actions a character may write depend on their station.
 
@@ -606,7 +632,7 @@ The actions a character may write depend on their station.
 
 \pagebreak
 
-### How to choose actions
+## How to choose actions
 
 In order to maintain your station, you must gain status points equal to twice your station. To be promoted, you must gain status points equal to four times the next higher station.
 
@@ -618,7 +644,7 @@ Once S2 is reached, the **Influence** action allows characters to claim titles w
 
 Finally, turn to your fellow players for help. Paying a high station friend for the privilege of joining them at an out-of-reach pleasure house is a great way to make a big splash. Once you reach S3, protect your meal ticket by using **Militias** and **Monomachy** to attack their enemies.
 
-### Actions in brief
+## Actions in brief
 
 $tabularray columns=2,2,8
 
@@ -638,745 +664,7 @@ $tabularray columns=2,2,8
 
 \pagebreak
 
-## Station Phase
-
-The Station Phase sums up the the month. Characters are buffeted by the events of the external world, and ultimately determine whether they have accumulated enough status to maintain their station or be promoted.
-
-1. Actions of civil servants
-2. Actions of enemies
-3. Performance of trusts
-4. Companion and militia upkeep
-5. Tally status
-6. Promotion and demotion
-7. Update the holdings market
-8. End of the month
-
-### Actions of civil servants
-
-Draw two cards from the civil servants deck. Resolve them one at a time. If a player character holds the title, they typically choose the result instead. If the deck is empty, reshuffle it.
-
-#### Hideous Vizier
-
-The hideous vizier dismisses and appoints officials.
-
-Throw 1d6 for group A and group B. If any character holds one of these titles, they are dismissed from their position. Then throw 1d6 again for group A and group B. If the title is not already filled, assign it to a non-player character at random.
-
-| 1d6 | Group A           | Group B   |
-| :-- | ----------------- | --------- |
-| 1   | Supreme Commander | Marshal   |
-| 2   | Cerberus          | Captain   |
-| 3   | Escheator         | Hipparch  |
-| 4   | Dragoman          | Hetman    |
-| 5   | Claviger          | Centurion |
-| 6   | Hogreeve          | Chief     |
-
-A player-vizier may instead choose from each list. A dismissal or appointment may be invalidated by any player by spending an F8. Following dismissals and appointments, the vizier may be dismissed by spending an F8.
-
-#### Cerberus of the Polychrome Vault
-
-The cerberus is responsible for monetary policy in the Commonwealth which affects the performance of trusts. Roll 1d6 to see the consequences of their policy.
-
-| 1d6 | Performance of Trusts                                                                 |
-| :-- | ------------------------------------------------------------------------------------- |
-| 1   | Crash - Trusts must be made whole by an investment equal to the station of the owner. |
-| 2   | Insolvent - Invest 1c for each trust you hold or dissolve it.                         |
-| 3-4 | Break even                                                                            |
-| 5-6 | Boom - Gain funds equal to station for each trust you hold.                           |
-
-A player-cerberus may manipulate finances to benefit a certain character, granting a result as if the die roll were two higher. This benefit may be achieved by any player by spending an F7 or higher.
-
-\pagebreak
-
-#### Escheator of the Northern Reach
-
-The escheator ensures that the property of the dead is quickly and efficiently redistributed. Roll 1d6 to see what happens to the holdings market.
-
-| 1d6 | Holdings Market                                                     |
-| :-- | ------------------------------------------------------------------- |
-| 1   | Dead - Add no holdings and remove an additional holding this month. |
-| 2   | Thin - Add no holdings this month.                                  |
-| 3   | Neutral - As normal - add one and remove one.                       |
-| 4-5 | Hot - Add an additional holding this month.                         |
-| 6   | Boom - Add two additional holdings this month.                      |
-
-When a holding is added to the market, from any source, a player-escheator may choose to immediately pay twice its size in chrisos to obtain it instead of the normal amount. This benefit may be achieved by any player by spending an F6 or higher.
-
-#### Dragoman of the Sublime Gate
-
-The dragoman determines whether the Commonwealth's roads are open or closed. Roll 1d6 to see what the policy is.
-
-| 1d6 | Roads                                                                                             |
-| :-- | ------------------------------------------------------------------------------------------------- |
-| 1   | Truly Closed - Militias cannot harass holdings, and the uhlans must enforce the rule.             |
-| 2-4 | Closed - Militias cannot harass holdings, at the uhlans' discretion.                              |
-| 5   | Tolls - Militias must pay the dragoman 1d6c each time they harass a holding, or they are stopped. |
-| 6   | Open - No restrictions.                                                                           |
-
-The policy remains in effect until the next time the dragoman is drawn. These rules are enforced by the uhlans, who are known to be self-dealing.
-
-A player-dragoman may choose from the list instead. When a non-player character is dragoman, this power may be used by any player by spending an F5 or higher.
-
-#### Claviger of the Hedonic Quarter
-
-The claviger has determined that a certain pleasure house has failed to remit a fee substantial enough to justify its excesses. Roll 1d6 to determine which house is closed during the next month.
-
-| 1d6 | Pleasure House      |
-| :-- | ------------------- |
-| 1   | Orchid House        |
-| 2   | The Pavonine Gate   |
-| 3   | Golden Galleon      |
-| 4   | House Chatoyant     |
-| 5   | The Sixth House     |
-| 6   | Dome of Delectation |
-
-A player-claviger may choose from the list instead of rolling. When a non-player character is claviger, this power may be used by any player by spending an F4 or higher.
-
-#### Hogreeve of the Pampas
-
-The hogreeve ensures that the rules of vendetta are closely followed, an outgrowth of their traditional role in the resolution of provincial property disputes.
-
-The hogreeve calls for Settlement. Characters must engage in a duel with all of their enemies, in any order they desire. Any character suffering dismemberment is exempt from subsequent duels. Following the Settlement, all grounds for monomachy are nullified.
-
-A player-hogreeve may take issue with any character's standing for monomachy, vetoing duels. When a non-player character is hogreeve, this power may be used by any player by spending an F3 or higher.
-
-\pagebreak
-
-### Actions of NPCs
-
-If the Hogreeve of the Pampas has been drawn, NPCs are satisfied and do not take an action this month. No new enemies are made this month.
-
-Player characters without any enemies should throw 1d6. On a 5+, their actions during the Intrigue Phase have offended a random non-player character, increasing their Hatred by +1. Then throw 3d6 for each NPC and arrange the dice in ascending order to determine what the enemy has been up to this month.
-
-Events with an asterisk are grounds for monomachy against affected players.
-If more than one character is tied for most-hated enemy, the action affects all of them.
-NPCs are not subject to title or station restrictions.
-If some part of an action is impossible, ignore that part.
-If an action affects players and NPCs, the players may determine an order of events favorable to players.
-If players cannot agree on an order of events, they can always duel.
-
-#### 1-1-1: Gruesome Accident
-
-The NPC is dismembered twice per the usual procedure. If they survive and are S6 or higher, they replace any missing parts with stellar-tier prostheses and decline in station.
-
-#### 1-1-2: One of Us
-
-The NPC moves to The Pavonine Gate, loses all Hatred with their enemies, and declines in station.
-
-#### 1-1-3: Seething
-
-The NPC gains Hatred +1 for all enemies.
-
-#### 1-1-4: The Object of Vengeance
-
-The NPC gains Hatred +2 for their most hated enemy, and loses Hatred and Amor for all other characters.
-
-#### 1-1-5: An Upwelling of Emotion
-
-The NPC's Hatred for their most hated enemy is replaced with an equal level of Amor.
-
-#### 1-1-6: A Flood of Resentment
-
-The NPC's Amor for their most loved companion is replaced with an equal level of Hatred.
-
-#### 1-2-2: Usurpation \*
-
-The NPC steals the military title of their most hated enemy, provided they did not claim it this month.
-
-#### 1-2-3: Slumming it at the Gate
-
-The NPC moves to The Pavonine Gate.
-
-#### 1-2-4: Purchasing a Commission
-
-The NPC claims the lowest available military title, losing their previous military title if they held one.
-
-#### 1-2-5: Rusty
-
-The NPC's Fighting Skill decreases by 1.
-
-#### 1-2-6: Augmentation
-
-The NPC's Fighting Skill increases by 1.
-
-#### 1-3-3: The New Regime \*
-
-The NPC steals the civil title of their most hated enemy, provided they did not claim it this month.
-
-#### 1-3-4: Appointment
-
-The NPC claims the lowest available civil title, losing their previous civil title if they held one.
-
-#### 1-3-5: Student of the Golden Science
-
-The NPC moves to Golden Galleon.
-
-#### 1-3-6: Betting the Farm
-
-The NPC loses a random holding to the market.
-
-#### 1-4-4: Professor Midas
-
-The NPC moves to Golden Galleon, gains the Rich trait, and takes a holding from the bottom of the market.
-
-#### 1-4-5: Purchase
-
-The NPC takes a holding from the bottom of the market.
-
-#### 1-4-6: Swindle \*
-
-The NPC steals chrisos equal to their station from their most hated enemy.
-
-#### 1-5-5: Sting \*
-
-The NPC steals chrisos equal to their station from all of their enemies.
-
-#### 1-5-6: Fizzle \*
-
-The NPC attempts some scheme and fails. Their most hated enemy gains chrisos equal to the NPC's station.
-
-#### 1-6-6: Fiasco \*
-
-The NPC attempts some grand scheme and fails spectacularly. Each of their enemies gains chrisos equal to the NPCs station and the NPC loses a holding to the market.
-
-#### 2-2-2: A Very Normal Death
-
-The NPC is cracking around in their spanking new fiacre when it is overturned. They die in front of many witnesses.
-
-#### 2-2-3: New Fixation
-
-The NPC gains Amor +1 with a non-enemy player character, chosen at random.
-
-#### 2-2-4: Conduct Unbecoming \*
-
-The NPC reveals or fabricates information leading to their most hated NPC losing their highest decoration
-
-#### 2-2-5: A Slight Thaw
-
-The NPC loses one level of Hatred for their most hated enemy.
-
-#### 2-2-6: Vile Slander \*
-
-All of the NPC's enemies lose status equal to the NPC's station, and the NPC increases in station.
-
-#### 2-3-3: Faux Pas \*
-
-All of the NPCs enemies gain status equal to the NPC's station, and the NPC declines in station.
-
-#### 2-3-4: Powdered, Studded, and Scintillating
-
-The NPC moves to House Chatoyant.
-
-#### 2-3-5: Veiled Insult \*
-
-The NPC's most hated enemy loses status equal to the NPC's station.
-
-#### 2-3-6: Failed Insult \*
-
-The NPC's most hated enemy gains status equal to the NPC's station.
-
-#### 2-4-4: Glaciation
-
-The NPC moves to House Chatoyant, gains the Empty and Beautiful traits, losing all others, and loses all Amor with all their companions.
-
-#### 2-4-5: Venomous Correspondence
-
-The NPC sends nasty and insulting letters to their most hated enemy.
-
-#### 2-4-6: Red and Wet in the Pit
-
-The NPC moves to The Sixth House.
-
-#### 2-5-5: Instant Satisfaction \*
-
-The NPC duels another NPC, chosen at random, and increases in station if they win. This is grounds for monomachy if the target is your companion.
-
-#### 2-5-6: Long-awaited Satisfaction \*
-
-The NPC duels their most hated enemy, and increases in station if they win. This is grounds for monomachy if the target is your companion.
-
-#### 2-6-6: Cortex Removal Procedure
-
-The NPC moves to The Sixth House, gains the Vicious and Aggressive traits, losing all others. They lose all Amor and Hatred, and immediately duel one random player character.
-
-#### 3-3-3: A Highly-unusual Death
-
-The NPC dies under mysterious circumstances. Any of their companions with Amor gain Hatred +1 with the late NPC's most hated enemy.
-
-#### 3-3-4: Fallen
-
-The NPC declines in station.
-
-#### 3-3-5: Self-aggrandizement
-
-The NPC increases in station.
-
-#### 3-3-6: Sending a Message \*
-
-The NPC engineers the destruction of destriers owned by their most hated enemy.
-
-#### 3-4-4: Conspiracy
-
-If the NPC's most hated enemy has other enemies, the NPC gains Amor +1 with those characters.
-
-#### 3-4-5: Cavorting Cloven-hoofed
-
-The NPC moves to Dome of Delectation.
-
-#### 3-4-6: Lechery \*
-
-If the NPC's most hated enemy has a companion, the companion gets Amor -1 with the enemy and Amor +1 with the NPC.
-
-#### 3-5-5: Pleasure Principal
-
-The NPC moves to Dome of Delectation, gains the Strong and Quick traits, losing all others, and gains Amor +1 with all player characters.
-
-#### 3-5-6: New Paramour
-
-The NPC gains Amor +1 with another NPC, chosen at random.
-
-#### 3-6-6: Poppet
-
-The NPC acquires a doll and loses 1 level of Amor with all companions. If they already have a doll, it is enhanced.
-
-#### 4-4-4: The Stranger
-
-The NPC disappears. Their holdings is claimed by a new NPC with two station less than the NPC and two more Fighting Skill than the NPC. This NPC has Hatred +1 for every one of the late NPCs enemies and companions.
-
-#### 4-4-5: The Living Weapon \*
-
-The NPC dispatches a salamander to duel their most hated enemy.
-
-#### 4-4-6: Annexation \*
-
-The NPC's militias steal a holding from their most hated enemy.
-
-#### 4-5-5: Treachery \*
-
-The NPC duels the companion of their most hated enemy. This is grounds for monomachy if the target is your companion.
-
-#### 4-5-6: Betwixt
-
-The NPC moves to The Mirror Galleries.
-
-#### 4-6-6: Moving in Circles Exalted
-
-The NPC moves to The Mirror Galleries, gains the Influential trait and increases in station.
-
-#### 5-5-5: A Very Lonely Person
-
-The NPC dies, leaving 10 chrisos to all of their enemies.
-
-#### 5-5-6: Nefarious Villainry \*
-
-The NPC acquires the token of their most hated enemy, no matter who is currently holding it.
-
-#### 5-6-6: Slipping
-
-The NPC loses their token to another NPC, chosen at random.
-
-#### 6-6-6: A Secret Shrine
-
-The NPC dies, leaving 20 chrisos, their household, and their token to their most hated enemy.
-
-\pagebreak
-
-### Performance of trusts
-
-If the Cerberus of the Polychrome Vault has been drawn, follow their instructions to determine how trusts perform. Player characters must spend chrisos to stabilize insolvent trusts if they are able. If trusts were successful this month, collect income from them.
-
-If the Cerberus was not drawn, players gain 1c from each of their trusts.
-
-### Companion and militia upkeep
-
-Player characters must spend chrisos equal to the station of any attached companions if they are able. Rich companions do not require upkeep. Companions which are not kept up take an Amor -1 penalty, and become unengaged if Amor/Hatred reaches 0/0.
-
-Player characters must spend 6c if they have a militia raised if they are able. Militias which are not kept up are disbanded.
-
-### Tally status
-
-Tally up status points from all sources.
-
-#### Current events
-
-Add up all status achieved by events in the Intrigue phase and duels won or lost in the Station phase.
-
-#### Engaged companion
-
-If you are engaged to a companion, they grant status equal to their station, and +2s if they are beautiful. If you failed to keep up your companion (and they are not Rich), you instead lose this amount of status.
-
-#### Holdings
-
-Gardens grant +1s, and villas grant +1s if used as a household. Prestigious holdings grant +1s.
-
-#### Regiments
-
-Each regiment grants a monthly status.
-
-#### Decorations
-
-Each kind of decoration obtained grants status. The Rosa Litora grants +1s, the Heptagonal Barque grants +2s and the Argent Fountain grants +3s. Only one of each medal counts - the maximum status you can gain from decorations is +6s.
-
-#### Tokens
-
-If you hold a token which is not your own, gain +4s, or +2s if the owner is dead.
-
-#### Titles
-
-Each title grants status.
-
-#### Dolls
-
-Subtract -2s for each doll you own, unless it is Beautiful. Owning a doll satisfies the companionship requirement.
-
-#### Lack of companionship
-
-Subtract -2s if you had no companionship this month. This is cumulative - the second month without companionship subtracts -4s, the third month -6s, and so on. This
-
-### Promotion and demotion
-
-Player characters who are deployed with a regiment are exempt from status requirements, and cannot be promoted or demoted.
-
-If the sum of the size of your holdings is less than the minimum holdings for your station, your station decreases by one.
-
-If you meet the minimum holdings threshold, but you have failed to gain status points equal to twice your station, your station decreases by one.
-
-If a character has achieved status equal to four times their station, they are raised to the next level of station. This may put them below the minimum holdings threshold for their new station, affecting their income - they have one month to rectify the situation. Good luck!
-
-### Update the holdings market
-
-If the Escheator of the Northern Reach has been drawn, follow their instructions for updating the holdings market. Otherwise, remove the oldest holding from the market, if one exists. Generate a new holding and add it to the market.
-
-### End of the month
-
-#### Shed holdings
-
-At this time, players with holdings which exceed the maximum amount for their station must return holdings to the market until they fall below the maximum amount. They receive chrisos equal to the size of holdings returned this way.
-
-#### Shedding trusts
-
-Trusts shed to the market are dissolved. The player receives the usual amount as in the Finance action - four times your station in chrisos.
-
-#### Lose regimental membership
-
-If a character's station exceeds the maximum station for their regiment, they are discharged from the regiment.
-
-#### Lose temporary favors
-
-Lose any temporary favors you hold.
-
-#### Choose household
-
-You may designate one of your holdings as your new household. It will grant income in the next Income Phase.
-
-#### Introduce new NPCs
-
-If necessary, generate new NPCs until there are at least as many NPCs as players.
-
-\pagebreak
-
-# Campaign Season
-
-At the height of summer, the weak rays of the dying sun induce a slight thaw, allowing the Commonwealth's armies to pursue war against its megatherian enemies. Following the third month of the Social Season, a new Campaign Season begins.
-
-Each military regiment has a chance of being deployed. Character who are not deployed with a regiment will determine their actions at home, affecting the outlook of the war.
-
-Characters in deployed regiments will determine their personal outcome based on the regiment's assignment.
-
-Finally, depending on the result of each combatant's personal outcome, the overall campaign result is determined.
-
-#### Procedure
-
-1. NPCs join the war effort
-2. Deployment
-3. Civilian activities
-4. Campaign outlook
-5. Assignment
-6. Personal outcomes
-7. Campaign outcome
-
-## NPCs join the war effort
-
-Two NPCs, determined randomly, will join the war effort.
-
-## Deployment
-
-If a character holds the title of Supreme Commander of the Armies of the Commonwealth, they may choose which regiments are deployed and their assignments.
-
-If no character holds this title, a player may spend F7 to force or halt deployment of a specific regiment, or to choose its assignment.
-
-To determine deployment, throw 2d6 for each regiment and compare it to the deployment target.
-
-| Regiment | Deploys on |
-| :------- | ---------- |
-| Fusil    | 9+         |
-| Jezail   | 8+         |
-| Lance    | 8+         |
-| Contarii | 7+         |
-| Hastarii | 6+         |
-| Dimarchi | 6+         |
-
-\pagebreak
-
-## Civilian activities
-
-All player characters who are not deployed with a regiment are deemed civilians, and must decide their activity during the war.
-
-### Appropriation
-
-Appropriation is an anti-war activity.
-
-The character takes a position in the distribution and rationing of goods and uses it to divert scarce commodities to the black market for their own benefit. They immediately receive 30 chrisos.
-
-### Arms Dealing
-
-Arms dealing is a pro-war activity.
-
-The character invests in the arms trade. They may immediately form any number of trusts using their wealth. They then choose any number of their trusts to commit to the war effort.
-
-Arms dealers will receive dividends based on the success of the war. A victory results in a large payout, while defeat will necessitate an additional investment in insolvent trusts.
-
-### Conscription
-
-Conscription is a pro-war activity.
-
-The character helps to drive recruitment of warm bodies for the war effort, possibly placing their enemies in harm's way. The recruiter may choose up to three NPCs or civilians and draft them into the war.
-
-If an NPC is chosen, increase their Hatred with the player character by 1. They are added to the pool of NPCs in the war effort.
-
-Civilian characters may be drafted into any deployed regiment, regardless of station. At the end of the Campaign Season, if the conscript exceeds the station requirement, they will be discharged. Otherwise, they remain a member of the regiment. Conscripted players still receive the benefit of their civilian activity, except for Sailing.
-
-### Debauchery
-
-Debauchery is an anti-war activity.
-
-The character ignores the war effort and engages in underground revelry. Their station is immediately increased by 1.
-
-### Looting
-
-Looting is an anti-war activity.
-
-The character takes the opportunity to reallocate the holdings of those in the war effort. They may take one holding from up to three players and NPCs in the war effort. Increase Hatred by 1 with each NPC looted.
-
-### Sailing
-
-Sailing is neither pro- nor anti-war. The character is not counted when determining the campaign outlook.
-
-The character takes a voyage on a ship for the duration of the campaign season, returning at the end of it having aged considerably more than three months. The character determines their personal outcome using the Sailing assignment.
-
-### Surveillance
-
-Surveillance is a pro-war activity.
-
-The character gathers intelligence to ensure the internal security of the Commonwealth. Gain a permanent blackmail favor from everyone engaging in Looting, Appropriation and Debauchery. Choose one NPC not involved in the war effort and gain a blackmail favor from them.
-
-\pagebreak
-
-## Campaign outlook
-
-Determine the outlook of the war based on the actions of civilians. Civilians are either pro-war (Arms Dealing, Conscription, and Surveillance) or anti-war (Appropriation, Debauchery, and Looting).
-
-#### Excellent
-
-If the number of civilians who are pro-war is at least double the anti-war civilians, the outlook is Excellent. Combatants in the war gain +2 to their Survival throw.
-
-#### Good
-
-If the number of pro-war civilians exceeds anti-war civilians, the outlook is Good. Combatants in the war gain +1 to their Survival throw.
-
-#### Bad
-
-If the number anti-war civilians meets or exceeds pro-war civilians, the outlook is Bad. Combatants in the war suffer -1 to their Survival throw.
-
-#### Terrible
-
-If the number of civilians who are anti-war is at least double the pro-war civilians, the outlook is Terrible. Combatants in the war suffer -2 to their Survival throw.
-
-## Assignment
-
-Before regiments are given their assignments, players characters must determine which regiment they are ultimately deploying with. If they are associated with multiple deployed regiments, via title or enlistment, they must choose one of them.
-
-When a character is deployed with a regiment they lose enlisted status in all other regiments, regardless of whether or not those regiments are deployed. They lose the regimental titles for other regiments only if the regiment is deployed.
-
-> **Example**
-> Ultran is enlisted in the Hastarii, and holds the titles of Chief of Dimarchi and Hetman of Contarii.
->
-> The Dimarchi and Jezail are deployed. Hastur, a civilian hoping to tempt Ultran into an early grave, recruits Ultran into the Jezail with the Conscription action.
->
-> Ultran must choose to deploy with the lowly Dimarchi or prestigious Jezail. They choose the Jezail, losing enlistment status in the Hastarii and the Chief of the Dimarchi title. They do not lose the Hetman of Contarii title since the Contarii were not deployed.
-
-After everyone has settled into their regiment, throw 1d6 on the following table for each deployed regiment to determine its assignment.
-
-| 1d6 | Fusil    | Jezail   | Lance  | Contarii     | Hastarii     | Dimarchi     |
-| :-- | -------- | -------- | ------ | ------------ | ------------ | ------------ |
-| 1   | Training | Garrison | Patrol | Garrison     | Training     | Training     |
-| 2   | Battle   | Battle   | Patrol | Pacification | Patrol       | Garrison     |
-| 3   | Battle   | Battle   | Battle | Pacification | Patrol       | Garrison     |
-| 4   | Siege    | Raid     | Battle | Battle       | Pacification | Patrol       |
-| 5   | Siege    | Raid     | Raid   | Battle       | Battle       | Patrol       |
-| 6   | Siege    | Siege    | Raid   | Raid         | Battle       | Pacification |
-
-\pagebreak
-
-## Personal outcomes
-
-Deployed characters use the following table to check for survival, decoration, promotion, and rewards. Each entry is a target number that must be met by throwing two dice and adding appropriate modifiers.
-
-|            | Training | Garrison | Patrol | Pacification | Battle | Raid | Siege | Sailing |
-| :--------- | -------- | -------- | ------ | ------------ | ------ | ---- | ----- | ------- |
-| Survival   | 4+       | 5+       | 5+     | 6+           | 7+     | 8+   | 6+    | 7+      |
-| Decoration | none     | 12+      | 11+    | 9+           | 5+     | 4+   | 10+   | none    |
-| Promotion  | (7+)     | (9+)     | 8+     | 8+           | 7+     | 6+   | 8+    | none    |
-| Reward     | 8+       | 10+      | 7+     | 7+           | 5+     | 4+   | (5+)  | (5+)    |
-
-### Survival
-
-To survive a deployment, a character must meet the target number by throwing 2d6 and adding their fighting skill and the campaign outlook. The player may choose to modify this roll for bravery or cowardice. Failure indicates death, unless in the case of a near miss - see dismemberment below.
-
-Survival for the Sailing assignment is unaffected by the campaign outlook, and the character may not modify their roll for bravery or cowardice.
-
-#### Reckless Bravery
-
-Before the survival roll, a character may choose to act with reckless bravery by increasing the target number. If they survive, they may add the same amount to their decoration and promotion throws.
-
-#### Cowardice
-
-Conversely, a character may choose to act with cowardice before this roll and decrease the target number. Should they survive, throw 1d6 and add the amount deducted from the survival target. If the result is 6+, their cowardice has been noticed and they are not eligible for decoration, promotion, or reward. If the result is 9+, their cowardice has been particularly egregious. They are immediately ejected from the regiment and may not rejoin.
-
-#### Dismemberment
-
-If the character misses their survival roll by only 1 or 2, they have merely been dismembered. Use the dismemberment procedure to determine its exact nature. If they escape with their life, the character is awarded the **Order of the Rosa Litora** and may proceed to decoration, promotion, and rewards.
-
-After receiving their due, they are honorably discharged from their regiment. They may rejoin at a later time.
-
-### Decoration
-
-Soldiering presents an opportunity to acquire decorations for valorous behavior. To receive decoration, throw 2d6 and add fighting skill and any bonus from reckless bravery. Compare the result to the decoration target for the assignment.
-
-If the result meets the target, the character is awarded the **Order of the Rosa Litora**. This medal grants +1s in the Station phase.
-
-If the result exceeds the target by 3 or more, the characters is awarded the **Order of the Heptagonal Barque**. This medal grants +2s in the Station phase.
-
-If the result exceeds the target by 6 or more, the character is awarded the **Order of the Argent Fountain**. This medal grants +3s in the Station phase.
-
-Only the highest medal is awarded. The exception is when the character receives the Rosa Litora for dismemberment - they may be awarded an additional medal. If a character receives any medals, they are granted an additional throw on the rewards table.
-
-\pagebreak
-
-### Promotion
-
-If the character is below the maximum station for their regiment, they may roll for promotion. Throw 2d6 and compare the result to the promotion target for the assignment. If character succeeds, their station immediately increases by one, and they are granted an additional throw on the reward table.
-
-Promotion targets in parentheses indicate a cap on promotions related to training and garrison assignments. Dimarchi and hastarii may not be promoted higher than S2, for these assignments, all others may not be promoted higher than S3.
-
-### Rewards
-
-Commanders lavish their soldiers with stolen chrisos, favors and trusts. To see if the character has earned a reward, throw 2d6 and compare the result to the reward target for the assignment. Success indicates that the character has earned a throw on the reward table.
-
-Reward targets in parentheses indicate that a successful check awards two throws on the reward table. Characters may also have additional throws from decoration and promotion.
-
-Once the number of rewards is determined, roll 1d6 for each reward depending on the assignment.
-
-| 1d6 | Training | Garrison | Patrol   | Pacification | Battle   | Raid    | Siege   | Sailing       |
-| :-- | -------- | -------- | -------- | ------------ | -------- | ------- | ------- | ------------- |
-| 1   | FS +1    | FS +1    | FS +1    | FS +1        | FS +2    | 30c     | 30c     | FS +2         |
-| 2   | FS +1    | 10c      | Destrier | Destrier     | Destrier | 30c     | Trust   | FS +1         |
-| 3   | FS +1    | 10c      | 10c      | 20c          | Trust    | 40c     | Trust   | 10c           |
-| 4   | FS +1    | 20c      | 10c      | 20c          | Holding  | 50c     | Holding | 10c           |
-| 5   | FS +2    | 20c      | F4 x2    | F5 x2        | Holding  | Holding | Holding | Doll          |
-| 6   | FS +2    | Trust    | F4 x3    | F5 x3        | F5 x3    | F6 x3   | F7 x3   | Salamander x2 |
-
-Chrisos, favors, and trusts are marked normally.
-
-**FS +1** - Increase fighting skill by 1. Fighting skill can only be increased once per Campaign Season, no matter how many times this result is achieved as a reward.
-**FS +2** - Increase fighting skill by 2. If this reward is rolled after rolling Fighting +1, you may choose it instead.
-**Destrier** - You are granted a destrier.
-**Doll** - You have come into possession of a doll.
-**Holding** - Immediately generate a new random holding.
-**Salamander x2** - You have come into possession of two salamanders.
-
-\pagebreak
-
-## Campaign outcome
-
-The overall campaign result is based on the number of casualties and the number of decorations and promotions. This result will have serious effects on the next Intrigue Phase.
-
-### High and low casualties
-
-If the number of dead and dismembered player characters meets or exceeds the number who succeeded at their Survival throw, it is said that the war had High Casualties. Otherwise, the war has Low Casualties.
-
-### Victory and defeat
-
-For those characters who are alive, including those suffering dismemberment, count the number of promotions and decorations. If the number meets or exceeds the number of characters living, the war is considered a Victory. If the war additionally had High Casualties, the result is Total Victory.
-
-If the number of promotions or decorations is less than the number of characters living, the war is a Defeat. If the war additionally had Low Casualties, the result is Crushing Defeat.
-
-If no player characters participated in the war, throw 1d6 and add the survival bonus based on the war's outlook to determine the result.
-
-| Throw | Result          |
-| :---- | --------------- |
-| <0    | Crushing Defeat |
-| 1-3   | Defeat          |
-| 4-6   | Victory         |
-| 7+    | Total Victory   |
-
-To survive the war effort, NPC must meet a target number based on the war's result by throwing 2d6 and adding their fighting skill. NPCs who don't survive die in the war, and their holding are moved to the market.
-
-### Crushing Defeat
-
-- Civilians who engaged in Conscription and Surveillance lose 1 Station.
-- Trusts committed to Arms Dealing crash in value. Each trust must be made whole by an investment of chrisos equal to twice the station of its owner or be dissolved.
-- NPCs must roll 9+ to survive. Surviving NPCs gain 1 Hatred for all civilians.
-
-### Defeat
-
-- Trusts committed to Arms Dealing become insolvent. Each trust must be made whole by an investment of chrisos equal to the station of its owner or be dissolved.
-- NPCs must roll 8+ to survive. Surviving NPCs gain 1 Hatred for all pro-war characters.
-
-### Victory
-
-- Incomes are doubled for all characters in the next month.
-- Arms Dealers gain a dividend of 10c for each trust committed to the war effort.
-- NPCs must roll 6+ to survive. Surviving NPCs gain 1 Hatred for all anti-war characters.
-- After all NPC survival rolls are made, move 1 holding from the market to each surviving NPC as they return home wealthy and buy property.
-
-### Total Victory
-
-- Incomes are doubled for all players for the next three months.
-- Arms Dealers gain a dividend of 30c for each trust committed to the war effort.
-- NPCs must roll 5+ to survive. Surviving NPCs gain 1 Hatred for all anti-war characters.
-- After all NPC survival rolls are made, move 2 holdings from the market to each surviving NPC as they return home wealthy and buy property.
-
-\pagebreak
-
-# Procedures
-
-## General procedures
-
-### Dismemberment
-
-To determine the results of dismemberment, throw 2d6 and consult the following table.
-
-| 2d6   | Dismemberment          |
-| :---- | ---------------------- |
-| 2-3   | Cosmetic disfigurement |
-| 4-5   | Arm                    |
-| 6     | Eye                    |
-| 7     | Hand                   |
-| 8     | Foot                   |
-| 9-10  | Leg                    |
-| 11-12 | Head, instant death    |
-
-A combatant who suffers dismemberment incurs a penalty of -2 to their fighting skill. Cosmetic disfigurement does not incur this consequence.
-
-Characters may eliminate this penalty by purchasing an expensive prosthesis with the Finance action.
-
-### Tiebreaking
-
-In any circumstance where order of simultaneous operations cannot be decided amicably amongst players, the characters must engage in monomachy. The duel is fought with normal weapons and the only wager is the right to decide who goes first.
-
-If the result is a draw or the winner is dismembered, the action is skipped.
-
-\pagebreak
+# Intrigue Actions
 
 ## Carousing
 
@@ -2285,3 +1573,715 @@ Those who will not stoop to menial labor might still engage with the vestiges of
 #### Procedure
 
 You may choose between an inoffensive occupation - gain +2c and +1s - or something more unsavory - gain +4c and lose -1s.
+
+\pagebreak
+
+# Station Phase
+
+The Station Phase sums up the the month. Characters are buffeted by the events of the external world, and ultimately determine whether they have accumulated enough status to maintain their station or be promoted.
+
+#### Procedure
+
+1. Actions of civil servants
+2. Actions of enemies
+3. Performance of trusts
+4. Companion and militia upkeep
+5. Tally status
+6. Promotion and demotion
+7. Update the holdings market
+8. End of the month
+
+## Actions of civil servants
+
+Draw two cards from the civil servants deck. Resolve them one at a time. If a player character holds the title, they typically choose the result instead. If the deck is empty, reshuffle it.
+
+#### Hideous Vizier
+
+The hideous vizier dismisses and appoints officials.
+
+Throw 1d6 for group A and group B. If any character holds one of these titles, they are dismissed from their position. Then throw 1d6 again for group A and group B. If the title is not already filled, assign it to a non-player character at random.
+
+| 1d6 | Group A           | Group B   |
+| :-- | ----------------- | --------- |
+| 1   | Supreme Commander | Marshal   |
+| 2   | Cerberus          | Captain   |
+| 3   | Escheator         | Hipparch  |
+| 4   | Dragoman          | Hetman    |
+| 5   | Claviger          | Centurion |
+| 6   | Hogreeve          | Chief     |
+
+A player-vizier may instead choose from each list. A dismissal or appointment may be invalidated by any player by spending an F8. Following dismissals and appointments, the vizier may be dismissed by spending an F8.
+
+#### Cerberus of the Polychrome Vault
+
+The cerberus is responsible for monetary policy in the Commonwealth which affects the performance of trusts. Roll 1d6 to see the consequences of their policy.
+
+| 1d6 | Performance of Trusts                                                                 |
+| :-- | ------------------------------------------------------------------------------------- |
+| 1   | Crash - Trusts must be made whole by an investment equal to the station of the owner. |
+| 2   | Insolvent - Invest 1c for each trust you hold or dissolve it.                         |
+| 3-4 | Break even                                                                            |
+| 5-6 | Boom - Gain funds equal to station for each trust you hold.                           |
+
+A player-cerberus may manipulate finances to benefit a certain character, granting a result as if the die roll were two higher. This benefit may be achieved by any player by spending an F7 or higher.
+
+\pagebreak
+
+#### Escheator of the Northern Reach
+
+The escheator ensures that the property of the dead is quickly and efficiently redistributed. Roll 1d6 to see what happens to the holdings market.
+
+| 1d6 | Holdings Market                                                     |
+| :-- | ------------------------------------------------------------------- |
+| 1   | Dead - Add no holdings and remove an additional holding this month. |
+| 2   | Thin - Add no holdings this month.                                  |
+| 3   | Neutral - As normal - add one and remove one.                       |
+| 4-5 | Hot - Add an additional holding this month.                         |
+| 6   | Boom - Add two additional holdings this month.                      |
+
+When a holding is added to the market, from any source, a player-escheator may choose to immediately pay twice its size in chrisos to obtain it instead of the normal amount. This benefit may be achieved by any player by spending an F6 or higher.
+
+#### Dragoman of the Sublime Gate
+
+The dragoman determines whether the Commonwealth's roads are open or closed. Roll 1d6 to see what the policy is.
+
+| 1d6 | Roads                                                                                             |
+| :-- | ------------------------------------------------------------------------------------------------- |
+| 1   | Truly Closed - Militias cannot harass holdings, and the uhlans must enforce the rule.             |
+| 2-4 | Closed - Militias cannot harass holdings, at the uhlans' discretion.                              |
+| 5   | Tolls - Militias must pay the dragoman 1d6c each time they harass a holding, or they are stopped. |
+| 6   | Open - No restrictions.                                                                           |
+
+The policy remains in effect until the next time the dragoman is drawn. These rules are enforced by the uhlans, who are known to be self-dealing.
+
+A player-dragoman may choose from the list instead. When a non-player character is dragoman, this power may be used by any player by spending an F5 or higher.
+
+#### Claviger of the Hedonic Quarter
+
+The claviger has determined that a certain pleasure house has failed to remit a fee substantial enough to justify its excesses. Roll 1d6 to determine which house is closed during the next month.
+
+| 1d6 | Pleasure House      |
+| :-- | ------------------- |
+| 1   | Orchid House        |
+| 2   | The Pavonine Gate   |
+| 3   | Golden Galleon      |
+| 4   | House Chatoyant     |
+| 5   | The Sixth House     |
+| 6   | Dome of Delectation |
+
+A player-claviger may choose from the list instead of rolling. When a non-player character is claviger, this power may be used by any player by spending an F4 or higher.
+
+#### Hogreeve of the Pampas
+
+The hogreeve ensures that the rules of vendetta are closely followed, an outgrowth of their traditional role in the resolution of provincial property disputes.
+
+The hogreeve calls for Settlement. Characters must engage in a duel with all of their enemies, in any order they desire. Any character suffering dismemberment is exempt from subsequent duels. Following the Settlement, all grounds for monomachy are nullified.
+
+A player-hogreeve may take issue with any character's standing for monomachy, vetoing duels. When a non-player character is hogreeve, this power may be used by any player by spending an F3 or higher.
+
+\pagebreak
+
+## Actions of NPCs
+
+If the Hogreeve of the Pampas has been drawn, NPCs are satisfied and do not take an action this month. No new enemies are made this month.
+
+Player characters without any enemies should throw 1d6. On a 5+, their actions during the Intrigue Phase have offended a random non-player character, increasing their Hatred by +1. Then throw 3d6 for each NPC and arrange the dice in ascending order to determine what the enemy has been up to this month.
+
+Events with an asterisk are grounds for monomachy against affected players.
+If more than one character is tied for most-hated enemy, the action affects all of them.
+If some part of an action is impossible, ignore that part.
+NPCs are not subject to title or station restrictions.
+If an action affects players and NPCs, the players may determine an order of events favorable to players.
+If players cannot agree on an order of events, they can always duel.
+
+#### 1-1-1: Gruesome Accident
+
+The NPC is dismembered twice per the usual procedure. If they survive and are S6 or higher, they replace any missing parts with stellar-tier prostheses and decline in station.
+
+#### 1-1-2: One of Us
+
+The NPC moves to The Pavonine Gate, loses all Hatred with their enemies, and declines in station.
+
+#### 1-1-3: Seething
+
+The NPC gains Hatred +1 for all enemies.
+
+#### 1-1-4: The Object of Vengeance
+
+The NPC gains Hatred +2 for their most hated enemy, and loses Hatred and Amor for all other characters.
+
+#### 1-1-5: An Upwelling of Emotion
+
+The NPC's Hatred for their most hated enemy is replaced with an equal level of Amor.
+
+#### 1-1-6: A Flood of Resentment
+
+The NPC's Amor for their most loved companion is replaced with an equal level of Hatred.
+
+#### 1-2-2: Usurpation \*
+
+The NPC steals the military title of their most hated enemy, provided they did not claim it this month.
+
+#### 1-2-3: Slumming it at the Gate
+
+The NPC moves to The Pavonine Gate.
+
+#### 1-2-4: Purchasing a Commission
+
+The NPC claims the lowest available military title, losing their previous military title if they held one.
+
+#### 1-2-5: Rusty
+
+The NPC's Fighting Skill decreases by 1.
+
+#### 1-2-6: Augmentation
+
+The NPC's Fighting Skill increases by 1.
+
+#### 1-3-3: The New Regime \*
+
+The NPC steals the civil title of their most hated enemy, provided they did not claim it this month.
+
+#### 1-3-4: Appointment
+
+The NPC claims the lowest available civil title, losing their previous civil title if they held one.
+
+#### 1-3-5: Student of the Golden Science
+
+The NPC moves to Golden Galleon.
+
+#### 1-3-6: Betting the Farm
+
+The NPC loses a random holding to the market.
+
+#### 1-4-4: Professor Midas
+
+The NPC moves to Golden Galleon, gains the Rich trait, and takes a holding from the bottom of the market.
+
+#### 1-4-5: Purchase
+
+The NPC takes a holding from the bottom of the market.
+
+#### 1-4-6: Swindle \*
+
+The NPC steals chrisos equal to their station from their most hated enemy.
+
+#### 1-5-5: Sting \*
+
+The NPC steals chrisos equal to their station from all of their enemies.
+
+#### 1-5-6: Fizzle \*
+
+The NPC attempts some scheme and fails. Their most hated enemy gains chrisos equal to the NPC's station.
+
+#### 1-6-6: Fiasco \*
+
+The NPC attempts some grand scheme and fails spectacularly. Each of their enemies gains chrisos equal to the NPCs station and the NPC loses a holding to the market.
+
+#### 2-2-2: A Very Normal Death
+
+The NPC is cracking around in their spanking new fiacre when it is overturned. They die in front of many witnesses.
+
+#### 2-2-3: New Fixation
+
+The NPC gains Amor +1 with a non-enemy player character, chosen at random.
+
+#### 2-2-4: Conduct Unbecoming \*
+
+The NPC reveals or fabricates information leading to their most hated NPC losing their highest decoration
+
+#### 2-2-5: A Slight Thaw
+
+The NPC loses one level of Hatred for their most hated enemy.
+
+#### 2-2-6: Vile Slander \*
+
+All of the NPC's enemies lose status equal to the NPC's station, and the NPC increases in station.
+
+#### 2-3-3: Faux Pas \*
+
+All of the NPCs enemies gain status equal to the NPC's station, and the NPC declines in station.
+
+#### 2-3-4: Powdered, Studded, and Scintillating
+
+The NPC moves to House Chatoyant.
+
+#### 2-3-5: Veiled Insult \*
+
+The NPC's most hated enemy loses status equal to the NPC's station.
+
+#### 2-3-6: Failed Insult \*
+
+The NPC's most hated enemy gains status equal to the NPC's station.
+
+#### 2-4-4: Glaciation
+
+The NPC moves to House Chatoyant, gains the Empty and Beautiful traits, losing all others, and loses all Amor with all their companions.
+
+#### 2-4-5: Venomous Correspondence
+
+The NPC sends nasty and insulting letters to their most hated enemy.
+
+#### 2-4-6: Red and Wet in the Pit
+
+The NPC moves to The Sixth House.
+
+#### 2-5-5: Instant Satisfaction \*
+
+The NPC duels another NPC, chosen at random, and increases in station if they win. This is grounds for monomachy if the target is your companion.
+
+#### 2-5-6: Long-awaited Satisfaction \*
+
+The NPC duels their most hated enemy, and increases in station if they win. This is grounds for monomachy if the target is your companion.
+
+#### 2-6-6: Cortex Removal Procedure
+
+The NPC moves to The Sixth House, gains the Vicious and Aggressive traits, losing all others. They lose all Amor and Hatred, and immediately duel one random player character.
+
+#### 3-3-3: A Highly-unusual Death
+
+The NPC dies under mysterious circumstances. Any of their companions with Amor gain Hatred +1 with the late NPC's most hated enemy.
+
+#### 3-3-4: Fallen
+
+The NPC declines in station.
+
+#### 3-3-5: Self-aggrandizement
+
+The NPC increases in station.
+
+#### 3-3-6: Sending a Message \*
+
+The NPC engineers the destruction of destriers owned by their most hated enemy.
+
+#### 3-4-4: Conspiracy
+
+If the NPC's most hated enemy has other enemies, the NPC gains Amor +1 with those characters.
+
+#### 3-4-5: Cavorting Cloven-hoofed
+
+The NPC moves to Dome of Delectation.
+
+#### 3-4-6: Lechery \*
+
+If the NPC's most hated enemy has a companion, the companion gets Amor -1 with the enemy and Amor +1 with the NPC.
+
+#### 3-5-5: Pleasure Principal
+
+The NPC moves to Dome of Delectation, gains the Strong and Quick traits, losing all others, and gains Amor +1 with all player characters.
+
+#### 3-5-6: New Paramour
+
+The NPC gains Amor +1 with another NPC, chosen at random.
+
+#### 3-6-6: Poppet
+
+The NPC acquires a doll and loses 1 level of Amor with all companions. If they already have a doll, it is enhanced.
+
+#### 4-4-4: The Stranger
+
+The NPC disappears. Their holdings is claimed by a new NPC with two station less than the NPC and two more Fighting Skill than the NPC. This NPC has Hatred +1 for every one of the late NPCs enemies and companions.
+
+#### 4-4-5: The Living Weapon \*
+
+The NPC dispatches a salamander to duel their most hated enemy.
+
+#### 4-4-6: Annexation \*
+
+The NPC's militias steal a holding from their most hated enemy.
+
+#### 4-5-5: Treachery \*
+
+The NPC duels the companion of their most hated enemy. This is grounds for monomachy if the target is your companion.
+
+#### 4-5-6: Betwixt
+
+The NPC moves to The Mirror Galleries.
+
+#### 4-6-6: Moving in Circles Exalted
+
+The NPC moves to The Mirror Galleries, gains the Influential trait and increases in station.
+
+#### 5-5-5: A Very Lonely Person
+
+The NPC dies, leaving 10 chrisos to all of their enemies.
+
+#### 5-5-6: Nefarious Villainry \*
+
+The NPC acquires the token of their most hated enemy, no matter who is currently holding it.
+
+#### 5-6-6: Slipping
+
+The NPC loses their token to another NPC, chosen at random.
+
+#### 6-6-6: A Secret Shrine
+
+The NPC dies, leaving 20 chrisos, their household, and their token to their most hated enemy.
+
+\pagebreak
+
+## Performance of trusts
+
+If the Cerberus of the Polychrome Vault has been drawn, follow their instructions to determine how trusts perform. Player characters must spend chrisos to stabilize insolvent trusts if they are able. If trusts were successful this month, collect income from them.
+
+If the Cerberus was not drawn, players gain 1c from each of their trusts.
+
+## Companion and militia upkeep
+
+Player characters must spend chrisos equal to the station of any attached companions if they are able. Rich companions do not require upkeep. Companions which are not kept up take an Amor -1 penalty, and become unengaged if Amor/Hatred reaches 0/0.
+
+Player characters must spend 6c if they have a militia raised if they are able. Militias which are not kept up are disbanded.
+
+## Tally status
+
+Tally up status points from all sources.
+
+#### Current events
+
+Add up all status achieved by events in the Intrigue phase and duels won or lost in the Station phase.
+
+#### Engaged companion
+
+If you are engaged to a companion, they grant status equal to their station, and +2s if they are beautiful. If you failed to keep up your companion (and they are not Rich), you instead lose this amount of status.
+
+#### Holdings
+
+Gardens grant +1s, and villas grant +1s if used as a household. Prestigious holdings grant +1s.
+
+#### Regiments
+
+Each regiment grants a monthly status.
+
+#### Decorations
+
+Each kind of decoration obtained grants status. The Rosa Litora grants +1s, the Heptagonal Barque grants +2s and the Argent Fountain grants +3s. Only one of each medal counts - the maximum status you can gain from decorations is +6s.
+
+#### Tokens
+
+If you hold a token which is not your own, gain +4s, or +2s if the owner is dead.
+
+#### Titles
+
+Each title grants status.
+
+#### Dolls
+
+Subtract -2s for each doll you own, unless it is Beautiful. Owning a doll satisfies the companionship requirement.
+
+#### Lack of companionship
+
+Subtract -2s if you had no companionship this month. This is cumulative - the second month without companionship subtracts -4s, the third month -6s, and so on.
+
+## Promotion and demotion
+
+Player characters who are deployed with a regiment are exempt from status requirements, and cannot be promoted or demoted.
+
+If the sum of the size of your holdings is less than the minimum holdings for your station, your station decreases by one.
+
+If you meet the minimum holdings threshold, but you have failed to gain status points equal to twice your station, your station decreases by one.
+
+If a character has achieved status equal to four times their station, they are raised to the next level of station. This may put them below the minimum holdings threshold for their new station, affecting their income - they have one month to rectify the situation. Good luck!
+
+### Update the holdings marke
+
+If the Escheator of the Northern Reach has been drawn, follow their instructions for updating the holdings market. Otherwise, remove the oldest holding from the market, if one exists. Generate a new holding and add it to the market.
+
+## End of the month
+
+#### Shed holdings
+
+At this time, players with holdings which exceed the maximum amount for their station must return holdings to the market until they fall below the maximum amount. They receive chrisos equal to the size of holdings returned this way.
+
+#### Shedding trusts
+
+Trusts shed to the market are dissolved. The player receives the usual amount as in the Finance action - four times your station in chrisos.
+
+#### Lose regimental membership
+
+If a character's station exceeds the maximum station for their regiment, they are discharged from the regiment.
+
+#### Lose temporary favors
+
+Lose any temporary favors you hold.
+
+#### Choose household
+
+You may designate one of your holdings as your new household. It will grant income in the next Income Phase.
+
+#### Introduce new NPCs
+
+If necessary, generate new NPCs until there are at least as many NPCs as players.
+
+\pagebreak
+
+# Campaign Season
+
+At the height of summer, the weak rays of the dying sun induce a slight thaw, allowing the Commonwealth's armies to pursue war against its megatherian enemies. Following the third month of the Social Season, a new Campaign Season begins.
+
+Each military regiment has a chance of being deployed. Character who are not deployed with a regiment will determine their actions at home, affecting the outlook of the war.
+
+Characters in deployed regiments will determine their personal outcome based on the regiment's assignment.
+
+Finally, depending on the result of each combatant's personal outcome, the overall campaign result is determined.
+
+#### Procedure
+
+1. NPCs join the war effort
+2. Deployment
+3. Civilian activities
+4. Campaign outlook
+5. Assignment
+6. Personal outcomes
+7. Campaign outcome
+
+## NPCs join the war effort
+
+Two NPCs, determined randomly, will join the war effort.
+
+## Deployment
+
+If a character holds the title of Supreme Commander of the Armies of the Commonwealth, they may choose which regiments are deployed and their assignments.
+
+If no character holds this title, a player may spend F7 to force or halt deployment of a specific regiment, or to choose its assignment.
+
+To determine deployment, throw 2d6 for each regiment and compare it to the deployment target.
+
+| Regiment | Deploys on |
+| :------- | ---------- |
+| Fusil    | 9+         |
+| Jezail   | 8+         |
+| Lance    | 8+         |
+| Contarii | 7+         |
+| Hastarii | 6+         |
+| Dimarchi | 6+         |
+
+\pagebreak
+
+## Civilian activities
+
+All player characters who are not deployed with a regiment are deemed civilians, and must decide their activity during the war.
+
+### Appropriation
+
+Appropriation is an anti-war activity.
+
+The character takes a position in the distribution and rationing of goods and uses it to divert scarce commodities to the black market for their own benefit. They immediately receive 30 chrisos.
+
+### Arms Dealing
+
+Arms dealing is a pro-war activity.
+
+The character invests in the arms trade. They may immediately form any number of trusts using their wealth. They then choose any number of their trusts to commit to the war effort.
+
+Arms dealers will receive dividends based on the success of the war. A victory results in a large payout, while defeat will necessitate an additional investment in insolvent trusts.
+
+### Conscription
+
+Conscription is a pro-war activity.
+
+The character helps to drive recruitment of warm bodies for the war effort, possibly placing their enemies in harm's way. The recruiter may choose up to three NPCs or civilians and draft them into the war.
+
+If an NPC is chosen, increase their Hatred with the player character by 1. They are added to the pool of NPCs in the war effort.
+
+Civilian characters may be drafted into any deployed regiment, regardless of station. At the end of the Campaign Season, if the conscript exceeds the station requirement, they will be discharged. Otherwise, they remain a member of the regiment. Conscripted players still receive the benefit of their civilian activity, except for Sailing.
+
+### Debauchery
+
+Debauchery is an anti-war activity.
+
+The character ignores the war effort and engages in underground revelry. Their station is immediately increased by 1.
+
+### Looting
+
+Looting is an anti-war activity.
+
+The character takes the opportunity to reallocate the holdings of those in the war effort. They may take one holding from up to three players and NPCs in the war effort. Increase Hatred by 1 with each NPC looted.
+
+### Sailing
+
+Sailing is neither pro- nor anti-war. The character is not counted when determining the campaign outlook.
+
+The character takes a voyage on a ship for the duration of the campaign season, returning at the end of it having aged considerably more than three months. The character determines their personal outcome using the Sailing assignment.
+
+### Surveillance
+
+Surveillance is a pro-war activity.
+
+The character gathers intelligence to ensure the internal security of the Commonwealth. Gain a permanent blackmail favor from everyone engaging in Looting, Appropriation and Debauchery. Choose one NPC not involved in the war effort and gain a blackmail favor from them.
+
+\pagebreak
+
+## Campaign outlook
+
+Determine the outlook of the war based on the actions of civilians. Civilians are either pro-war (Arms Dealing, Conscription, and Surveillance) or anti-war (Appropriation, Debauchery, and Looting).
+
+#### Excellent
+
+If the number of civilians who are pro-war is at least double the anti-war civilians, the outlook is Excellent. Combatants in the war gain +2 to their Survival throw.
+
+#### Good
+
+If the number of pro-war civilians exceeds anti-war civilians, the outlook is Good. Combatants in the war gain +1 to their Survival throw.
+
+#### Bad
+
+If the number anti-war civilians meets or exceeds pro-war civilians, the outlook is Bad. Combatants in the war suffer -1 to their Survival throw.
+
+#### Terrible
+
+If the number of civilians who are anti-war is at least double the pro-war civilians, the outlook is Terrible. Combatants in the war suffer -2 to their Survival throw.
+
+## Assignment
+
+Before regiments are given their assignments, players characters must determine which regiment they are ultimately deploying with. If they are associated with multiple deployed regiments, via title or enlistment, they must choose one of them.
+
+When a character is deployed with a regiment they lose enlisted status in all other regiments, regardless of whether or not those regiments are deployed. They lose the regimental titles for other regiments only if the regiment is deployed.
+
+> **Example**
+> Ultran is enlisted in the Hastarii, and holds the titles of Chief of Dimarchi and Hetman of Contarii.
+>
+> The Dimarchi and Jezail are deployed. Hastur, a civilian hoping to tempt Ultran into an early grave, recruits Ultran into the Jezail with the Conscription action.
+>
+> Ultran must choose to deploy with the lowly Dimarchi or prestigious Jezail. They choose the Jezail, losing enlistment status in the Hastarii and the Chief of the Dimarchi title. They do not lose the Hetman of Contarii title since the Contarii were not deployed.
+
+After everyone has settled into their regiment, throw 1d6 on the following table for each deployed regiment to determine its assignment.
+
+| 1d6 | Fusil    | Jezail   | Lance  | Contarii     | Hastarii     | Dimarchi     |
+| :-- | -------- | -------- | ------ | ------------ | ------------ | ------------ |
+| 1   | Training | Garrison | Patrol | Garrison     | Training     | Training     |
+| 2   | Battle   | Battle   | Patrol | Pacification | Patrol       | Garrison     |
+| 3   | Battle   | Battle   | Battle | Pacification | Patrol       | Garrison     |
+| 4   | Siege    | Raid     | Battle | Battle       | Pacification | Patrol       |
+| 5   | Siege    | Raid     | Raid   | Battle       | Battle       | Patrol       |
+| 6   | Siege    | Siege    | Raid   | Raid         | Battle       | Pacification |
+
+\pagebreak
+
+## Personal outcomes
+
+Deployed characters use the following table to check for survival, decoration, promotion, and rewards. Each entry is a target number that must be met by throwing two dice and adding appropriate modifiers.
+
+|            | Training | Garrison | Patrol | Pacification | Battle | Raid | Siege | Sailing |
+| :--------- | -------- | -------- | ------ | ------------ | ------ | ---- | ----- | ------- |
+| Survival   | 4+       | 5+       | 5+     | 6+           | 7+     | 8+   | 6+    | 7+      |
+| Decoration | none     | 12+      | 11+    | 9+           | 5+     | 4+   | 10+   | none    |
+| Promotion  | (7+)     | (9+)     | 8+     | 8+           | 7+     | 6+   | 8+    | none    |
+| Reward     | 8+       | 10+      | 7+     | 7+           | 5+     | 4+   | (5+)  | (5+)    |
+
+### Survival
+
+To survive a deployment, a character must meet the target number by throwing 2d6 and adding their fighting skill and the campaign outlook. The player may choose to modify this roll for bravery or cowardice. Failure indicates death, unless in the case of a near miss - see dismemberment below.
+
+Survival for the Sailing assignment is unaffected by the campaign outlook, and the character may not modify their roll for bravery or cowardice.
+
+#### Reckless Bravery
+
+Before the survival roll, a character may choose to act with reckless bravery by increasing the target number. If they survive, they may add the same amount to their decoration and promotion throws.
+
+#### Cowardice
+
+Conversely, a character may choose to act with cowardice before this roll and decrease the target number. Should they survive, throw 1d6 and add the amount deducted from the survival target. If the result is 6+, their cowardice has been noticed and they are not eligible for decoration, promotion, or reward. If the result is 9+, their cowardice has been particularly egregious. They are immediately ejected from the regiment and may not rejoin.
+
+#### Dismemberment
+
+If the character misses their survival roll by only 1 or 2, they have merely been dismembered. Use the dismemberment procedure to determine its exact nature. If they escape with their life, the character is awarded the **Order of the Rosa Litora** and may proceed to decoration, promotion, and rewards.
+
+After receiving their due, they are honorably discharged from their regiment. They may rejoin at a later time.
+
+### Decoration
+
+Soldiering presents an opportunity to acquire decorations for valorous behavior. To receive decoration, throw 2d6 and add fighting skill and any bonus from reckless bravery. Compare the result to the decoration target for the assignment.
+
+If the result meets the target, the character is awarded the **Order of the Rosa Litora**. This medal grants +1s in the Station phase.
+
+If the result exceeds the target by 3 or more, the characters is awarded the **Order of the Heptagonal Barque**. This medal grants +2s in the Station phase.
+
+If the result exceeds the target by 6 or more, the character is awarded the **Order of the Argent Fountain**. This medal grants +3s in the Station phase.
+
+Only the highest medal is awarded. The exception is when the character receives the Rosa Litora for dismemberment - they may be awarded an additional medal. If a character receives any medals, they are granted an additional throw on the rewards table.
+
+\pagebreak
+
+### Promotion
+
+If the character is below the maximum station for their regiment, they may roll for promotion. Throw 2d6 and compare the result to the promotion target for the assignment. If character succeeds, their station immediately increases by one, and they are granted an additional throw on the reward table.
+
+Promotion targets in parentheses indicate a cap on promotions related to training and garrison assignments. Dimarchi and hastarii may not be promoted higher than S2, for these assignments, all others may not be promoted higher than S3.
+
+### Rewards
+
+Commanders lavish their soldiers with stolen chrisos, favors and trusts. To see if the character has earned a reward, throw 2d6 and compare the result to the reward target for the assignment. Success indicates that the character has earned a throw on the reward table.
+
+Reward targets in parentheses indicate that a successful check awards two throws on the reward table. Characters may also have additional throws from decoration and promotion.
+
+Once the number of rewards is determined, roll 1d6 for each reward depending on the assignment.
+
+| 1d6 | Training | Garrison | Patrol   | Pacification | Battle   | Raid    | Siege   | Sailing       |
+| :-- | -------- | -------- | -------- | ------------ | -------- | ------- | ------- | ------------- |
+| 1   | FS +1    | FS +1    | FS +1    | FS +1        | FS +2    | 30c     | 30c     | FS +2         |
+| 2   | FS +1    | 10c      | Destrier | Destrier     | Destrier | 30c     | Trust   | FS +1         |
+| 3   | FS +1    | 10c      | 10c      | 20c          | Trust    | 40c     | Trust   | 10c           |
+| 4   | FS +1    | 20c      | 10c      | 20c          | Holding  | 50c     | Holding | 10c           |
+| 5   | FS +2    | 20c      | F4 x2    | F5 x2        | Holding  | Holding | Holding | Doll          |
+| 6   | FS +2    | Trust    | F4 x3    | F5 x3        | F5 x3    | F6 x3   | F7 x3   | Salamander x2 |
+
+Chrisos, favors, and trusts are marked normally.
+
+**FS +1** - Increase fighting skill by 1. Fighting skill can only be increased once per Campaign Season, no matter how many times this result is achieved as a reward.
+**FS +2** - Increase fighting skill by 2. If this reward is rolled after rolling Fighting +1, you may choose it instead.
+**Destrier** - You are granted a destrier.
+**Doll** - You have come into possession of a doll.
+**Holding** - Immediately generate a new random holding.
+**Salamander x2** - You have come into possession of two salamanders.
+
+\pagebreak
+
+## Campaign outcome
+
+The overall campaign result is based on the number of casualties and the number of decorations and promotions. This result will have serious effects on the next Intrigue Phase.
+
+### High and low casualties
+
+If the number of dead and dismembered player characters meets or exceeds the number who succeeded at their Survival throw, it is said that the war had High Casualties. Otherwise, the war has Low Casualties.
+
+### Victory and defeat
+
+For those characters who are alive, including those suffering dismemberment, count the number of promotions and decorations. If the number meets or exceeds the number of characters living, the war is considered a Victory. If the war additionally had High Casualties, the result is Total Victory.
+
+If the number of promotions or decorations is less than the number of characters living, the war is a Defeat. If the war additionally had Low Casualties, the result is Crushing Defeat.
+
+If no player characters participated in the war, throw 1d6 and add the survival bonus based on the war's outlook to determine the result.
+
+| Throw | Result          |
+| :---- | --------------- |
+| <0    | Crushing Defeat |
+| 1-3   | Defeat          |
+| 4-6   | Victory         |
+| 7+    | Total Victory   |
+
+To survive the war effort, NPC must meet a target number based on the war's result by throwing 2d6 and adding their fighting skill. NPCs who don't survive die in the war, and their holding are moved to the market.
+
+### Crushing Defeat
+
+- Civilians who engaged in Conscription and Surveillance lose 1 Station.
+- Trusts committed to Arms Dealing crash in value. Each trust must be made whole by an investment of chrisos equal to twice the station of its owner or be dissolved.
+- NPCs must roll 9+ to survive. Surviving NPCs gain 1 Hatred for all civilians.
+
+### Defeat
+
+- Trusts committed to Arms Dealing become insolvent. Each trust must be made whole by an investment of chrisos equal to the station of its owner or be dissolved.
+- NPCs must roll 8+ to survive. Surviving NPCs gain 1 Hatred for all pro-war characters.
+
+### Victory
+
+- Incomes are doubled for all characters in the next month.
+- Arms Dealers gain a dividend of 10c for each trust committed to the war effort.
+- NPCs must roll 6+ to survive. Surviving NPCs gain 1 Hatred for all anti-war characters.
+- After all NPC survival rolls are made, move 1 holding from the market to each surviving NPC as they return home wealthy and buy property.
+
+### Total Victory
+
+- Incomes are doubled for all players for the next three months.
+- Arms Dealers gain a dividend of 30c for each trust committed to the war effort.
+- NPCs must roll 5+ to survive. Surviving NPCs gain 1 Hatred for all anti-war characters.
+- After all NPC survival rolls are made, move 2 holdings from the market to each surviving NPC as they return home wealthy and buy property.
