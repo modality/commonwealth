@@ -1,5 +1,41 @@
 # Changelog
 
+## v13 - 2025-10-04
+
+Examples of Play update.
+
+- Added example for Character Creation
+- Moved Dismemberment to end of Character Creation section.
+- Added explanation for the holdings market
+- Renamed the character trait "Rich" to "Wealthy" to disambiguate characters from holdings.
+- Removed Book of the New Sun Autarch quote from Titles section.
+- Fleshed out Income Phase example and moved after the Note Favors section
+- Added Carousing example for entering a pleasure house
+- Added Carousing example for gambling
+- Added Courtship example
+- Added Enlisting example
+- Added Fetes example
+- Added Influence example
+- Added Militias example
+- Added rule about tokens to Monomachy
+- Added Monomachy example - wagering
+- Tweaked clash rule wording
+- Added Monomachy example - actual duelling
+- Added Monomachy result - if you win, you get the opponent's wager. If you draw, wagers do not exchange hands
+- Added Monomachy example - results
+- Added Spying example
+- Added This and That example
+- Added Station Phase example - civil servants
+- Added Station Phase example - NPC actions
+- Removed + and - from status updates, i.e. "gain +2s and subtract -1s" would become "gain 2s and subtract 1s"
+- Added Station Phase example - tally status
+- Updated language for Update the Holdings Market
+- Added Campaign Phase example - deployment
+- Added Campaign Phase example - civilian actions
+- Updated Campaign Phase example - choosing regiment to deploy with
+- Added Campaign Phase example - personal outcome
+- Added Campaign Phase example - campaign outcome
+
 ## v12 - 2025-08-18
 
 Reorganization.
