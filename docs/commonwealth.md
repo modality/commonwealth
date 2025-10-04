@@ -76,7 +76,7 @@ Many procedures ask you to roll some dice and compare the numeric result to a ta
 > **Example**
 > Ultran is attempting to enlist in the Hastarii of the Eminent House. Ultran will roll 2d6 and add their station and fighting skill, hoping to achieve 8+.
 >
-> Ultran rolls a 1 and a 4 on the dice, add their station (2), and fighting skill (1), for a result of exactly 8. This is a dismal showing on Ultran's part - they are accepted into the Hastarii, but just barely. Perhaps they thought they could breeze into the regiment, but it turns out they can't even tell which side is the business end of the energy spear!
+> Ultran rolls a 1 and a 4 on the dice, adds their station (2), and fighting skill (1), for a result of exactly 8. This is a dismal showing on Ultran's part - they are accepted into the Hastarii, but just barely. Perhaps they thought they could breeze into the regiment, but it turns out they can't even tell which side is the business end of the energy spear!
 
 The true nature of events might also be revealed when taken together.
 
@@ -309,6 +309,33 @@ Each character has a important personal token - a sword, a gem, a keepsake - whi
 
 Tokens and the rules surrounding them are described in the Precious Things section.
 
+> **Example**
+> Ultran's player rolls for social class and station throwing a 3. Ultran is S1, an optimate, and starts with Fighting Skill 1. Ultran's player rolls for traits, getting a 1 and a 5. Ultran has the Empty trait, which allows them to use the Focus maneuver in monomachy.
+>
+> Because Ultran is an optimate, they start with 5c in wealth and no enemies.
+>
+> Ultran will need to have holdings with a total size of at least 2 but no more than 6. Using the rules for holdings (in the next section), Ultran's player generates an H3 garden, "The Black Bosquet," which satisfies the holdings requirement, and will be Ultran's only holding.
+>
+> Thinking about what kind of character Ultran is, the player decides that Ultran's token will be an old piece of themselves. When Ultran was young it radiated profuse light and heat, but over time it grew dim, and the replacements never equaled the original.
+
+### Dismemberment
+
+To determine the results of dismemberment, throw 2d6 and consult the following table.
+
+| 2d6   | Dismemberment          |
+| :---- | ---------------------- |
+| 2-3   | Cosmetic disfigurement |
+| 4-5   | Arm                    |
+| 6     | Eye                    |
+| 7     | Hand                   |
+| 8     | Foot                   |
+| 9-10  | Leg                    |
+| 11-12 | Head, instant death    |
+
+A combatant who suffers dismemberment incurs a penalty of -2 to their fighting skill. Cosmetic disfigurement does not incur this consequence.
+
+Characters may eliminate this penalty by purchasing an expensive prosthesis with the Finance action.
+
 \pagebreak
 
 ## Holdings
@@ -337,7 +364,7 @@ To determine the holding type, roll 3d6.
 | 14-15 | Mine         |
 | 16-18 | Fortress     |
 
-If the type is "trust," the size is your character's station. Trusts do not have special traits. If you're generating a random holding for the Holdings market, ignore the "trust" type and use "land" instead.
+If the type is "trust," the size is your character's station. Trusts do not have special traits. If you're generating a random holding for the Holdings Market, ignore the "trust" type and use "land" instead.
 
 These holding types have the following properties.
 
@@ -371,10 +398,27 @@ Determine if the holding has any special traits. Roll 1d6 twice on the following
 **Prestigious** - Grants a monthly favor equal to its size.
 
 > **Example**
-> Ultran's player rolls a 7 for the type - the holding is a garden. They roll a 3 and a 7 for size, taking the 3. For special traits they roll 2 and 3. The garden is both popular and prestigious !
+> Ultran's player rolls a 7 for the type - the holding is a garden. They roll a 3 and a 7 for size, taking the 3. For special traits they roll 2 and 3. The garden is both popular and prestigious!
 >
 > Ultran's player notes the holding and its properties on the character sheet:
-> "Garden, popular, prestigious - H3, +2s, F3"
+> "The Black Bosquet (Garden), popular, prestigious - H3, +2s, F3"
+
+### The Market
+
+The holdings market is a pool of holdings available for purchase. Throughout the course of the game, holdings will be added and removed from the market as players sell and gamble away, and through
+
+The easiest way to keep track of the market is as a list. Whenever a holding is added to the market, add it to the bottom of the list, noting relevant details such as its name, size, type, and special traits.
+
+Whenever a holding is removed from the market, cross it off the list.
+
+The order of holdings in the market is important. The "top of the market" refers to the first uncrossed holding, also the oldest holding in the market. Similarly, the "bottom of the market" is the last uncrossed holding, or the newest holding in the market.
+
+> **Example** > ~~Mine - Wheal Vitreous (rich) - H4, 2c~~ > ~~Garden - The Black Bosquet (popular, prestigious) - H3, 2s, F3~~
+> Land - Most Eminent Section VII (rich) - H7, 1c
+> Library - The Notional Menagerie - H5, F5
+> ~~Garden - Homunculus Cloister - H2, 1s~~
+> Fortress - Echidna Manteion - H6, attackers take -1 penalty
+> Villa - Noise House (prestigious) - H5, 1s/1c as household, F5
 
 \pagebreak
 
@@ -464,7 +508,7 @@ Determine if the character has any special traits. Roll 1d6 twice on the followi
 | :-- | ------------- | ---------------- |
 | 1   | Empty         | Vicious          |
 | 2   | Aggressive    | Beautiful        |
-| 3   | Quick         | Rich             |
+| 3   | Quick         | Wealthy          |
 | 4   | Strong        | Influential      |
 | 5   | -             | -                |
 | 6   | -             | -                |
@@ -474,11 +518,11 @@ Determine if the character has any special traits. Roll 1d6 twice on the followi
 **Quick** - The character may use **Dodge** maneuver in combat.
 **Strong** - The character may use the **Hew** maneuver in combat.
 **Vicious** - Increase their fighting skill by 1.
-**Beautiful** - Grants +2s each month.
-**Rich** - Require no upkeep.
+**Beautiful** - Grants 2s each month.
+**Wealthy** - Require no upkeep and grants 2c each month.
 **Influential** - Their monthly favor is one level higher than their station.
 
-The bonuses for **Beautiful**, **Rich**, and **Influential** are granted to player characters when they are engaged in courtship with this NPC.
+The bonuses for **Beautiful**, **Wealthy**, and **Influential** are granted to player characters when they are engaged in courtship with this NPC.
 
 Finally, based on the above, give the character a name and description. The world abounds with rich widows, bored exultants slumming it at the Pavonine Gate, and chiseled but naïve hunks.
 
@@ -497,8 +541,6 @@ NPCs also create a token reflecting their personality.
 \pagebreak
 
 ## Titles
-
-> "I am several minor officials of my own court ... Why shouldn't I be? I have the authority to appoint such minor officials, and I can just as well appoint myself. An order from the Autarch is often to heavy an instrument, you see ... There is a time for a decree from the Autarch, and a time for a letter from the third bursar, and I am both and more besides."
 
 Thirteen civilian and military roles affect daily life in the Commonwealth. Players can acquire these titles using the Influence action in the Intrigue phase. Titles grant income and status, a prime motivator for characters in Commonwealth, and it is common for characters to seek and hold multiple offices.
 
@@ -537,26 +579,6 @@ If a character loses a military title, they are considered honorably discharged 
 
 \pagebreak
 
-## Dismemberment
-
-To determine the results of dismemberment, throw 2d6 and consult the following table.
-
-| 2d6   | Dismemberment          |
-| :---- | ---------------------- |
-| 2-3   | Cosmetic disfigurement |
-| 4-5   | Arm                    |
-| 6     | Eye                    |
-| 7     | Hand                   |
-| 8     | Foot                   |
-| 9-10  | Leg                    |
-| 11-12 | Head, instant death    |
-
-A combatant who suffers dismemberment incurs a penalty of -2 to their fighting skill. Cosmetic disfigurement does not incur this consequence.
-
-Characters may eliminate this penalty by purchasing an expensive prosthesis with the Finance action.
-
-\pagebreak
-
 # Social Season
 
 The Social Season takes place during the three months of the year when the climate is favorable for parties. Each month is divided into three phases: Income, Intrigue, and Station. Following the Social Season, the Campaign Season begins.
@@ -585,16 +607,16 @@ If your sum of holdings by size is at least the "Min. Holdings" for your station
 
 **Base Income** - You receive chrisos equal to your station.
 **Household Income** - You receive chrisos equal to the size of your household.
-**Supplemental Income** - You receive income from holdings with special traits, titles, regimental membership, and Rich companions and dolls.
-
-> **Example**
-> Ultran is S3, has an H4 household, and is a member of the Illustrious Uhlans of the 7th Lance.
->
-> Ultran receives 3c base income, 4c household income, and 3c from their regiment, for a total of 10c.
+**Supplemental Income** - You receive income from holdings with special traits, titles, regimental membership, and Wealthy companions and dolls.
 
 ## Note favors
 
 Note all temporary favors received from holdings, titles, companions, and dolls.
+
+> **Example**
+> Ultran is S3, and has as their household "Château d'Ult," an H4 Villa. They also hold "The Black Bosquet", an H4 Garden which is popular and prestigious. They are an enlisted member of the Illustrious Uhlans of the 7th Lance. Finally, they are engaged to Ophidia, who is S4 and Influential.
+>
+> Ultran receives 3c base income, 4c household income, an additional 1c because their household is a villa, and 3c from their regiment, for a total of 11c. They note the F4 favor granted by The Black Bosquet's prestigious trait. They also get a favor from their engaged companion, and Ophidia's favor is increased one level to F5 because she is Influential.
 
 \pagebreak
 
@@ -698,6 +720,13 @@ Upon entry, players gain status points from visiting the pleasure house.
 
 If you have obtained entry to a pleasure house with a higher station requirement than your station, you gain additional status equal to the difference.
 
+> **Example**
+> Ultran, Hastur, and Ranuncula have all agreed to carouse together on week two at The Sixth House. All are S2, lower than the minimum station needed to enter the pit. But Hastur offered to pay the entry fee if Ultran would use the favor from The Black Bosquet (H4 Garden, popular, prestigious) to gain entry. Ultran agrees to the terms, and spends the F4 to meet the station requirement.
+>
+> Now comes the matter of payment. Naturally, Hastur's offer was aspirational, and he squandered all his money entering and playing Tabla at Golden Galleon hoping to win the 8c needed to get into The Sixth House. The crew will have to come up the money or sit this week out - they can't go anywhere else. Ultran and Ranuncula pool their resources, they want to conserve some wealth to do some gambling and flirting too. Eventually they agree that Ranuncula will contribute 5c and Ultran will contribute the remaining 3c.
+>
+> As the one who met the station requirement, Ultran is the host, and they decide to leave Hastur outside. Ultran and Ranuncula gain 3s for entering, and an additional 2s for getting into a Pleasure House of a higher station than their own. The rumors begin to fly. If they were allowed in then they must have friends in high places indeed.
+
 \pagebreak
 
 ### Gamble
@@ -727,6 +756,17 @@ Multiple tickets can be wagered before rolling - each ticket beyond the first al
 Each non-player character appears at a specific pleasure house. They may be courted using the Courtship rules.
 
 Anonymous companionship may be had at Orchid House and the Dome of Delectation. The price of entry at these houses satisfies the monthly companionship requirement.
+
+> **Example**
+> Ultran is inside and has their eye on Paulos (S4) a patron of The Sixth House who they mean to court. But first, gambling. They have 10c, and courting Paulos will cost 4c. A single Tabla Ticket costs 3c, so they buy two and wager The Black Bosquet (their H4 garden) to gain 4 tickets.
+>
+> Ultran hits the Tabla tables and wagers 3 tickets. The first roll is 1-2-5. They have two re-rolls available. They decide to try for the Oddity prize, and re-roll the 2, for a new result of 1-1-5. They can continue trying for Oddity by re-rolling a 1, or they can re-roll the 5 and try for the grand prize. Since the two 1s guarantee a Tabla Ticket, Ultran re-rolls the 5 for a final result of 1-1-4. They win a Tabla Ticket.
+>
+> They have 4 tickets remaining. For their second game they wager another 3 tickets, immediately rolling a Straight result of 4-5-6. Instead of using their re-rolls, they opt to cash out and take the 6c.
+>
+> Ultran has 1 ticket remaining, which they wager and roll 2-4-4. They win another Tabla Ticket. The Sixth House's house rules grant 1s per win any number of times, so even a game which leaves them with the same number of tickets has some benefit.
+>
+> Ultran again wagers their last ticket, rolling 3-4-5, gaining 5c. Overall, not a bad night! But now they have 15c and a difficult decision. In order to keep hold of The Black Bosquet, they'll have to pay back the cost of the 4 tickets, 12c total. That would put them at 3c, below the amount needed to court Paulos. Ultran decides to keep their garden. Paulos will have to wait for some other night.
 
 \pagebreak
 
@@ -883,6 +923,13 @@ If you are engaged and courting another character, roll 1d6. On a roll of 1, you
 
 If you courted an engaged companion, their lover gains grounds for monomachy.
 
+> **Example**
+> Ranuncula (S2) is at The Sixth House with Ultran, where Paulos (S4, strong, aggressive, beautiful, vicious) is a patron. Ultran doesn't have the money to court Paulos, which means the way is clear for Ranuncula. She makes overtures, spending 3c for a private booth and a bottle of something red and creeps up to the big gladiator, inviting him to be alone, together.
+>
+> Unfortunately for Ranuncula, Torlpad also has his bulbous eyes on Paulos, and is already in his ear croaking out claptrap about the price of glass. Both have made overtures, but there is only one Paulos, and there will only be one romantic liaison this evening. Torlpad, with Fighting Skill 1, notes that Ranuncula has Fighting Skill 4, meaning his certain death should they decide to take it to the pit. Deflated, he slinks away.
+>
+> Ranuncula finally has her chance to wreathe her tendrils about Paulos. Her station difference with Paulos is -2, which gives a penalty to the courting roll of -1. However, she has F5 up her sleeve, which she spends to gain +2. She rolls a 3, just barely meeting the target after all the modifiers are added. Paulos is unimpressed by her low station, but is nevertheless lured in by her perfume and delicate manners. Ranuncula notes that Paulos's Amor has increased to +1.
+
 \pagebreak
 
 ## Enlisting
@@ -909,6 +956,11 @@ When you successfully enlist in a regiment, gain 1 Fighting Skill. You may only 
 Each regiment has a maximum station limit. You cannot enlist if your station is greater, and you lose membership in the Station Phase if you are promoted beyond this limit.
 
 You are a member of a regiment until you are dismissed - either by exceeding the station limit, through cowardice on assignment, or by sustaining a grievous injury.
+
+> **Example**
+> Ultran (S2, Fighting Skill 1) is attempting to enlist in a regiment. They decide on the Hastarii of the Eminent House, betting that it'll be easy to get in, and that they may be able to raise their Station above the limit before they see any battle.
+>
+> Ultran rolls a 5 on the dice and adds their station (2), and fighting skill (1), for a result of exactly 8. This is a dismal showing on Ultran's part - they are accepted into the Hastarii, but just barely. Perhaps they thought they could breeze into the regiment, but it turns out they can't even tell which side is the business end of the energy spear!
 
 \pagebreak
 
@@ -1002,7 +1054,7 @@ The base expense for a fete is three times the host's station. Deduct this amoun
 
 The host may choose to offer gambling at fetes. They set a ticket price of 1c to 3c. After the fete is over, they will collect proceeds from gambling proportional to the ticket price.
 
-The host must set an Odd, Even, and Grand prize - money and favors being typical, holdings being extravagant but not unheard of.
+The host must set an Odd, Even, and Grand prize - money, favors, and precious things being typical, holdings being extravagant but not unheard of.
 
 The host may offer any favors they currently have as prizes. These may be favors from titles, companions, or the Influence action. The host loses these even if no player character wins them while gambling.
 
@@ -1032,6 +1084,17 @@ The host may collect proceeds from gambling and settle accounts. Throw a number 
 
 Finally, pay out any cash prizes won by player characters, or renege on this obligation and face consequences.
 
+> **Example**
+> Gauthier (S7) has reached that lofty station at which it is impractical to carouse in public. The pleasure houses practically swarm with vipers, young and hungry, and anyway he has been to all of them one hundred times over. His mind turns from the club to sailing, a brief flirtation with the idea of a new name amid boundless fields of entropy. The snoring glyptodon protecting his feet stirs and Gauthier returns from his voyage. He is bored. It is time for a party.
+>
+> At the beginning of the month, as other players Wheel and Deal and write their actions, Gauthier extends invitations. "On week 4, I will be hosting a fete at The Eighth Piazza. Paulos, Ultran, Ranuncula, and Torlpad are invited." Hastur seethes, but Gauthier could break him in two pieces with one hand.
+>
+> Speculation begins as to what the gambling prizes will be, heightened by the fact that Gauthier spends the first three weeks of the month methodically separating an enemy from all of her holdings using the Militias action.
+>
+> The night of the party arrives and it is time to pay the caterer, croupier, and couturier. Gauthier doles out 21c (three times his station) and sets the gambling price at a reasonable 2c, encouraging his guests to bet big and win some recently acquired real estate.
+>
+> Gauthier gains 7s and his guests gain 5s. As the host, he gains a bonus to courting, winning a private moment with Paulos, much to Ranuncula's chagrin. At the end of the night, he collects all chrisos spent by player characters, and an additional 2d6 based on the ticket price, coming out ahead. Torlpad wins the Evens prize, a marble statue mine. Nobody won the Oddity or the Grand Prize, which Gauthier gets to keep. Overall, very lucrative month!
+
 \pagebreak
 
 ## Finance
@@ -1056,7 +1119,7 @@ You may dissolve any number of trusts. When dissolving a trust, gain four times 
 
 ### Sell holdings
 
-You may sell any number of holdings. When selling a holding, gain four times its size in chrisos and add it to the top of the market.
+You may sell any number of holdings. When selling a holding, gain four times its size in chrisos and add it to the market.
 
 ### Create trusts
 
@@ -1076,6 +1139,14 @@ Dolls may be purchased for 30c.
 Dolls may be enhanced for 30c.
 Salamanders may be purchased for 30c by characters S6 or higher.
 Stellar-tier prostheses may be purchased for 40c by characters S6 or higher to replace a missing limb.
+
+> **Example**
+> Following a tough campaign season in which he was dismembered, Torlpad is S4, with 8c and holdings totaling 12. Many of his enemies have grounds for monomachy, and Torlpad feels he should replace his missing arm as soon as possible so that his enemies don't take advantage of the situation in his weakened state.
+>
+> In his possession is Echidna Manteion (H6 Fortress, prestigious). Torlpad adds the holding to the market, gaining 24c. This puts him at 6 holdings, below the amount needed to maintain S4. Luckily, Homunculus Cloister (H2 Garden) is on the market. Torlpad purchases it for 10c and has enough to buy a mechanical prosthesis as well, ending with 2c.
+
+> **Example**
+> Ranuncula (S2) is flush with 30c after winning big at the Tabla tables. She uses her winnings to create 3 trusts, each costing 10c and sized at H2. Ranuncula expects expects to be promoted to S3 at the end of the month. When she is, each of her trusts will jump to H3, securing her position without the need to buy additional holdings.
 
 \pagebreak
 
@@ -1175,6 +1246,21 @@ You may have at most one civil and one military title. If you claim a second tit
 You may not claim a title which has already been claimed this month.
 
 Claiming a title which another character already holds is grounds for monomachy.
+
+> **Example**
+> Ultran is S3 and holds "The Black Bosquet", an H4 Garden which is popular and prestigious. They are engaged to Ophidia, who is S4 and Influential.
+>
+> In the Income Phase, Ultran received an F4 from The Black Bosquet's prestigious trait, and an F5 from their influential companion.
+>
+> Upon taking the Influence action, Ultran receives an F3. From here, they choose to seek a favor from Torlpad, currently S4, Ultran rolls a 5 and adds the influence bonus of +0 based on the difference in station between the two characters (S4-S3 = -1), succeeding and gaining a permanent F4.
+>
+> Ultran has a lot of options now with F3, F4, F4, and F5. Seeking a title, Ultran pulls some strings twice, combining the two F4s into an F5, and then combining the two F5s into an F6.
+>
+> Ultran now decides to finish the Influence action by claiming a title using their newly minted F6. They will roll 1d6 + station (S3) + F6, which can produce a result between 10 and 15.
+>
+> Ultran eyes the Dragoman title, claimed by Torlpad last month. Ultran rolls, getting a 3, for a result of 12. Ultran is now the Dragoman of the Sublime Gate. Torlpad gains grounds for monomachy and cannot believe that his favor was used against him in this way!
+>
+> Ultran gains the immediate benefits of the Dragoman title, taking possession of The Sublime Gate from Torlpad and appointing their ally Ranuncula to the empty position of Hipparch of Uhlans. Ultran also gains a temporary F5 from the title, but will use it later in the month, since claiming a title is the last action during the Influence action.
 
 \pagebreak
 
@@ -1388,6 +1474,13 @@ On a roll of 5+ you take the holding by force. Add it to your assigned holdings 
 
 If you take the owner's household, you gain all dolls and tokens in their possession.
 
+> **Example**
+> After a victorious campaign season, Ultran has 30c thanks to a doubled income, but is below the minimum holdings limit for their station. They also hold a grudge against Hastur for setting in motion the events which resulted in the loss of their hand.
+>
+> Hastur has many chrisos and recently acquired the Echidna Manteion (H6 Fortress, prestigious) as their new household. Such a magnificent fortress is useless in the hands of a civilian. Ultran spends 12c to raise a militia and sets out to harass Echidna Manteion, rolling a 5, adding 1 for their medal, the Heptagonal Barque, and subtracting 1 because their target is a fortress. The result is 5. Ultran gains control of Echidna Manteion, and 6s due to it size.
+>
+> Hastur is driven from his household, and tears at his hair and beats his breast. Ultran has captured his token and his doll! His unflinching companion, his poppet, absolutely silent, perfect in every way, with hair of black glass and dainty hands of porcelain. He plots revenge, and may get it in the Rust Garden by challenging Ultran to monomachy.
+
 \pagebreak
 
 ## Monomachy
@@ -1423,6 +1516,8 @@ Determine if the challenge is accepted before determining the wager and weaponry
 
 You must wager either your life, or holdings of a size equal to or greater than the station of the enemy. You may demand holdings of a size equal to or less than their station. You may spend favors from the enemy to increase the size of your demand by one per favor.
 
+If the offending party holds the challenger's token, it must be demanded and it can be the only demand.
+
 The challenged party chooses the weapons to be used. These grant a bonus to both players attack rolls. Players may choose, NPCs can roll on the following table.
 
 | 1d6 | Weapon    | Bonus to Attack |
@@ -1437,6 +1532,11 @@ The challenger may not back out of the duel after weapons are chosen.
 Enemies with a Hatred of +5 or higher will always choose deadly weapons. They will not accept holdings as a wager, the wager is always life.
 
 If you are challenged to a duel in which you are outmatched in Fighting Skill, you may choose to wager your life in addition to the challengers demands. If you do, you gain a +3 bonus to your attack rolls.
+
+> **Example**
+> Ultran (S4, Fighting skill 3, Empty) has taken Hastur's (S2, Fighting skill 1, Aggressive) household, doll, and token. Hastur has grounds for Monomachy, and demands satisfaction, but may only demand back his token. Hastur wagers two trusts, both equal to his station at H2.
+>
+> Ultran greatly outclasses Hastur, and has no desire to increase their opponent's advantage, and so chooses normal weapons - xiphe.
 
 \pagebreak
 
@@ -1463,9 +1563,9 @@ The combatant with initiative chooses a maneuver.
 
 Before attacking, determine the relative skill level - the difference in fighting skill between combatants. Relative skill level can never be lower than -3 or higher than +3.
 
-Both combatants throw 2d6 and add their relative skill level and weapon bonus. If both combatants throw the same result, the result is a **Clash**. Ignore results from the attack table and see below.
+Both combatants throw 2d6. If the combatants throw the same result, the result is a **Clash**. Ignore results from the attack table and see below.
 
-Otherwise, each combatant inflicts their result on the enemy based on their maneuver.
+Otherwise, combatants and add their relative skill level and weapon bonus, and inflicts a result in the table below based on their maneuver.
 
 | Result | Attack | Charge | Hew |
 | :----- | ------ | ------ | --- |
@@ -1504,6 +1604,17 @@ A combatant who has taken 5 wounds is forced to surrender.
 
 A combatant who is not forced to surrender can choose to flee, taking the appropriate consequences. If neither side has fled, surrendered or died, the combatants start a new round, rolling initiative again.
 
+> **Example**
+> Hastur (S2, Fighting skill 1, Aggressive) and Ultran (S4, Fighting skill 3, Empty) square off in the Rust Garden. The Hogreeve, sitting atop her massive white entelodont, lowers her sheaf of pampas grass, indicating that combat may begin. Both roll initiative, unmodified the first round, with Hastur beating Ultran 5 to 2.
+>
+> Hastur has the option of maneuvering this round and has the Aggressive trait. He chooses to Charge, hoping to frighten Ultran off the field before his opponent can begin to Focus.
+>
+> Ultran outmatches Hastur in fighting skill and will roll with +2, while Hastur will roll with -2. Hastur rolls a 10 - a high roll! Unfortunately, it is modified by -2 down to 8, the result on the Charge table is "w," a single wound. Ultran rolls a middling 7, which is modified by +2 up to 9, resulting in "ww" on the Attack table, a double wound.
+>
+> Neither combatant is forced to surrender due to wounds. Ultran feels confident and Hastur wants to push his luck, so they continue for another round. Hastur rolls a 3 for initiative, modified to 2 due to being wounded last round. Ultran rolls a 1, which is modified up to 2 for having lost initiative and taken a wound the previous round. Neither combatant can maneuver this round, and both will roll on the Attack table.
+>
+> Hastur rolls poorly, a 3, modified to 1, and inflicts another single wound on Ultran. Ultran rolls an 8, modified up to 10, getting a Flee result. Hastur is terrified of Ultran's combat prowess, drops his xiphos, and runs.
+
 ### Ending the Duel
 
 If a combatant has killed, dismembered, or sufficiently wounded their opponent, they are naturally the victor. It is possible that both combatants flee and have to suffer that consequence, or that a combatant is victorious and is unaware because they have fled.
@@ -1515,12 +1626,14 @@ When the duel is finished, apply all relevant consequences.
 Both combatants recover all wounds. Only a kill or dismemberment result has permanent consequences.
 
 If a player character was victorious against an non-player character, reduce Hatred by -2, to a minimum of 0.
+The victorious combatant gains their demand if they were the challenger, or their opponent's wager if they were the one challenged.
 The victorious combatant increases their skill by 1.
 The victorious combatant gains status equal to their opponent's station.
 The victorious combatant gains additional status if their opponent is of a higher station, equal to the difference in station.
 
 If the combatants have fought to a draw, both gain status equal to their opponent's station.
 If the combatants have fought to a draw, and are not evenly matched in fighting skill, the one with the lesser skill increases their skill by 1.
+If the combatants have fought to a draw, no demand or wager is exchanged.
 
 If a player character lost to a non-player character, reduce Hatred by -1, to a minimum of +1.
 If the wager was life, the defeated combatant is killed.
@@ -1528,6 +1641,13 @@ The defeated combatant loses status equal to their own station if the victor was
 
 A combatant who has fled the duel loses status equal to their own station.
 A combatant who has fled the duel decreases their skill by 1 to a minimum of 0.
+
+> **Example**
+> The result of Hastur and Ultran's duel must be determined and all relevant consequences applied. Neither was killed or dismembered, and both recover all wounds.
+>
+> Ultran is victorious, and increases their Fighting Skill to 4 and gains 2s. They gain Hastur's wager, two trusts, which immediately become H4 trusts in their possession.
+>
+> Hastur is the loser, having fled. Hastur loses 2s and his Fighting Skill decreases to 0. He still has grounds for monomachy because Ultran holds his token, but will probably seek other forms of revenge due to the yawning gulf in their dueling talent.
 
 \pagebreak
 
@@ -1560,6 +1680,15 @@ Determine difference in station by subtracting the target's station from your ow
 | -2, -3             | -1              |
 | -4 or less         | -2              |
 
+> **Example**
+> The lowly Torlpad is S1, the unremarkable owner of Wheal Vitreous, a glass mine. He envisions himself one day twiddling the knobs of power as the Escheator, no, the Cerberus! Blackmail is the ladder he will climb, and he sets his sights on the most powerful person in his social circle: Langoustina, S8.
+>
+> Having written the **Spying** action twice this month, Torlpad rolls a 5 to spy on his prey, succeeding and noting "F8 (Langoustina)." His station difference with Langoustina is -7, which gives a discovery bonus of -2. Torlpad rolls a 5 (-2 = 3). His attempt was discovered! He increases Langoustina's Hatred to +1.
+>
+> For his second attempt, Torlpad rolls a 4 and gets another F8 out of Langoustina. He rolls even worse when avoiding discovery this time, a 1 (-2 = -1). She must have increased security since his last attempt, telling her guards to keep a sharp eye out for "that foul, frog-looking man." Langoustina's Hatred is increased to +2.
+>
+> Torlpad can use the blackmail to his benefit with the **Influence** action. He could claim a title, but he might consider clearing the air. He's become Langoustina's Most Hated Enemy and may shortly find her claws closing around his neck.
+
 \pagebreak
 
 ## This and That
@@ -1572,7 +1701,12 @@ Those who will not stoop to menial labor might still engage with the vestiges of
 
 #### Procedure
 
-You may choose between an inoffensive occupation - gain +2c and +1s - or something more unsavory - gain +4c and lose -1s.
+You may choose between an inoffensive occupation - gain 2c and 1s - or something more unsavory - gain 4c and lose 1s.
+
+> **Example**
+> Ultran has written the **This and That** action, and chooses to take the inoffensive route, giving a poetry reading which brings in a little money and status, 2c and 1s.
+>
+> The cynical Hastur takes the unsavory route by printing a muckraking pamphlet. Society deplores this enterprise but eats it up in private. He loses 1s but pockets 4c.
 
 \pagebreak
 
@@ -1679,6 +1813,15 @@ The hogreeve calls for Settlement. Characters must engage in a duel with all of 
 
 A player-hogreeve may take issue with any character's standing for monomachy, vetoing duels. When a non-player character is hogreeve, this power may be used by any player by spending an F3 or higher.
 
+> **Example**
+> Ultran's player is facilitating the game, and using playing cards to represent the civil servants. They draw the cards representing the Claviger of the Hedonic Quarter and the Hideous Vizier.
+>
+> Ranuncula, another player-character, holds the Claviger title and resolves her action first. Hoping that no-one else courts her companion Paulos (an NPC), she decides to close the The Sixth House where Paulos frequents.
+>
+> No player-character holds the Vizier title, so it is resolved using random tables. Ultran's player rolls for dismissals, a 5 and a 2, indicating the Claviger and the Captain of Jezail. It seems that Ranuncula's closure of the gladiator pits has somehow offended the Vizier, and she loses the title. No one holds the title of Captain, so the second result is ignored.
+>
+> Next, Ultran's player rolls for appointments, a 3 and a 5, indicating the Escheator of the Northern Reach and the Centurion of the Hastarii. No one holds the Escheator title, so Ultran's player chooses an NPC at random, pulling... Paulos. Ultran holds the title for Centurion already, so the second result is ignored.
+
 \pagebreak
 
 ## Actions of NPCs
@@ -1756,11 +1899,11 @@ The NPC loses a random holding to the market.
 
 #### 1-4-4: Professor Midas
 
-The NPC moves to Golden Galleon, gains the Rich trait, and takes a holding from the bottom of the market.
+The NPC moves to Golden Galleon, gains the Rich trait, and takes the holding at the top of the market.
 
 #### 1-4-5: Purchase
 
-The NPC takes a holding from the bottom of the market.
+The NPC takes the holding at the top of the market.
 
 #### 1-4-6: Swindle \*
 
@@ -1918,6 +2061,11 @@ The NPC loses their token to another NPC, chosen at random.
 
 The NPC dies, leaving 20 chrisos, their household, and their token to their most hated enemy.
 
+> **Example**
+> Ultran's player is facilitating the game, and is rolling actions for each NPC. They roll 5-5-6 for Langoustina, getting the **Nefarious Villainry** result. Langoustina greatest Hatred score is tied at +2 for both Torlpad and Ranuncula, and so she takes both of their tokens.
+>
+> Ultran's player rolls 1-2-3 for Paulos, getting the **Slumming it at the Gate** result. Paulos moves from The Sixth House to Pavonine Gate, foiling Ranuncula's jealous machinations.
+
 \pagebreak
 
 ## Performance of trusts
@@ -1942,11 +2090,11 @@ Add up all status achieved by events in the Intrigue phase and duels won or lost
 
 #### Engaged companion
 
-If you are engaged to a companion, they grant status equal to their station, and +2s if they are beautiful. If you failed to keep up your companion (and they are not Rich), you instead lose this amount of status.
+If you are engaged to a companion, they grant status equal to their station, and 2s if they are beautiful. If you failed to keep up your companion (and they are not Rich), you instead lose this amount of status.
 
 #### Holdings
 
-Gardens grant +1s, and villas grant +1s if used as a household. Prestigious holdings grant +1s.
+Gardens grant 1s, and villas grant 1s if used as a household. Popular holdings grant 1s.
 
 #### Regiments
 
@@ -1954,11 +2102,11 @@ Each regiment grants a monthly status.
 
 #### Decorations
 
-Each kind of decoration obtained grants status. The Rosa Litora grants +1s, the Heptagonal Barque grants +2s and the Argent Fountain grants +3s. Only one of each medal counts - the maximum status you can gain from decorations is +6s.
+Each kind of decoration obtained grants status. The Rosa Litora grants 1s, the Heptagonal Barque grants 2s and the Argent Fountain grants 3s. Only one of each medal counts - the maximum status you can gain from decorations is 6s.
 
 #### Tokens
 
-If you hold a token which is not your own, gain +4s, or +2s if the owner is dead.
+If you hold a token which is not your own, gain 4s, or 2s if the owner is dead.
 
 #### Titles
 
@@ -1966,11 +2114,22 @@ Each title grants status.
 
 #### Dolls
 
-Subtract -2s for each doll you own, unless it is Beautiful. Owning a doll satisfies the companionship requirement.
+Subtract 2s for each doll you own, unless it is Beautiful. Owning a doll satisfies the companionship requirement.
 
 #### Lack of companionship
 
-Subtract -2s if you had no companionship this month. This is cumulative - the second month without companionship subtracts -4s, the third month -6s, and so on.
+Subtract 2s if you had no companionship this month. This is cumulative - the second month without companionship subtracts 4s, the third month 6s, and so on.
+
+> **Example**
+> Ultran is tallying their status for the month.
+>
+> Conquered Echidna Manteion (H6, prestigious): 6s
+> Ultran has the Rosa Litora and Heptagonal Barque: 3s
+> Ultran has Hastur's token: 4s
+> Ultran has a doll: -2s
+> The companionship is requirement is satisfied thanks to the doll: 0s
+>
+> Total: 11s
 
 ## Promotion and demotion
 
@@ -1982,9 +2141,9 @@ If you meet the minimum holdings threshold, but you have failed to gain status p
 
 If a character has achieved status equal to four times their station, they are raised to the next level of station. This may put them below the minimum holdings threshold for their new station, affecting their income - they have one month to rectify the situation. Good luck!
 
-### Update the holdings marke
+### Update the holdings market
 
-If the Escheator of the Northern Reach has been drawn, follow their instructions for updating the holdings market. Otherwise, remove the oldest holding from the market, if one exists. Generate a new holding and add it to the market.
+If the Escheator of the Northern Reach has been drawn, follow their instructions for updating the holdings market. Otherwise, remove the holding at the top of the market, if one exists. Generate a new holding and add it to the market.
 
 ## End of the month
 
@@ -2018,11 +2177,11 @@ If necessary, generate new NPCs until there are at least as many NPCs as players
 
 At the height of summer, the weak rays of the dying sun induce a slight thaw, allowing the Commonwealth's armies to pursue war against its megatherian enemies. Following the third month of the Social Season, a new Campaign Season begins.
 
-Each military regiment has a chance of being deployed. Character who are not deployed with a regiment will determine their actions at home, affecting the outlook of the war.
+Each military regiment has a chance of being deployed. Characters who are not deployed with a regiment will determine their actions at home, affecting the outlook of the war.
 
 Characters in deployed regiments will determine their personal outcome based on the regiment's assignment.
 
-Finally, depending on the result of each combatant's personal outcome, the overall campaign result is determined.
+Finally, depending on the result of each combatant's personal outcome, the overall campaign outcome is determined.
 
 #### Procedure
 
@@ -2054,6 +2213,11 @@ To determine deployment, throw 2d6 for each regiment and compare it to the deplo
 | Contarii | 7+         |
 | Hastarii | 6+         |
 | Dimarchi | 6+         |
+
+> **Example**
+> Ultran is a member of the Hastarii and holds the title of Centurion. Hastur is a member of the Contarii and holds an F7.
+>
+> 2d6 is thrown for each regiment. The Lance and Jezail are deployed. The devious Hastur, having no love for Ultran, spends their F7 to force the Hastarii to deploy.
 
 \pagebreak
 
@@ -2131,6 +2295,15 @@ If the number anti-war civilians meets or exceeds pro-war civilians, the outlook
 
 If the number of civilians who are anti-war is at least double the pro-war civilians, the outlook is Terrible. Combatants in the war suffer -2 to their Survival throw.
 
+> **Example**
+> The Hastarii, Lance, and Jezail are deploying.
+>
+> Hastur is S2, a member of the Contarii, and has 30c and one trust. The Contarii are not deploying so Hastur will be a civilian this Campaign Season. Hastur has a trust and a lot of chrisos, and they choose Arms Dealing as their civilian activity. They use all of their wealth to create three additional trusts, committing all four trusts to the war effort.
+>
+> Torlpad is enlisted in the Dimarchi and holds the Chief of Dimarchi title. Since the Dimarchi were not deployed, Torlpad decides to bolster his finances by taking the Appropriation action, gaining 30c. Ranuncula, a civilian hoping to see Torlpad in an early grave, recruits Torlpad into the Jezail with the Conscription action.
+>
+> Since the number of civilians taking pro-War activities (2) is twice the number of anti-War civilians (1), the campaign outlook is Excellent.
+
 ## Assignment
 
 Before regiments are given their assignments, players characters must determine which regiment they are ultimately deploying with. If they are associated with multiple deployed regiments, via title or enlistment, they must choose one of them.
@@ -2138,11 +2311,9 @@ Before regiments are given their assignments, players characters must determine 
 When a character is deployed with a regiment they lose enlisted status in all other regiments, regardless of whether or not those regiments are deployed. They lose the regimental titles for other regiments only if the regiment is deployed.
 
 > **Example**
-> Ultran is enlisted in the Hastarii, and holds the titles of Chief of Dimarchi and Hetman of Contarii.
+> The Contarii, Lance, and Jezail are deploying.
 >
-> The Dimarchi and Jezail are deployed. Hastur, a civilian hoping to tempt Ultran into an early grave, recruits Ultran into the Jezail with the Conscription action.
->
-> Ultran must choose to deploy with the lowly Dimarchi or prestigious Jezail. They choose the Jezail, losing enlistment status in the Hastarii and the Chief of the Dimarchi title. They do not lose the Hetman of Contarii title since the Contarii were not deployed.
+> Torlpad is enlisted in Dimarchi and holds the title of Chief of Dimarchi. He has been conscripted into the Jezail. Torlpad loses his enlistment status in the Dimarchi, but keeps the Chief of Dimarchi title.
 
 After everyone has settled into their regiment, throw 1d6 on the following table for each deployed regiment to determine its assignment.
 
@@ -2236,6 +2407,25 @@ Chrisos, favors, and trusts are marked normally.
 
 \pagebreak
 
+> **Example**
+> Ultran is S3 and has Fighting Skill 1, and they deployed with the Hastarii. The Hastarii's assignment roll was 6, so Ultran will resolve their personal outcome using the Battle column.
+>
+> The campaign outlook is Excellent, so Ultran gains a +2 bonus to Survival. The Survival target for Battle is 7+. Ultran chooses to act with Reckless Bravery and increases the target number by 2 to 9+.
+>
+> Ultran rolls 2d6 and gets 5, and adds their fighting skill (1) and campaign outlook bonus (2) for a total of 8. Ultran has missed the survival roll by 1, and is dismembered. They roll a 2d6 on the Dismemberment table and get 7, losing a hand, and taking -2 to Fighting Skill. Because of the dismemberment, Ultran is immediately awarded the Order of the Rosa Litora.
+>
+> Ultran technically survived and can proceed to Decoration. The decoration target for Battle is 5+. Ultran rolls 2d6 and gets 7, adding 2 for their Reckless Bravery, for a total of 9. This exceeds the decoration target by 4, so Ultran is awarded the Order of the Heptagonal Barque! Because they have earned at least one medal, they will receive an extra roll on the rewards table.
+>
+> But first, it's time for Promotion. The promotion target for Battle is 7+. Ultran rolls 2d6 and gets 5, adding 2 for Reckless Bravery, for a total of 7. They attain S4, above the Station limit for the Hastarii. Because they were promoted, they will receive an extra roll on the rewards table.
+>
+> Finally, it's time for rewards. The reward target for Battle is 5+. Ultran throws 2d6 and gets 4, bad luck. However they still have two rolls on the reward table from their successful Decoration and Promotion.
+>
+> Ultran rolls 1d6 twice, getting a 1 and a 6. Ultran's Fighting Skill immediately increases by 2, and they receive three F5s.
+>
+> Ultran was dismembered and their station exceeds the limit for the Hastarii. They lose their membership, being discharged honorably in order to convalesce. They will be unable to rejoin the Hastarii because of their station. However, because Ultran holds the Centurion title, they may eventually be redeployed with the Hastarii.
+
+\pagebreak
+
 ## Campaign outcome
 
 The overall campaign result is based on the number of casualties and the number of decorations and promotions. This result will have serious effects on the next Intrigue Phase.
@@ -2259,7 +2449,7 @@ If no player characters participated in the war, throw 1d6 and add the survival 
 | 4-6   | Victory         |
 | 7+    | Total Victory   |
 
-To survive the war effort, NPC must meet a target number based on the war's result by throwing 2d6 and adding their fighting skill. NPCs who don't survive die in the war, and their holding are moved to the market.
+To survive the war effort, NPC must meet a target number based on the war's result by throwing 2d6 and adding their fighting skill. NPCs who don't survive die in the war, and their holding are added to the market.
 
 ### Crushing Defeat
 
@@ -2285,3 +2475,12 @@ To survive the war effort, NPC must meet a target number based on the war's resu
 - Arms Dealers gain a dividend of 30c for each trust committed to the war effort.
 - NPCs must roll 5+ to survive. Surviving NPCs gain 1 Hatred for all anti-war characters.
 - After all NPC survival rolls are made, move 2 holdings from the market to each surviving NPC as they return home wealthy and buy property.
+
+> **Example**
+> Ultran was dismembered and did not succeed at the survival throw. Torlpad died in a Raid with the Jezail. Therefore the war had High Casualties (2 casualties vs. 0 survivors).
+>
+> Ultran was decorated and promoted. The war is considered a Victory (2 decorations and promotions vs. 1 character living). Because the war also had High Casualties, Victory is increased to Total Victory.
+>
+> Hastur, who took the Arms Dealing action and committed four trusts, gains a whopping payout of 120c. Both Hastur and Ultran will have their incomes of doubled during the next Social Season.
+>
+> Ultran was promoted and is now below their minimum holdings value. Thankfully, they're battle hardened and flush with income - perfect for buying a prosthetic, raising a militia, and taking revenge on Hastur.
