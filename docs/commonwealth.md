@@ -437,7 +437,7 @@ A doll is a person-sized construct, though it may take any shape. It satisfies t
 A doll may be enhanced with special traits, conferring the benefits to its owner.
 
 A beautiful doll grants +2s in the Station Phase, negating the penalty for having a doll companion.
-A rich doll grants chrisos equal to its owner's station in the Income Phase.
+A wealthy doll grants chrisos equal to its owner's station in the Income Phase.
 An influential doll grants a favor its owner's station in the Income Phase.
 A vicious doll grants the owner +1 Fighting Skill.
 
@@ -1899,7 +1899,7 @@ The NPC loses a random holding to the market.
 
 #### 1-4-4: Professor Midas
 
-The NPC moves to Golden Galleon, gains the Rich trait, and takes the holding at the top of the market.
+The NPC moves to Golden Galleon, gains the Wealthy trait, and takes the holding at the top of the market.
 
 #### 1-4-5: Purchase
 
@@ -2076,7 +2076,7 @@ If the Cerberus was not drawn, players gain 1c from each of their trusts.
 
 ## Companion and militia upkeep
 
-Player characters must spend chrisos equal to the station of any attached companions if they are able. Rich companions do not require upkeep. Companions which are not kept up take an Amor -1 penalty, and become unengaged if Amor/Hatred reaches 0/0.
+Player characters must spend chrisos equal to the station of any attached companions if they are able. Wealthy companions do not require upkeep. Companions which are not kept up take an Amor -1 penalty, and become unengaged if Amor/Hatred reaches 0/0.
 
 Player characters must spend 6c if they have a militia raised if they are able. Militias which are not kept up are disbanded.
 
@@ -2090,7 +2090,7 @@ Add up all status achieved by events in the Intrigue phase and duels won or lost
 
 #### Engaged companion
 
-If you are engaged to a companion, they grant status equal to their station, and 2s if they are beautiful. If you failed to keep up your companion (and they are not Rich), you instead lose this amount of status.
+If you are engaged to a companion, they grant status equal to their station, and 2s if they are beautiful. If you failed to keep up your companion (and they are not Wealthy), you instead lose this amount of status.
 
 #### Holdings
 
