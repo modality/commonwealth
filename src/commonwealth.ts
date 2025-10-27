@@ -121,7 +121,7 @@ export function rollPlayerCharacter(): Character {
   const character = rollCharacterInner(socialClass, station);
   character.kind = CharacterType.PlayerCharacter;
 
-  const companionTraits = ["beautiful", "rich", "influential", "vicious"];
+  const companionTraits = ["beautiful", "wealthy", "influential", "vicious"];
   character.traits = character.traits.filter(
     (s) => !companionTraits.includes(s)
   );
@@ -176,7 +176,7 @@ export function rollCharacterInner(
   const combatTraits = ["empty", "aggressive", "quick", "strong", "", ""];
   const companionTraits = [
     "beautiful",
-    "rich",
+    "wealthy",
     "influential",
     "vicious",
     "",
