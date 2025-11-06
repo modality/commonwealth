@@ -7,8 +7,17 @@ papersize: letter
 
 \newpage
 
-_Commonwealth_ was created by Michael Hansen.
-Many thanks to Moose, Brendan McLeod, Nic Tringali, Danni, evelorien, and Matt for playtesting and feedback.
+**Creator**
+Michael Hansen
+
+**Art**
+Amanda Lee Franck
+
+**Layout**
+Nic Tringali
+
+**Playtesting & Feedback**
+Moose Wilson, Brendan McLeod, Nic Tringali, Danni, Eve Golden-Woods, and Matt Carney.
 
 _Commonwealth_ draws from _En Garde!_ by Frank Chadwick and Darryl Hany, _Traveller_ by Marc Miller, _The Book of the New Sun_ by Gene Wolfe, and the _Lone Wolf and Cub_ films.
 
@@ -43,7 +52,7 @@ This is a number from 1 to 8 that measures your place in society - 1 represents 
 
 ### Status
 
-Status is an elusive resource which is built up every month as you visit exclusive pleasure houses, gamble vast sums of money, court out-of-your-league paramours, and fight in deadly duels and battles. You must accrue a minimum amount of status each month or your station will decline. Status resets at the end of every month.
+Status is an elusive resource accumulated each month as you visit exclusive pleasure houses, gamble vast sums of money, court out-of-your-league paramours, and fight in deadly duels and battles. You must accrue a minimum amount of status each month or your station will decline. Status resets at the end of every month.
 
 ### Wealth
 
@@ -87,6 +96,19 @@ The true nature of events might also be revealed when taken together.
 >
 > This reveals something about Elpidius's nature - he's a feeble paper-pusher who doesn't know his way around a horse. Later, in the Campaign Season, his failure to survive can only be interpreted as a fall from his mount as it charged across the battle plain at 150 miles per hour.
 
+## Game setup
+
+To set up a game, generate characters and holdings according to **Characters and the World**.
+
+1. Create player characters and their holdings.
+2. Create enemies for players who have them.
+3. Create non-player characters equal to the number of players.
+4. Create holdings for the Holdings Market equal to the number of players.
+5. Create and shuffle the civil servant deck. This is a set of 6 index cards with the civil servant titles written on them: Vizier, Cerberus, Escheator, Dragoman, Claviger, and Hogreeve.
+
+This online aid can speed along the process of generating characters and holdings:
+https://modality.github.io/commonwealth/
+
 ## How to play Commonwealth
 
 Commonwealth can be played solo but it is more enjoyable with friends. It can be played with any number of players. Unlike many games in the tabletop roleplaying format, Commonwealth's procedures do not require one player to sit apart from the others, acting as a referee and presenting the world. All players can create and control characters.
@@ -95,59 +117,44 @@ It is useful for one person to familiarize themselves with the rules and act as 
 
 I recommend playing solo for an hour or two to get a sense of the rules, and then creating NPCs and inviting your friends.
 
-### Game setup
-
-To set up a game, generate characters and holdings according to **Characters and the World**.
-
-1. Create player characters and their holdings.
-2. Create enemies for players who have them.
-3. Create non-player characters equal to the number of players.
-4. Create holdings for the Holdings Market equal to the number of players.
-5. Create and shuffle the civil servant deck.
-   - This is a set of 6 index cards with the civil servant titles: Vizier, Cerberus, Escheator, Dragoman, Claviger, and Hogreeve.
-   - Instead of a deck, you can write each name on a slip of paper and draw them from a coffee mug.
-
-This online aid can speed along the process of generating characters and holdings:
-https://modality.github.io/commonwealth/
-
 ### Playing your first game
 
-Start by flipping to the Carousing section and learning the rules of Tabla, the gambling game. Assume that you have 9 tickets and see if you can win any chrisos or the grand prize by wagering multiple tickets in a single game.
+Start by flipping to the "Gamble" section on page 16 and learning the rules of Tabla, the gambling game. Assume that you have 9 tickets and see if you can win any chrisos or the grand prize by wagering multiple tickets in a single game.
 
 After playing a few rounds of Tabla, create a character and their holdings. Then create an NPC. This NPC could end up being your adversary or your lover, so be respectful when naming them. For this first game, locate the NPC at The Pavonine Gate, the lowest level pleasure house.
 
-Now you will play through the Social Season, which is made up of three phases: Income, Intrigue, and Station. In the Income Phase, you will gain chrisos and favors based on your holdings and station. Flip to the rules for the Income Phase and follow the procedures, returning here once you reach the Intrigue Phase.
+Now you will play through the Social Season, which is made up of three phases: Income, Intrigue, and Station. In the Income Phase, you will gain chrisos and favors based on your holdings and station. Flip to the rules for the Income Phase on page 14 and follow the procedures, returning here once you reach the Intrigue Phase.
 
-Next, start the Intrigue Phase, writing four actions, one for each week in the month. For your first turn, write these four actions:
+Next, start the Intrigue Phase on page 15, writing four actions, one for each week in the month. For your first turn, write these four actions:
 
 - This and That
 - Enlisting
 - Carousing - The Pavonine Gate
 - Carousing - Orchid House
 
-For each action, flip to the appropriate section and follow the procedures. In addition to chrisos spent, keep track of any status points (+1s and -1s) that you gain during the Intrigue Phase - you will gain or lose at least one status with This and That.
+For each action, flip to the appropriate section and follow the procedures. Keep track of chrisos you spend and any status points (+1s and -1s) that you gain during the Intrigue Phase - you will gain or lose at least one status with This and That.
 
 Try gambling at The Pavonine Gate and plan on Courting the NPC there. Then go to Orchid House to satisfy your need for companionship. Once you've done these actions, return to this page and continue.
 
 . . .
 
-How did it go? Did you successfully join a regiment? Did you have enough money to gamble, court, and go to Orchid House? In addition to these minor victories and setbacks, we will determine your character's overall social level in the Station Phase.
+How did it go? Did you successfully join a regiment? Did you have enough money to gamble, court the NPC, and go to Orchid House? In addition to these minor victories and setbacks, we will now determine your character's new station level in the Station Phase.
 
-Follow the procedures for the Station Phase to score status points. Draw and resolve civil servants, resolve the action for the NPC, and finally tally up your status points and see if you were promoted. If you went up a level in Station, you should consider that a great success. You will have new actions available to write in the next month. If your Station stayed at the same level or declined, you'll surely have better luck next month.
+Follow the procedures for the Station Phase on page 32. Draw and resolve civil servants, resolve the action for the NPC, and finally tally up your status points and see if you were promoted. If you went up a level in Station, you should consider that a great success. You will have new actions available to write in the next month. If your Station stayed at the same level or declined, you'll surely have better luck next month.
 
 After playing the Social Season three times, you can play a single Campaign Season. This season has even higher risks and rewards, and can drastically change the social landscape.
 
 ### Playing with friends
 
-Once you have a handle on the game, invite some friends to play in-person or over the internet. You can save a lot of time by generating the NPCs and their holdings ahead of time, one for each player.
+Once you have a handle on the game, invite some friends to play in person or over the internet. Generate the NPCs and their holdings ahead of time, one NPC for each player.
 
-Start by teaching them Tabla, then create characters and play through the Social Season. With multiple players, you can get ahead by cooperating. If you visit the same pleasure house on the same week, you can split the cost of entry.
+Start the session by teaching them Tabla, then create characters and play through the Social Season. With multiple players, you can rapidly advance with cooperation. For example, if you visit the same pleasure house on the same week, you can split the cost of entry.
 
 When playing together, make sure to "read" the events of the game and tell the story of what is happening to your characters. It should become increasingly obvious that Commonwealth characters are amoral scoundrels. Your early alliances will melt away as one player's lover becomes another's most hated enemy.
 
 This can game be frustrating due to bad luck and limited resources. You might be killed by another character in an unavoidable duel. Be ready for this. Players should gird themselves for some amount of loss, and take the stance of voyeurs relishing the lurid details of a gothic novel or exploitation film.
 
-This game encourages cooperation but allows for player vs. player competition. It is important to have everyone on the same page as to whether this is a friendly or competitive game. It is very easy to immiserate other players, and the same tactics can be turned against you as well. Be respectful of one another and set expectations ahead of time.
+Commonwealth encourages cooperation but allows for player vs. player competition. It is important to have everyone on the same page as to whether this is a friendly game or a competitive one. It is easy to immiserate other players, but the same tactics can be turned against you as well. Be respectful of one another and set expectations ahead of time.
 
 ### Play-by-post
 
@@ -159,7 +166,7 @@ One player should take the role of facilitator. Every day in the morning, announ
 
 #### How do you track dice rolls?
 
-Because people are playing unsupervised, you may get the idea that you need to keep track of each other's dice rolls in order to prevent cheating. Try to put this aside. Your friends can be trusted to do the right thing. I encourage you not to deprive them of the joy of rolling physical dice.
+Because people are playing unsupervised, you may get the idea that you need to keep track of each other's dice rolls in order to prevent cheating. Try to put this aside. Your friends are not Commonwealth characters and can be trusted to do the right thing. I encourage you not to deprive them of the joy of rolling physical dice.
 
 If you are playing with anonymous and unknown quantities, you may decide to use a website such as Roll Dice With Friends or a dice rolling chatbot to supply random rolls where everyone can see them.
 
@@ -186,7 +193,7 @@ The following schedule plays one season per week, and has a time commitment of a
 
 Players will need to coordinate closely for actions which occur simultaneously, and they may have to wait until someone is available to answer questions. You should encourage players to communicate when they will be available to resolve overlap.
 
-Per the rules, tiebreaking is resolved with a duel if players cannot come to an agreement on the order of operations. It's easiest to resolve duels synchronously.
+Per the rules, tiebreaking is resolved with a duel if players cannot come to an agreement on the order of operations. It's easiest to resolve duels with both players present in chat or a voice call.
 
 A facilitator can help by calling out possible areas of overlap. Following the above schedule, overlap is visible by the end of the day on Monday, and the facilitator can mention it in the morning announcement on Tuesday and Wednesday. The most common kinds of overlap are:
 
@@ -204,25 +211,37 @@ There are no ill effects on the game if an absent player's character is exempt f
 
 \pagebreak
 
-## Terms and abbreviations
+## Glossary
 
 In order to avoid writing "a station level of 3" over and over again, this text employs the following terms and abbreviations.
 
-$tabularray columns=1,7
-
-| Term     | Meaning                                                                                             |
-| :------- | --------------------------------------------------------------------------------------------------- |
-| S4, S5   | Station number, i.e. "station 4" and "station 5"                                                    |
-| +2s, +6s | Status points, i.e. "add 2 status" and "add 6 status"                                               |
-| 5c, 10c  | Wealth in chrisos, i.e. "5 chrisos" and "10 chrisos"                                                |
-| H2, H7   | Holdings of a certain size, i.e "size 2 holding" and "size 7 holding"                               |
-| F2, F8   | Favors of a certain station, i.e. "station 2 favor" and "station 8 favor"                           |
-| Month    | A month in game time, represented by an entire sequence of the Income, Intrigue, and Station phases |
-| Turn     | A week, represented in the Intrigue phase by all players taking an action                           |
+- **The Commonwealth** is polite society: socially stratified, decaying, anarchic, locked in eternal war with the Other.
+- **Amor and Hatred** are numeric values representing a player character's relationship with a non-player character. Scores range from Amor +5 to Hatred +5.
+- **Campaign Season** takes place in the summer months, when the Supreme Commander deploys regiments to make war on the Commonwealth's enemies. Civilians stay home and support the war effort or engage in graft. Some excuse themselves entirely and seek their fortune on golden barges.
+- Monetary wealth is measured with the gold coin known as the **chriso**. It is abbreviated in the text with the "c" suffix, for example: **2c, 5c, and 8c.**
+- Six **civil servants** administer the day-to-day affairs of the Commonwealth and enforce its social rules. Characters may claim civil titles, which come with rulebreaking benefits, favors, income, and holdings.
+- Characters need **companionship** every month in order to maintain their status. Behind closed doors it may be hot or cold - only appearances matter.
+- Characters may earn **decorations** for demonstrating valor during the Campaign Season. These bestow a flat amount of status every month.
+- A character is considered **engaged** to an NPC if they have a positive Amor.
+- **Favors** are social currency which may be spent to get a leg up. Like station, favors have a social level measured from F1 to F8. Favors from Spying and those won at Pleasure Houses and in the Campaign Season are permanent and don't expire at the end of the month.
+- Certain acts grant **grounds for monomachy**, which allows player characters to demand satisfaction in single combat. See Monomachy.
+- **Holdings** are real estate and investments. Characters need holdings to maintain their station, adding their sizes together to determine the total amount. Characters with too many holdings can lose control of them. Like station, holding sizes are measured from H1 to H8.
+- Seven **military leaders** control the armies of the Commonwealth. Characters may claim military titles, which come with favors and income.
+- **Monomachy** is the highly ritualized form of dueling is used to settle disputes between characters.
+- A **month** encompasses the entire sequence of the Income, Intrigue, and Station phases. Three months make a Social Season.
+- Characters congregate in **pleasure houses** to gamble and engage in courtship - to see and be seen. Characters may visit pleasure houses with the Carousing action. Getting into one is a matter of station and chrisos.
+- Characters accumulate **precious things** such as tokens, steeds, dolls, and prostheses as they climb the social ladder. They may be purchased with the Finance action.
+- Six **regiments** of great prestige, storied history, and verbose appellation make up the armies of the Commonwealth. Characters join regiments with the Enlisting action.
+- **Social Season** takes place in the winter months. Characters wheel and deal, visit pleasure houses, make love, enemies and chrisos, and stab each other in the back.
+- **Station** is a measure of social level in the Commonwealth. It is measured from S1 to S8.
+- **Status** is an ephemeral measure of social capital which expires at the end of the month. Characters must generate a small amount of status each month to maintain their station, and a large amount to reach the next level of station. It is abbreviated in the text with the "s" suffix, for example: **3s, 4s, and 6s**.
+- **Titles** grant income and status. Characters claim titles with the Influence action, and may hold two at a time - one civil and one military.
+- **Trusts** are a special kind of holding. A trust's size is always equal to its holder's station. This changes when the holders station changes or when the trust changes hands.
+- A **turn** represents a week, one quarter of the Intrigue Phase. All players resolve one Intrigue Phase action per turn. Four turns make a Month.
 
 ## Tiebreaking
 
-In any circumstance where order of simultaneous operations cannot be decided amicably amongst players, the characters must engage in monomachy. The duel is fought with normal weapons and the only wager is the right to decide who goes first.
+In any circumstance where the order of simultaneous actions cannot be decided amicably amongst players, the characters must engage in monomachy. The duel is fought with normal weapons and the only wager is the right to decide who goes first.
 
 If the result is a draw or the winner is dismembered, the action is skipped.
 
@@ -284,11 +303,11 @@ Starting wealth for an optimate is 5 times their station. Starting wealth for an
 
 ### Enemies
 
-Armigers start with two enemies, and have grounds for monomachy with both of them. Roll on the station table twice to determine their station. See the section on Non-player Characters for rules on generating these.
+Armigers start with two enemies, and have grounds for monomachy with both of them. Optimates do not begin with enemies. Roll on the station table twice to determine their station. See "Non-player Characters" section on page 12 for rules on generating these.
 
 ### Holdings
 
-Characters should generate holdings until the total size of all holdings reaches their minimum holdings threshold. If a newly generated holding would cause them to exceed the maximum holdings for their station, discard it and generate a new one.
+Characters should generate holdings until the total size of all holdings reaches the minimum holdings threshold for their station. If a holding would cause them to exceed the maximum holdings for their station, re-roll its size.
 
 | Station | Min. Holdings | Max. Holdings |
 | :------ | ------------- | ------------- |
@@ -320,7 +339,7 @@ Tokens and the rules surrounding them are described in the Precious Things secti
 
 ### Dismemberment
 
-To determine the results of dismemberment, throw 2d6 and consult the following table.
+Characters may suffer dismemberment in combat. Throw 2d6 and consult the following table.
 
 | 2d6   | Dismemberment          |
 | :---- | ---------------------- |
@@ -332,9 +351,9 @@ To determine the results of dismemberment, throw 2d6 and consult the following t
 | 9-10  | Leg                    |
 | 11-12 | Head, instant death    |
 
-A combatant who suffers dismemberment incurs a penalty of -2 to their fighting skill. Cosmetic disfigurement does not incur this consequence.
+A character who suffers dismemberment incurs a penalty of -2 to their fighting skill. Cosmetic disfigurement does not incur this consequence. A character may be dismembered multiple times, suffering cumulative penalties.
 
-Characters may eliminate this penalty by purchasing an expensive prosthesis with the Finance action.
+Characters may alleviate this penalty by purchasing an expensive prosthesis with the Finance action.
 
 \pagebreak
 
@@ -405,9 +424,9 @@ Determine if the holding has any special traits. Roll 1d6 twice on the following
 
 ### The Market
 
-The holdings market is a pool of holdings available for purchase. Throughout the course of the game, holdings will be added and removed from the market as players sell and gamble away, and through
+The holdings market is a pool of holdings available for purchase. New holdings will appear for purchase in the market throughout the course of the game.
 
-The easiest way to keep track of the market is as a list. Whenever a holding is added to the market, add it to the bottom of the list, noting relevant details such as its name, size, type, and special traits.
+The easiest way to keep track of the market is a list. Whenever a holding is added to the market, add it to the bottom of the list, noting relevant details such as its name, size, type, and special traits.
 
 Whenever a holding is removed from the market, cross it off the list.
 
@@ -438,7 +457,7 @@ A doll may be enhanced with special traits, conferring the benefits to its owner
 
 A beautiful doll grants +2s in the Station Phase, negating the penalty for having a doll companion.
 A wealthy doll grants chrisos equal to its owner's station in the Income Phase.
-An influential doll grants a favor its owner's station in the Income Phase.
+An influential doll grants a favor equal to its owner's station in the Income Phase.
 A vicious doll grants the owner +1 Fighting Skill.
 
 ### Prostheses
@@ -447,7 +466,7 @@ Prostheses replace limbs lost to dismemberment. Mechanical prostheses negate the
 
 ### Salamander
 
-A salamander is a strange and dangerous creature with heat-generating properties. At any time, you may dispatch this creature to duel another character - it has a Fighting Skill of 2 and no special traits. The target gains Hatred +1 or grounds for monomachy. If the salamander survives to the third round of the duel, the target's household is destroyed by fire, along with their token and dolls.
+A salamander is a strange and dangerous creature with heat-generating properties. At any time, you may dispatch this creature to duel another character - it has a Fighting Skill of 2 and no special traits. The target gains Hatred +1 or grounds for monomachy. If the salamander is still alive at the end of the third round of the duel, the target's household is destroyed by fire, along with their token and dolls.
 
 ### Token
 
@@ -457,33 +476,34 @@ A token held by anyone other than its owner indicates a strong imbalance in the 
 
 The owner of a token always has grounds for monomachy against the holder, or Hatred +5 if the owner is an NPC. If the owner initiates monomachy, they may only demand the return of their token. The holder may return a token willingly to its owner, removing all grounds for monomachy and all Hatred. Tokens may not be demanded by an enemy nor wagered by their owner in monomachy.
 
-If a token is destroyed, its owner declines in station and creates a new token.
+If a token is destroyed, its owner declines one level in station and creates a new token.
 
 \pagebreak
 
 ## Non-player characters
 
-Non-player characters offer a chance for romance or rivalry, and offer a common enemy for player characters to conspire against.
+Non-player characters offer a chance for romance or rivalry, and present a common enemy for player characters to conspire against.
 
 Non-player characters are created in much the same way as player characters:
 
 1. Determine station and fighting skill
 2. Mark amor/hatred for enemies
 3. Determine their location
-4. Roll for special traits and add flavor
+4. Roll for special traits
 5. Generate holdings
+6. Create token and add flavor
 
 ### Station and fighting skill
 
 Roll 1d6+1 to determine the station of an NPC, unless otherwise specified (as in the case of enemies).
 
-Fighting skill is determined by rolling 1d3.
+Fighting skill is determined by rolling 1d6 and dividing the result in half, rounding up.
 
 ### Amor/Hatred
 
 Amor/Hatred measures the disposition of the NPC towards a player character. This attribute is a unique relationship between every NPC and player, and is recorded on the _player's_ character sheet. Amor/Hatred is always an opposing pair. If one side is modified, adjust the other accordingly.
 
-The default value for Amor/Hatred is 0/0. Since most NPCs will be neutral towards your character, you can omit values of 0/0 from your character sheet until it changes. For enemies, mark an Amor/Hatred of -1/+1.
+The default value for Amor/Hatred is 0/0. Since most NPCs will be neutral towards your character, you can omit values of 0/0 from your character sheet until it changes. For starting enemies, mark an Amor/Hatred of -1/+1.
 
 ### Location
 
@@ -500,7 +520,7 @@ Roll 1d6 to determine the pleasure house where the character can typically be fo
 
 \pagebreak
 
-### Special traits and flavor
+### Special traits
 
 Determine if the character has any special traits. Roll 1d6 twice on the following table for combat traits and twice for companion traits. Ignore duplicate results, do not reroll.
 
@@ -524,25 +544,25 @@ Determine if the character has any special traits. Roll 1d6 twice on the followi
 
 The bonuses for **Beautiful**, **Wealthy**, and **Influential** are granted to player characters when they are engaged in courtship with this NPC.
 
-Finally, based on the above, give the character a name and description. The world abounds with rich widows, bored exultants slumming it at the Pavonine Gate, and chiseled but naïve hunks.
-
 ### Generate holdings
 
-Players should generate holdings for non-player characters until the total size of all holdings reaches their minimum holdings threshold. If a newly generated holding would cause them to exceed the maximum holdings for their station, discard it and generate a new one.
+Players should generate holdings for non-player characters until the total size of all holdings reaches the minimum holdings threshold for their station. If a newly generated holding would cause them to exceed the maximum holdings for their station, re-roll its size.
 
 Non-player character holdings exist to be acquired by player characters. If this is your first game, you may delay holding creation for non-player characters until Campaign Season or when a player-character writes the Militias or Monomachy action.
 
 Non-player characters are exempt from status and holdings requirements to maintain their station.
 
-### Create token
+### Create token and add flavor
 
-NPCs also create a token reflecting their personality.
+Based on the above information, give the character a name and description, and create a token reflecting their personality. The world abounds with rich widows, bored exultants slumming it at the Pavonine Gate, and chiseled but naïve hunks.
 
 \pagebreak
 
 ## Titles
 
-Thirteen civilian and military roles affect daily life in the Commonwealth. Players can acquire these titles using the Influence action in the Intrigue phase. Titles grant income and status, a prime motivator for characters in Commonwealth, and it is common for characters to seek and hold multiple offices.
+Thirteen civilian and military offices affect daily life in the Commonwealth. Players can acquire these titles using the Influence action in the Intrigue phase. Titles grant income and status, a prime motivator for characters in Commonwealth, and it is common for characters to seek and hold multiple offices.
+
+You may have at most one civil and one military title. If you gain a second title in either category, lose your previous title.
 
 ### Benefits
 
@@ -560,13 +580,13 @@ Special holdings are not inexorably bound to the title holder. They may be stole
 
 ### Civil servants
 
-Each of the civilian positions entitles the bearer to make decisions during the "actions of civil servants" portion of the Station phase. The Supreme Commander of the Armies of the Commonwealth position entitles the holder to make deployment decisions during the Campaign Season.
+Each of the civilian positions entitles the bearer to make decisions during the "Actions of civil servants" section of the Station phase. The Supreme Commander of the Armies of the Commonwealth position entitles the holder to make deployment decisions during the Campaign Season.
 
 ### Military titles
 
-With the exception of Supreme Commander, a military title entails membership in the regiment. Check for deployment during the Campaign Season. Restrictions are somewhat relaxed and there is no maximum station constraint for the leader of a regiment.
+With the exception of Supreme Commander, a military title entails membership in the regiment. Restrictions are somewhat relaxed and there is no maximum station constraint for the leader of a regiment.
 
-The leader is deployed with the regiment. If a character would be deployed with multiple regiments, they choose which regiment to deploy with, but lose titles and membership from the other regiments.
+The leader is deployed with the regiment during the Campaign Season. If a character would be deployed with multiple regiments, they choose which regiment to deploy with, but lose titles and membership from the other regiments.
 
 > **Example**
 > Ultran is a member of the Contarii, and astonishingly carries the titles of Centurion of the Hastarii, Chief of the Dimarchi, and Hipparch of the Uhlans.
@@ -575,7 +595,7 @@ The leader is deployed with the regiment. If a character would be deployed with 
 
 A character with a military title cannot join regiments with the Enlisting action.
 
-If a character loses a military title, they are considered honorably discharged and may rejoin it. If a character is drummed out of the regiment for cowardice, they additionally lose the title. They may not rejoin the regiment by Enlisting, but they may rejoin by retaking the title.
+If a character loses a military title, they are considered honorably discharged and may rejoin it via enlisting or by reclaiming the title. If a character is drummed out of the regiment due to cowardice, they additionally lose the title. They may not rejoin the regiment by Enlisting, but they may rejoin by retaking the title.
 
 \pagebreak
 
@@ -603,11 +623,10 @@ In the Income Phase, two steps are resolved for every player.
 
 ## Collect income
 
-If your sum of holdings by size is at least the "Min. Holdings" for your station, you receive base income and household income. You always receive supplemental income.
+If your sum of holdings by size meets the minimum holdings for your station, you receive base income. You always receive supplemental income.
 
-**Base Income** - You receive chrisos equal to your station.
-**Household Income** - You receive chrisos equal to the size of your household.
-**Supplemental Income** - You receive income from holdings with special traits, titles, regimental membership, and Wealthy companions and dolls.
+- **Base Income** - You receive chrisos equal to your station plus the size of your household.
+- **Supplemental Income** - You receive income from holdings with special traits, titles, regimental membership, and Wealthy companions and dolls.
 
 ## Note favors
 
@@ -616,21 +635,35 @@ Note all temporary favors received from holdings, titles, companions, and dolls.
 > **Example**
 > Ultran is S3, and has as their household "Château d'Ult," an H4 Villa. They also hold "The Black Bosquet", an H4 Garden which is popular and prestigious. They are an enlisted member of the Illustrious Uhlans of the 7th Lance. Finally, they are engaged to Ophidia, who is S4 and Influential.
 >
-> Ultran receives 3c base income, 4c household income, an additional 1c because their household is a villa, and 3c from their regiment, for a total of 11c. They note the F4 favor granted by The Black Bosquet's prestigious trait. They also get a favor from their engaged companion, and Ophidia's favor is increased one level to F5 because she is Influential.
+> Ultran receives 7c base income. For supplemental income, they receive an additional 1c because their household is a villa and 3c from their regiment, for a total of 11c. They note the F4 favor granted by The Black Bosquet's prestigious trait. They also get a favor from their engaged companion, and Ophidia's favor is increased one level to F5 because she is Influential.
 
 \pagebreak
 
 # Intrigue Phase
 
-An Intrigue Phase proceeds over a month in four turns, one turn per week of time. Each player writes four actions at the beginning of the phase, negotiating with other players if that is desired. Players do not have to uphold bargains, but must do what they have written. Each turn is then resolved one at a time. Each player's actions are resolved simultaneously.
+An Intrigue Phase proceeds over a month divided into four turns, one turn per week. Each player writes four actions at the beginning of the phase, negotiating with other players if that is desired. Players do not have to uphold agreements, but must do what they have written. Each turn is then resolved one at a time. Player actions are resolved simultaneously.
 
 ## Wheel and deal
 
-Before actions are committed for the month, the players should discuss and coordinate their actions. At this time, players may exchange holdings and favors based on mutual agreements. Any favors which are exchanged become temporary if they are not already, and will expire at the end of the month.
+Before actions are written for the month, the players should discuss and coordinate their activities. At this time, players may exchange holdings and favors based on mutual agreements. Any favors which are exchanged become temporary if they are not already, and will expire at the end of the month.
 
 This is the only time that holdings and favors may be exchanged during the game. Chrisos may change hands at any time.
 
-Players may also promise to use favors, take actions, or pay others in the future. These promises are not binding, but failing to uphold an agreement is grounds for monomachy. If the agreement is subsequently fulfilled after the agreed upon time, the aggrieved party loses grounds for monomachy. Players may also waive grounds for monomachy at any time.
+Players may promise to use favors, take actions, or pay others in the future. These promises are not binding, but failing to uphold an agreement is grounds for monomachy. If an agreement is fulfilled after the agreed upon time, the aggrieved party loses grounds for monomachy. Players may waive grounds for monomachy at any time.
+
+### Actions in brief
+
+- **Carousing** requires station and chrisos, and presents opportunities to gain status and chrisos. Characters may court NPCs and can visit brothels to satisfy their companionship requirement.
+- **Courtship** requires an engaged companion and deepens the relationship with that companion.
+- **Enlisting** chances are improved by station and fighting skill. Membership in a regiment provides status and chrisos.
+- **Fetes** (as a host) require many chrisos, and grant status, gambling proceeds, and opportunities for courtship.
+- **Fetes** (as a guest) require an invitation from the host, and grant status and opportunities for courtship.
+- **Finance** allows for the purchase and sale of holdings and the creation and dissolution of trusts.
+- **Influence** is used to generate favors, which can then be spent to manipulate relationships with NPCs and claim titles.
+- **Militias** require chrisos, and allow you to raise vigilante groups to steal holdings from other characters.
+- **Monomachy** requires grounds for monomachy, and allows you to duel other characters to satisfy grudges, take their holdings, and gain status.
+- **Spying** allows you to get a favor from any character at the risk of making them your enemy.
+- **This and That** reliably provides a small amount of chrisos.
 
 ## Write actions
 
@@ -656,33 +689,15 @@ The actions a character may write depend on their station.
 
 ## How to choose actions
 
-In order to maintain your station, you must gain status points equal to twice your station. To be promoted, you must gain status points equal to four times the next higher station.
+In order to maintain your station, you must accrue status points equal to twice your station in a single month. To be promoted, you must accrue status points equal to four times your station.
 
-An S1 character needs 2 status to maintain their station and 8 status to be promoted to S2. The best way to gain status is to see and be seen while **Carousing** at pleasure houses. To avoid a status penalty from lack of companionship, visit Orchid House at least once per month. If you don't have enough chrisos for multiple pleasure house visits and courting attempts, you might occupy yourself with **This and That** or consider **Enlisting** in a regiment - membership in a regiment guarantees status and income each month.
+An S1 character needs 2 status to maintain their station and 4 status to be promoted to S2. The best way to gain status is by **Carousing** at pleasure houses. To avoid a status penalty from lack of companionship, visit Orchid House at least once per month. If you don't have enough chrisos for multiple pleasure house visits and courting attempts, you might occupy yourself with **This and That** or consider **Enlisting** in a regiment - membership in a regiment guarantees status and income each month.
 
-S1 characters are unlikely to be able to afford holdings from the market, but can create trusts cheaply with the **Finance** action - these holdings grow along with their station and may generate income.
+S1 characters are unlikely to be able to afford holdings from the market, but can create trusts cheaply with the **Finance** action - these holdings grow along with your station and may generate income.
 
 Once S2 is reached, the **Influence** action allows characters to claim titles which grant status, income, and favors. Favors can be used to worm your way into pleasure houses above your station, granting access to better gambling prizes and new companions. Civil servant titles allow players to warp the rules of the Station phase in their favor.
 
 Finally, turn to your fellow players for help. Paying a high station friend for the privilege of joining them at an out-of-reach pleasure house is a great way to make a big splash. Once you reach S3, protect your meal ticket by using **Militias** and **Monomachy** to attack their enemies.
-
-## Actions in brief
-
-$tabularray columns=2,2,8
-
-| Action         | Requirements                          | Benefits                                                                                                                  |
-| :------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Carousing      | Station, chrisos                      | Gain status, gamble for chrisos and prizes, satisfy the need for companionship, court NPCs                                |
-| Courtship      | Engaged companion                     | Deepen a relationship with an engaged companion                                                                           |
-| Enlisting      | Fighting skill                        | Join a regiment, which grants income and status                                                                           |
-| Fetes (hosts)  | Chrisos                               | Gain status, gain chrisos from gambling proceeds, invite and court NPCs                                                   |
-| Fetes (guests) | Invitation                            | Gain status, gain chrisos from gambling, court other guests                                                               |
-| Finance        | Chrisos                               | Purchase and dissolve trusts, purchase holdings                                                                           |
-| Influence      |                                       | Gain temporary and permanent favors, spend favors to manipulate relationships, claim titles which grant income and status |
-| Militias       | Chrisos                               | Raise vigilante groups and steal holdings from other characters                                                           |
-| Monomachy      | Fighting skill, grounds for monomachy | Duel characters, take their holdings, and gain status and fighting skill, but risk your life                              |
-| Spying         |                                       | Seek favors from any character, but risk making enemies                                                                   |
-| This and That  |                                       | Gain a small amount of chrisos                                                                                            |
 
 \pagebreak
 
@@ -720,13 +735,6 @@ Upon entry, players gain status points from visiting the pleasure house.
 
 If you have obtained entry to a pleasure house with a higher station requirement than your station, you gain additional status equal to the difference.
 
-> **Example**
-> Ultran, Hastur, and Ranuncula have all agreed to carouse together on week two at The Sixth House. All are S2, lower than the minimum station needed to enter the pit. But Hastur offered to pay the entry fee if Ultran would use the favor from The Black Bosquet (H4 Garden, popular, prestigious) to gain entry. Ultran agrees to the terms, and spends the F4 to meet the station requirement.
->
-> Now comes the matter of payment. Naturally, Hastur's offer was aspirational, and he squandered all his money entering and playing Tabla at Golden Galleon hoping to win the 8c needed to get into The Sixth House. The crew will have to come up the money or sit this week out - they can't go anywhere else. Ultran and Ranuncula pool their resources, they want to conserve some wealth to do some gambling and flirting too. Eventually they agree that Ranuncula will contribute 5c and Ultran will contribute the remaining 3c.
->
-> As the one who met the station requirement, Ultran is the host, and they decide to leave Hastur outside. Ultran and Ranuncula gain 3s for entering, and an additional 2s for getting into a Pleasure House of a higher station than their own. The rumors begin to fly. If they were allowed in then they must have friends in high places indeed.
-
 \pagebreak
 
 ### Gamble
@@ -735,7 +743,7 @@ Tabla is the most popular form of gambling in the Commonwealth. Players purchase
 
 #### Betting the farm
 
-In addition to purchasing tickets, players may wager a holding, gaining tickets equal to its size. After gambling is concluded, they must either reimburse the pleasure house for the cost of the tickets or lose the holding. Holdings lost this way are added to the market. Trusts are destroyed.
+In addition to purchasing tickets, players may wager a holding to gain tickets equal to its size. When gambling is concluded, they must reimburse the pleasure house for the cost of the tickets or lose the holding. Holdings lost this way are added to the market. Trusts are destroyed.
 
 #### Playing Tabla
 
@@ -745,9 +753,9 @@ To play Tabla, wager at least one ticket and throw 3d6. Arrange the dice in asce
 | :----------------- | ----------------------------------------------- |
 | Any Two Matching   | "Dubs": Tabla Ticket                            |
 | 3 Consecutive      | "Straight": Win coins equal to the high number. |
-| 1 - 3 - 5          | "Oddity": Win the house's odd prize.            |
-| 2 - 4 - 6          | "Evens": Win the house's even prize.            |
-| All Three Matching | "Trips": Win the house's grand prize.           |
+| 1 - 3 - 5          | "Oddity": Win the house's Oddity prize.         |
+| 2 - 4 - 6          | "Evens": Win the house's Evens prize.           |
+| All Three Matching | "Trips": Win the house's Trips prize.           |
 
 Multiple tickets can be wagered before rolling - each ticket beyond the first allows the re-roll of a single die. The player may stand at any time to keep the result and collect the prize. Any tickets which are not spent are lost.
 
@@ -758,19 +766,26 @@ Each non-player character appears at a specific pleasure house. They may be cour
 Anonymous companionship may be had at Orchid House and the Dome of Delectation. The price of entry at these houses satisfies the monthly companionship requirement.
 
 > **Example**
-> Ultran is inside and has their eye on Paulos (S4) a patron of The Sixth House who they mean to court. But first, gambling. They have 10c, and courting Paulos will cost 4c. A single Tabla Ticket costs 3c, so they buy two and wager The Black Bosquet (their H4 garden) to gain 4 tickets.
+> Ultran, Hastur, and Ranuncula have all agreed to carouse together at The Sixth House on week two. All are S2, lower than the minimum station needed to enter the pit. But Hastur offered to pay the entry fee if Ultran would use the favor from The Black Bosquet (H4 Garden, popular, prestigious) to gain entry. Ultran agrees to the terms, and spends the F4 to meet the station requirement.
 >
-> Ultran hits the Tabla tables and wagers 3 tickets. The first roll is 1-2-5. They have two re-rolls available. They decide to try for the Oddity prize, and re-roll the 2, for a new result of 1-1-5. They can continue trying for Oddity by re-rolling a 1, or they can re-roll the 5 and try for the grand prize. Since the two 1s guarantee a Tabla Ticket, Ultran re-rolls the 5 for a final result of 1-1-4. They win a Tabla Ticket.
+> Now comes the matter of payment. Naturally, Hastur's offer was aspirational, and he squandered all his chrisos playing Tabla at Golden Galleon hoping to win the 8c needed to get into The Sixth House. The crew will have to come up the money or sit this week out - they can't go anywhere else. Ultran and Ranuncula pool their resources, they want to conserve some wealth for gambling and flirting too. Eventually they agree that Ranuncula will contribute 5c and Ultran will contribute the remaining 3c.
+>
+> As the one who met the station requirement, Ultran is the host, and they decide to leave Hastur outside. Ultran and Ranuncula gain 3s for entering, and an additional 2s for getting into a Pleasure House of a higher station than their own. The rumors begin to fly. If they were allowed in, they must have friends in high places indeed.
+
+> **Example**
+> Inside, Ultran has their eye on Paulos (S4) a patron of The Sixth House who they mean to court. But first, gambling. They have 10c, and courting Paulos will cost 4c. A single Tabla Ticket costs 3c, so they buy two and wager The Black Bosquet (their H4 garden) to gain 4 tickets.
+>
+> Ultran hits the Tabla tables and wagers 3 tickets. The first roll is 1-2-5. They have two re-rolls available. They decide to try for the Oddity, and re-roll the 2, for a new result of 1-1-5. They can continue trying for Oddity by re-rolling a 1, or they can re-roll the 5 and try for the grand prize. Since the two 1s guarantee a Tabla Ticket, Ultran re-rolls the 5 for a final result of 1-1-4. They win a Tabla Ticket.
 >
 > They have 4 tickets remaining. For their second game they wager another 3 tickets, immediately rolling a Straight result of 4-5-6. Instead of using their re-rolls, they opt to cash out and take the 6c.
 >
 > Ultran has 1 ticket remaining, which they wager and roll 2-4-4. They win another Tabla Ticket. The Sixth House's house rules grant 1s per win any number of times, so even a game which leaves them with the same number of tickets has some benefit.
 >
-> Ultran again wagers their last ticket, rolling 3-4-5, gaining 5c. Overall, not a bad night! But now they have 15c and a difficult decision. In order to keep hold of The Black Bosquet, they'll have to pay back the cost of the 4 tickets, 12c total. That would put them at 3c, below the amount needed to court Paulos. Ultran decides to keep their garden. Paulos will have to wait for some other night.
+> Ultran again wagers their last ticket, rolling 3-4-5, gaining 5c. Overall, not a bad night! But now they have 15c and a difficult decision. In order to keep hold of The Black Bosquet, they'll have to pay back the cost of the 4 tickets, 12c total. That would put them at 3c, below the amount needed to court Paulos. Ultran decides to keep their garden. Paulos will have to wait.
 
 \pagebreak
 
-### Pleasure houses
+### Pleasure Houses
 
 #### Orchid House
 
@@ -853,7 +868,7 @@ Anonymous companionship may be had at Orchid House and the Dome of Delectation. 
   - "Odd" prize: "A Blind Eye", F6 x2
   - "Even" prize: "Ear of the Vizier", F7 x2
   - Grand Prize: "How Hideous", Gain the Vizier title
-  - Special: Gain status equal to the largest wager placed this visit. The payout for the "Straight" result is tripled.
+  - Special: Gain status equal to the largest wager you placed this visit. The payout for the "Straight" result is tripled.
 
 \pagebreak
 
@@ -863,7 +878,7 @@ _Courtship is available to characters from S1 to S8._
 _Requirements: chrisos, an engaged companion, or being in the same location as an NPC_
 _Benefits: companionship, engagement_
 
-In the presence of an non-player character at a pleasure house or fete, a player may attempt courtship to engage a companion. Engaged companions satisfy the monthly companionship requirement. Without this, a character's status will rapidly decline. Companions also grant a monthly favor equal to their station.
+In the presence of a non-player character at a pleasure house or fete, a player may attempt courtship to engage a companion. Engaged companions automatically satisfy the monthly companionship requirement. Without this, a character's status will rapidly decline. Companions also grant a monthly favor equal to their station.
 
 #### The Courtship action
 
@@ -898,9 +913,9 @@ If the winner is dismembered, they may not court.
 
 At last, it is time for romance. Throw 1d6 and add the following modifiers:
 
-Add your Amor with the NPC if you have one. It may be negative if you are courting an enemy.
+Add your Amor or Hatred with the NPC if you have one.
 Subtract 1 if the character is already engaged to another character.
-You may spend a favor equal to the companion's station to gain a +1 on this roll. This bonus is increased by +1 for each level the favor exceeds their station.
+You may spend a favor equal to the companion's station to gain +1 to this roll. This bonus is increased by +1 for each level the favor exceeds their station.
 Determine difference in station by subtracting the target's station from your own. Add the courting bonus from the table below based on the difference in station.
 
 | Station Difference | Courting Bonus |
@@ -911,7 +926,7 @@ Determine difference in station by subtracting the target's station from your ow
 | -2, -3             | -1             |
 | -4 or less         | -2             |
 
-If the result is 4+, modify the character's Amor by +1. Your characters become engaged, and you gain the benefits of their companionship each month simply by paying companion upkeep in the Station phase.
+If the result is 4+, modify the character's Amor by +1. Your characters become engaged, and you gain the benefits of their companionship each month when you pay companion upkeep in the Station phase.
 
 If you succeeded at courting an enemy, set your Amor/Hatred score to +1/-1.
 
@@ -921,7 +936,7 @@ If result is less than 1, you blunder spectacularly. Modify the character's Amor
 
 If you are engaged and courting another character, roll 1d6. On a roll of 1, your existing engagements discover the indiscretion. Your Amor/Hatred with previous engagements is reversed.
 
-If you courted an engaged companion, their lover gains grounds for monomachy.
+If you court an engaged companion, their lover gains grounds for monomachy.
 
 > **Example**
 > Ranuncula (S2) is at The Sixth House with Ultran, where Paulos (S4, strong, aggressive, beautiful, vicious) is a patron. Ultran doesn't have the money to court Paulos, which means the way is clear for Ranuncula. She makes overtures, spending 3c for a private booth and a bottle of something red and creeps up to the big gladiator, inviting him to be alone, together.
@@ -940,7 +955,9 @@ _Benefits: regimental membership, which grants status and chrisos_
 
 **Enlisting** is used to join a prestigious regiment. Each regiment confers monthly income, status, and a chance at plunder at the risk of death.
 
-To enlist, first choose a regiment. Throw 2d6 and add your station and fighting skill, and compare the result to the target number for the regiment.
+To enlist, first choose a regiment. Throw 2d6 and add your station and fighting skill.
+
+If the result meets the regiment's target number, you join the regiment and gain 1 Fighting Skill.
 
 | Regiment | Throw to Enlist | Max. Station |
 | :------- | --------------- | ------------ |
@@ -951,7 +968,7 @@ To enlist, first choose a regiment. Throw 2d6 and add your station and fighting 
 | Jezail   | 13+             | 5            |
 | Fusil    | 15+             | 6            |
 
-When you successfully enlist in a regiment, gain 1 Fighting Skill. You may only be a member of one regiment at a time and you cannot make an enlistment throw if you are already in another regiment.
+You may only be a member of one regiment at a time and you cannot make an enlistment throw if you are already in another regiment.
 
 Each regiment has a maximum station limit. You cannot enlist if your station is greater, and you lose membership in the Station Phase if you are promoted beyond this limit.
 
@@ -1036,7 +1053,7 @@ _Benefits: status, chrisos, and courtship_
 
 ### Extend invitations
 
-Hosts must extend invitations to other players at the beginning of the Intrigue phase so other players can plan to attend. To attend a fete, other players must write the **Carousing** action. Once at the fete, they can engage in gambling and courtship in the same manner as a pleasure house.
+Hosts must extend invitations to other players at the beginning of the Intrigue phase so other players can plan to attend. To attend a fete, other players must write the **Carousing** action, specifying the fete as the destination. Once at the fete, they can engage in gambling and courtship in the same manner as a pleasure house.
 
 You may invite NPCs to fetes, they will attend the fete instead of their usual location if any one of three conditions is met:
 
@@ -1054,15 +1071,15 @@ The base expense for a fete is three times the host's station. Deduct this amoun
 
 The host may choose to offer gambling at fetes. They set a ticket price of 1c to 3c. After the fete is over, they will collect proceeds from gambling proportional to the ticket price.
 
-The host must set an Odd, Even, and Grand prize - money, favors, and precious things being typical, holdings being extravagant but not unheard of.
+The host must set the Oddity, Evens, and Trips prizes - money, favors, and precious things being typical, holdings being extravagant but not unheard of.
 
-The host may offer any favors they currently have as prizes. These may be favors from titles, companions, or the Influence action. The host loses these even if no player character wins them while gambling.
+The host may offer any favors they currently have as prizes. These may be favors from titles, companions, or the Influence action. The host loses these even if no player character wins them while gambling, and the favors are permanent for guests who win them (just like the prizes at a pleasure house).
 
-Cash prizes must be paid by the host to any player character who wins them - failure to do so is grounds for monomachy. Cash prizes from the "Straight" result are exempt from this requirement, only the Odd, Even, and Grand prize must be paid out by the host. Cash prizes are paid at the end of the fete.
+Cash prizes must be paid by the host to any player character who wins them - failure to do so is grounds for monomachy. Cash prizes from the "Straight" result are exempt from this requirement, only the Oddity, Evens, and Trips prizes must be paid out by the host. Cash prizes are paid at the end of the fete.
 
 ### Gain status
 
-Hosts gain status points equal to their station. Guests gain status points equal to 2/3rds the station of the host, rounded up.
+Hosts gain status points equal to twice the number of player attendees. Guests gain status points equal to the host's station.
 
 ### Play Tabla
 
@@ -1093,7 +1110,7 @@ Finally, pay out any cash prizes won by player characters, or renege on this obl
 >
 > The night of the party arrives and it is time to pay the caterer, croupier, and couturier. Gauthier doles out 21c (three times his station) and sets the gambling price at a reasonable 2c, encouraging his guests to bet big and win some recently acquired real estate.
 >
-> Gauthier gains 7s and his guests gain 5s. As the host, he gains a bonus to courting, winning a private moment with Paulos, much to Ranuncula's chagrin. At the end of the night, he collects all chrisos spent by player characters, and an additional 2d6 based on the ticket price, coming out ahead. Torlpad wins the Evens prize, a marble statue mine. Nobody won the Oddity or the Grand Prize, which Gauthier gets to keep. Overall, very lucrative month!
+> Gauthier gains 6s and his guests gain 7s. As the host, he gains a bonus to courting, winning a private moment with Paulos, much to Ranuncula's chagrin. At the end of the night, he collects all chrisos spent by player characters, and an additional 2d6 based on the ticket price, coming out ahead. Torlpad wins the Evens prize, a marble statue mine. Nobody won the Oddity or the Trips prizes, which Gauthier gets to keep. Overall, a very lucrative month!
 
 \pagebreak
 
@@ -1143,7 +1160,7 @@ Stellar-tier prostheses may be purchased for 40c by characters S6 or higher to r
 > **Example**
 > Following a tough campaign season in which he was dismembered, Torlpad is S4, with 8c and holdings totaling 12. Many of his enemies have grounds for monomachy, and Torlpad feels he should replace his missing arm as soon as possible so that his enemies don't take advantage of the situation in his weakened state.
 >
-> In his possession is Echidna Manteion (H6 Fortress, prestigious). Torlpad adds the holding to the market, gaining 24c. This puts him at 6 holdings, below the amount needed to maintain S4. Luckily, Homunculus Cloister (H2 Garden) is on the market. Torlpad purchases it for 10c and has enough to buy a mechanical prosthesis as well, ending with 2c.
+> In his possession is Echidna Manteion (H6 Fortress, prestigious). Torlpad sells the holding, gaining 24c and adding the holding to the market. This puts the sum of his holdings' sizes at 6, below the amount needed to maintain S4. Luckily, Homunculus Cloister (H2 Garden) is on the market. Torlpad purchases it for 10c and has enough to buy a mechanical prosthesis as well, ending with 2c.
 
 > **Example**
 > Ranuncula (S2) is flush with 30c after winning big at the Tabla tables. She uses her winnings to create 3 trusts, each costing 10c and sized at H2. Ranuncula expects expects to be promoted to S3 at the end of the month. When she is, each of her trusts will jump to H3, securing her position without the need to buy additional holdings.
@@ -1197,7 +1214,9 @@ Spend a favor to modify an enemy's Hatred with you by -1. The spent favor must b
 
 #### Spread rumors
 
-Spend a favor to modify an NPC's Hatred with any character by +1. The favor may not be from either character and it must exceed the NPC's station. Roll 1d6. On a 2+, you have succeeded. On a 1, the rumor gets traced back to you, and the NPC's Hatred is increased by +1 with you instead.
+Spend a favor to modify an NPC's Hatred with any character by +1. The favor may not be from either character and it must exceed the NPC's station. Roll 1d6.
+
+If the result is 2+, you have succeeded. If the reuslt is 1-, the rumor gets traced back to you, and the NPC's Hatred is increased by +1 with you instead.
 
 #### Arrange a "chance" meeting
 
@@ -1221,7 +1240,9 @@ The cost of subverting the rules should be thematically appropriate. You may des
 
 You may claim one title per Influence action.
 
-First, choose a title. Each title has a target number. You may spend a favor to help meet this target. Throw 1d6 and add your station and the level of the favor, and compare the result to the target number.
+First, declare which title you mean to claim. You may spend a favor to increase gain a bonus to your throw. Throw 1d6 and add your station and the level of the favor.
+
+**If the result is at least the target number for the title,** you claim the title and gain all of its immediate benefits.
 
 | Title                     | Type     | Target |
 | :------------------------ | -------- | ------ |
@@ -1506,19 +1527,19 @@ When a decision or result is described as "grounds for monomachy," and the aggri
 
 ### Challenge
 
-This text describes many actions as "grounds for monomachy." In these cases, the character who has been wronged has the privilege of issuing the challenge, the offending character cannot issue one. If you do not have grounds for monomachy, the challenged party may accept or decline with no consequences.
+This text describes many actions as "grounds for monomachy." In these cases, the character who has been wronged has the privilege of issuing the challenge, the offending character, known as the accused, cannot issue one. If you do not have grounds for monomachy, the accused may accept or decline with no consequences.
 
-When a player issues a challenge to a non-player character with whom they have no grounds, throw 1d6 + Hatred. On a result of 6+, the challenged party accepts.
+When a player issues a challenge to a non-player character with whom they have no grounds, throw 1d6 + Hatred. On a result of 6+, the accused NPC accepts.
 
 Determine if the challenge is accepted before determining the wager and weaponry.
 
 ### Wager and weaponry
 
-You must wager either your life, or holdings of a size equal to or greater than the station of the enemy. You may demand holdings of a size equal to or less than their station. You may spend favors from the enemy to increase the size of your demand by one per favor.
+The challenger must wager either their life, or holdings of a size equal to or greater than the station of the accused. The challenger may demand holdings of a size equal to or less than the accused's station. You may spend favors from the accused to increase the size of your demand by one per favor.
 
-If the offending party holds the challenger's token, it must be demanded and it can be the only demand.
+If the accused holds the challenger's token, it must be demanded and it can be the only demand.
 
-The challenged party chooses the weapons to be used. These grant a bonus to both players attack rolls. Players may choose, NPCs can roll on the following table.
+The accused chooses the weapons to be used. These grant a bonus to both players attack rolls. Players may choose, NPCs can roll on the following table.
 
 | 1d6 | Weapon    | Bonus to Attack |
 | :-- | --------- | --------------- |
@@ -1529,7 +1550,7 @@ The challenged party chooses the weapons to be used. These grant a bonus to both
 
 The challenger may not back out of the duel after weapons are chosen.
 
-Enemies with a Hatred of +5 or higher will always choose deadly weapons. They will not accept holdings as a wager, the wager is always life.
+NPCs with a Hatred of +5 or higher will always choose deadly weapons. They will not accept holdings as a wager, the wager is always life.
 
 If you are challenged to a duel in which you are outmatched in Fighting Skill, you may choose to wager your life in addition to the challengers demands. If you do, you gain a +3 bonus to your attack rolls.
 
@@ -1565,7 +1586,7 @@ Before attacking, determine the relative skill level - the difference in fightin
 
 Both combatants throw 2d6. If the combatants throw the same result, the result is a **Clash**. Ignore results from the attack table and see below.
 
-Otherwise, combatants and add their relative skill level and weapon bonus, and inflicts a result in the table below based on their maneuver.
+Otherwise, combatants add their relative skill level and weapon bonus, and inflict a result from the table below based on their maneuver.
 
 | Result | Attack | Charge | Hew |
 | :----- | ------ | ------ | --- |
@@ -1594,7 +1615,7 @@ In a clash each opponent throws 2d6 and adds their Fighting skill, succeeding on
 
 #### Dismemberment
 
-Dismemberment ends a duel and begins a feud. If both combatants are simultaneously dismembered and survive, the duel is considered a draw. Use the dismemberment procedure to determine its exact nature and if the character dies.
+Dismemberment ends a duel and begins a feud. If both combatants are simultaneously dismembered and survive, the duel is considered a draw. Use the dismemberment procedure on page 9 to determine its exact nature and if the character dies.
 
 \pagebreak
 
@@ -1623,24 +1644,31 @@ If both combatants have taken more than 5 wounds, the one with the fewest wounds
 
 When the duel is finished, apply all relevant consequences.
 
-Both combatants recover all wounds. Only a kill or dismemberment result has permanent consequences.
+- If the wager is life, the defeated combatant is killed.
+- Otherwise, both combatants recover all wounds. Only a kill or dismemberment result has permanent consequences.
 
-If a player character was victorious against an non-player character, reduce Hatred by -2, to a minimum of 0.
-The victorious combatant gains their demand if they were the challenger, or their opponent's wager if they were the one challenged.
-The victorious combatant increases their skill by 1.
-The victorious combatant gains status equal to their opponent's station.
-The victorious combatant gains additional status if their opponent is of a higher station, equal to the difference in station.
+If a victor is declared, the victorious combatant:
 
-If the combatants have fought to a draw, both gain status equal to their opponent's station.
-If the combatants have fought to a draw, and are not evenly matched in fighting skill, the one with the lesser skill increases their skill by 1.
-If the combatants have fought to a draw, no demand or wager is exchanged.
+- Gains their demand if they are the challenger, or the challenger's wager if they are the accused.
+- Increases their Fighting Skill by 1.
+- Gains status equal to their opponent's station.
+- Gains additional status if their opponent is of a higher station, equal to the difference in station.
 
-If a player character lost to a non-player character, reduce Hatred by -1, to a minimum of +1.
-If the wager was life, the defeated combatant is killed.
-The defeated combatant loses status equal to their own station if the victor was of a lesser station.
+If the combatants fought to a draw:
 
-A combatant who has fled the duel loses status equal to their own station.
-A combatant who has fled the duel decreases their skill by 1 to a minimum of 0.
+- Both gain status equal to their opponent's station.
+- If the combatants are not evenly matched in fighting skill, the one with the lesser skill increases their skill by 1.
+- No demand or wager is exchanged.
+
+Against NPCs:
+
+- If a player character is victorious against an NPC, reduce Hatred by 2, to a minimum of 0.
+- If a player character loses to an NPC, reduce Hatred by 1, to a minimum of +1.
+
+Additionally:
+
+- The defeated combatant loses status equal to their own station if the victor was of a lesser station.
+- A combatant who has fled the duel loses status equal to their own station, and decreases their fighting skill by 1 to a minimum of 0.
 
 > **Example**
 > The result of Hastur and Ultran's duel must be determined and all relevant consequences applied. Neither was killed or dismembered, and both recover all wounds.
@@ -1670,7 +1698,7 @@ Choose any character and throw 1d6. If the result is 3+, you gain a permanent bl
 
 ### Avoid discovery
 
-Determine difference in station by subtracting the target's station from your own. Roll a second 1d6 and add the discovery bonus from the table below based on the difference in station. If the result is 3-, the target has discovered the attempt. Add them to the enemies list, or increase the hostility of an existing enemy by one.
+Determine difference in station by subtracting the target's station from your own. Roll a second 1d6 and add the discovery bonus from the table below based on the difference in station.
 
 | Station Difference | Discovery Bonus |
 | :----------------- | --------------- |
@@ -1679,6 +1707,8 @@ Determine difference in station by subtracting the target's station from your ow
 | +0, -1             | +0              |
 | -2, -3             | -1              |
 | -4 or less         | -2              |
+
+If the result is 3-, the target has discovered the attempt. An NPC's Hatred increases by 1, and player-characters gain grounds for monomachy.
 
 > **Example**
 > The lowly Torlpad is S1, the unremarkable owner of Wheal Vitreous, a glass mine. He envisions himself one day twiddling the knobs of power as the Escheator, no, the Cerberus! Blackmail is the ladder he will climb, and he sets his sights on the most powerful person in his social circle: Langoustina, S8.
@@ -1903,7 +1933,7 @@ The NPC moves to Golden Galleon, gains the Wealthy trait, and takes the holding 
 
 #### 1-4-5: Purchase
 
-The NPC takes the holding at the top of the market.
+The NPC takes the holding at the bottom of the market.
 
 #### 1-4-6: Swindle \*
 
@@ -1931,7 +1961,7 @@ The NPC gains Amor +1 with a non-enemy player character, chosen at random.
 
 #### 2-2-4: Conduct Unbecoming \*
 
-The NPC reveals or fabricates information leading to their most hated NPC losing their highest decoration
+The NPC reveals or fabricates information leading to their most hated enemy losing their highest decoration.
 
 #### 2-2-5: A Slight Thaw
 
@@ -2023,7 +2053,7 @@ The NPC acquires a doll and loses 1 level of Amor with all companions. If they a
 
 #### 4-4-4: The Stranger
 
-The NPC disappears. Their holdings is claimed by a new NPC with two station less than the NPC and two more Fighting Skill than the NPC. This NPC has Hatred +1 for every one of the late NPCs enemies and companions.
+The NPC disappears. Their holdings are claimed by a new NPC with two station less than the NPC and two more Fighting Skill than the NPC. This NPC has Hatred +1 for every one of the late NPCs enemies and companions.
 
 #### 4-4-5: The Living Weapon \*
 
@@ -2076,7 +2106,7 @@ If the Cerberus was not drawn, players gain 1c from each of their trusts.
 
 ## Companion and militia upkeep
 
-Player characters must spend chrisos equal to the station of any attached companions if they are able. Wealthy companions do not require upkeep. Companions which are not kept up take an Amor -1 penalty, and become unengaged if Amor/Hatred reaches 0/0.
+Player characters must spend chrisos equal to the station of any companions with Amor +1 or greater if they are able. Wealthy companions do not require upkeep. Companions which are not kept up reduce their Amor by 1, and become unengaged if Amor/Hatred reaches 0/0.
 
 Player characters must spend 6c if they have a militia raised if they are able. Militias which are not kept up are disbanded.
 
@@ -2086,11 +2116,11 @@ Tally up status points from all sources.
 
 #### Current events
 
-Add up all status achieved by events in the Intrigue phase and duels won or lost in the Station phase.
+Add up all status achieved by events in the Intrigue phase, NPC actions, and duels won or lost in the Station phase.
 
 #### Engaged companion
 
-If you are engaged to a companion, they grant status equal to their station, and 2s if they are beautiful. If you failed to keep up your companion (and they are not Wealthy), you instead lose this amount of status.
+If you are engaged to any companions, each grants status equal to their station, and 2s if they are beautiful. For each companion you failed to keep up, you instead lose this amount of status (unless they are Wealthy).
 
 #### Holdings
 
@@ -2098,7 +2128,7 @@ Gardens grant 1s, and villas grant 1s if used as a household. Popular holdings g
 
 #### Regiments
 
-Each regiment grants a monthly status.
+Each regiment grants monthly status.
 
 #### Decorations
 
@@ -2161,11 +2191,11 @@ If a character's station exceeds the maximum station for their regiment, they ar
 
 #### Lose temporary favors
 
-Lose any temporary favors you hold.
+Lose any temporary favors you hold. Favors from titles, companions, and the "Gain a temporary favor" and "Pull some strings" sections of the Influence action are temporary. Favors from Spying, Tabla, the Campaign Season, and those from the "Seek a permanent favor" section of the Influence action carry over to the next month.
 
 #### Choose household
 
-You may designate one of your holdings as your new household. It will grant income in the next Income Phase.
+You may designate one of your holdings as your new household.
 
 #### Introduce new NPCs
 
@@ -2227,13 +2257,13 @@ All player characters who are not deployed with a regiment are deemed civilians,
 
 ### Appropriation
 
-Appropriation is an anti-war activity.
+Appropriation is an **anti-war** activity.
 
 The character takes a position in the distribution and rationing of goods and uses it to divert scarce commodities to the black market for their own benefit. They immediately receive 30 chrisos.
 
 ### Arms Dealing
 
-Arms dealing is a pro-war activity.
+Arms dealing is a **pro-war** activity.
 
 The character invests in the arms trade. They may immediately form any number of trusts using their wealth. They then choose any number of their trusts to commit to the war effort.
 
@@ -2241,7 +2271,7 @@ Arms dealers will receive dividends based on the success of the war. A victory r
 
 ### Conscription
 
-Conscription is a pro-war activity.
+Conscription is a **pro-war** activity.
 
 The character helps to drive recruitment of warm bodies for the war effort, possibly placing their enemies in harm's way. The recruiter may choose up to three NPCs or civilians and draft them into the war.
 
@@ -2251,25 +2281,25 @@ Civilian characters may be drafted into any deployed regiment, regardless of sta
 
 ### Debauchery
 
-Debauchery is an anti-war activity.
+Debauchery is an **anti-war** activity.
 
 The character ignores the war effort and engages in underground revelry. Their station is immediately increased by 1.
 
 ### Looting
 
-Looting is an anti-war activity.
+Looting is an **anti-war** activity.
 
-The character takes the opportunity to reallocate the holdings of those in the war effort. They may take one holding from up to three players and NPCs in the war effort. Increase Hatred by 1 with each NPC looted.
+The character takes the opportunity to reallocate the holdings of those in the war effort. They may take one holding from up to three players or NPCs in the war effort. Increase Hatred by 1 with each NPC looted.
 
 ### Sailing
 
-Sailing is neither pro- nor anti-war. The character is not counted when determining the campaign outlook.
+Sailing is **neither pro- nor anti-war**. The character is not counted when determining the campaign outlook.
 
 The character takes a voyage on a ship for the duration of the campaign season, returning at the end of it having aged considerably more than three months. The character determines their personal outcome using the Sailing assignment.
 
 ### Surveillance
 
-Surveillance is a pro-war activity.
+Surveillance is a **pro-war** activity.
 
 The character gathers intelligence to ensure the internal security of the Commonwealth. Gain a permanent blackmail favor from everyone engaging in Looting, Appropriation and Debauchery. Choose one NPC not involved in the war effort and gain a blackmail favor from them.
 
@@ -2277,7 +2307,7 @@ The character gathers intelligence to ensure the internal security of the Common
 
 ## Campaign outlook
 
-Determine the outlook of the war based on the actions of civilians. Civilians are either pro-war (Arms Dealing, Conscription, and Surveillance) or anti-war (Appropriation, Debauchery, and Looting).
+Determine the outlook of the war based on the actions of civilians. Civilians are either pro-war (Arms Dealing, Conscription, and Surveillance) or anti-war (Appropriation, Debauchery, and Looting). If there are no civilians, the outlook is Bad.
 
 #### Excellent
 
@@ -2355,7 +2385,7 @@ Conversely, a character may choose to act with cowardice before this roll and de
 
 #### Dismemberment
 
-If the character misses their survival roll by only 1 or 2, they have merely been dismembered. Use the dismemberment procedure to determine its exact nature. If they escape with their life, the character is awarded the **Order of the Rosa Litora** and may proceed to decoration, promotion, and rewards.
+If the character misses their survival roll by only 1 or 2, they have merely been dismembered. Use the dismemberment procedure on page 9 to determine its exact nature. If they escape with their life, the character is awarded the **Order of the Rosa Litora** and may proceed to decoration, promotion, and rewards.
 
 After receiving their due, they are honorably discharged from their regiment. They may rejoin at a later time.
 
@@ -2449,7 +2479,7 @@ If no player characters participated in the war, throw 1d6 and add the survival 
 | 4-6   | Victory         |
 | 7+    | Total Victory   |
 
-To survive the war effort, NPC must meet a target number based on the war's result by throwing 2d6 and adding their fighting skill. NPCs who don't survive die in the war, and their holding are added to the market.
+To survive the war effort, NPC must meet a target number based on the war's result by throwing 2d6 and adding their fighting skill. NPCs who don't survive die in the war, and their holdings are added to the market.
 
 ### Crushing Defeat
 
@@ -2481,6 +2511,6 @@ To survive the war effort, NPC must meet a target number based on the war's resu
 >
 > Ultran was decorated and promoted. The war is considered a Victory (2 decorations and promotions vs. 1 character living). Because the war also had High Casualties, Victory is increased to Total Victory.
 >
-> Hastur, who took the Arms Dealing action and committed four trusts, gains a whopping payout of 120c. Both Hastur and Ultran will have their incomes of doubled during the next Social Season.
+> Hastur, who took the Arms Dealing action and committed four trusts, gains a whopping payout of 120c. Both Hastur and Ultran will have their incomes doubled during the next Social Season.
 >
 > Ultran was promoted and is now below their minimum holdings value. Thankfully, they're battle hardened and flush with income - perfect for buying a prosthetic, raising a militia, and taking revenge on Hastur.

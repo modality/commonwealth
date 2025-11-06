@@ -1,5 +1,9 @@
 # Changelog
 
+## v14 - 2025-11-05
+
+Proofreading.
+
 ## v13 - 2025-10-04
 
 Examples of Play update.
