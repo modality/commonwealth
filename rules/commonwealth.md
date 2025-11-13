@@ -601,11 +601,11 @@ If a character loses a military title, they are considered honorably discharged 
 
 # Social Season
 
-The Social Season takes place during the three months of the year when the climate is favorable for parties. Each month is divided into three phases: Income, Intrigue, and Station. Following the Social Season, the Campaign Season begins.
+The Social Season takes place during the three months of the year when the climate is favorable for parties. Each month is divided into three phases: Income, Intrigue, and Station.
 
 # Income Phase
 
-In the Income Phase, two steps are resolved for every player.
+In the Income Phase, every player resolves two steps.
 
 1. Collect income
 2. Note favors
@@ -623,10 +623,9 @@ In the Income Phase, two steps are resolved for every player.
 
 ## Collect income
 
-If your sum of holdings by size meets the minimum holdings for your station, you receive base income. You always receive supplemental income.
+If the sum of your holdings by size meets the minimum holdings for your station, you receive you receive chrisos equal to your station plus the size of your household.
 
-- **Base Income** - You receive chrisos equal to your station plus the size of your household.
-- **Supplemental Income** - You receive income from holdings with special traits, titles, regimental membership, and Wealthy companions and dolls.
+You always receive income from holdings with special traits, titles, regimental membership, and Wealthy companions and dolls.
 
 ## Note favors
 
@@ -689,9 +688,9 @@ The actions a character may write depend on their station.
 
 ## How to choose actions
 
-In order to maintain your station, you must accrue status points equal to twice your station in a single month. To be promoted, you must accrue status points equal to four times your station.
+In order to maintain your station, you must accrue status points equal to twice your station in a single month. To be promoted, you must accrue status points equal to five times your station.
 
-An S1 character needs 2 status to maintain their station and 4 status to be promoted to S2. The best way to gain status is by **Carousing** at pleasure houses. To avoid a status penalty from lack of companionship, visit Orchid House at least once per month. If you don't have enough chrisos for multiple pleasure house visits and courting attempts, you might occupy yourself with **This and That** or consider **Enlisting** in a regiment - membership in a regiment guarantees status and income each month.
+An S1 character needs 2 status to maintain their station and 5 status to be promoted to S2. The best way to gain status is by **Carousing** at pleasure houses. To avoid a status penalty from lack of companionship, visit Orchid House at least once per month. If you don't have enough chrisos for multiple pleasure house visits and courting attempts, you might occupy yourself with **This and That** or consider **Enlisting** in a regiment - membership in a regiment guarantees status and income each month.
 
 S1 characters are unlikely to be able to afford holdings from the market, but can create trusts cheaply with the **Finance** action - these holdings grow along with your station and may generate income.
 
@@ -913,10 +912,10 @@ If the winner is dismembered, they may not court.
 
 At last, it is time for romance. Throw 1d6 and add the following modifiers:
 
-Add your Amor or Hatred with the NPC if you have one.
-Subtract 1 if the character is already engaged to another character.
-You may spend a favor equal to the companion's station to gain +1 to this roll. This bonus is increased by +1 for each level the favor exceeds their station.
-Determine difference in station by subtracting the target's station from your own. Add the courting bonus from the table below based on the difference in station.
+- Add your Amor with the NPC (or subtract Hatred).
+- Subtract 1 if the NPC is engaged to someone else.
+- You may spend a favor equal to the NPC's station to gain +1 to this roll. This bonus is increased by 1 for each level the favor exceeds their station.
+- Subtract the NPC's station from your own to determine station difference, and add the courting bonus from the table.
 
 | Station Difference | Courting Bonus |
 | :----------------- | -------------- |
@@ -926,7 +925,7 @@ Determine difference in station by subtracting the target's station from your ow
 | -2, -3             | -1             |
 | -4 or less         | -2             |
 
-If the result is 4+, modify the character's Amor by +1. Your characters become engaged, and you gain the benefits of their companionship each month when you pay companion upkeep in the Station phase.
+If the result is 4+, modify the NPC's Amor by +1. Your characters become engaged, and the companionship requirement is satisfied each month when you pay their upkeep in the Station phase.
 
 If you succeeded at courting an enemy, set your Amor/Hatred score to +1/-1.
 
@@ -1073,7 +1072,7 @@ The host may choose to offer gambling at fetes. They set a ticket price of 1c to
 
 The host must set the Oddity, Evens, and Trips prizes - money, favors, and precious things being typical, holdings being extravagant but not unheard of.
 
-The host may offer any favors they currently have as prizes. These may be favors from titles, companions, or the Influence action. The host loses these even if no player character wins them while gambling, and the favors are permanent for guests who win them (just like the prizes at a pleasure house).
+The host may offer any favors they currently have as prizes. The host loses these even if no one claims them while gambling, but the favors are permanent for guests who win them, just like the prizes at a pleasure house.
 
 Cash prizes must be paid by the host to any player character who wins them - failure to do so is grounds for monomachy. Cash prizes from the "Straight" result are exempt from this requirement, only the Oddity, Evens, and Trips prizes must be paid out by the host. Cash prizes are paid at the end of the fete.
 
@@ -1240,9 +1239,9 @@ The cost of subverting the rules should be thematically appropriate. You may des
 
 You may claim one title per Influence action.
 
-First, declare which title you mean to claim. You may spend a favor to increase gain a bonus to your throw. Throw 1d6 and add your station and the level of the favor.
+First, declare which title you mean to claim. You may spend a favor to gain a bonus to your throw. Throw 1d6 and add your station and the level of the favor.
 
-**If the result is at least the target number for the title,** you claim the title and gain all of its immediate benefits.
+If the result meets the title's target number, you claim the title and gain all of its immediate benefits.
 
 | Title                     | Type     | Target |
 | :------------------------ | -------- | ------ |
@@ -1527,7 +1526,7 @@ When a decision or result is described as "grounds for monomachy," and the aggri
 
 ### Challenge
 
-This text describes many actions as "grounds for monomachy." In these cases, the character who has been wronged has the privilege of issuing the challenge, the offending character, known as the accused, cannot issue one. If you do not have grounds for monomachy, the accused may accept or decline with no consequences.
+The rules describe many actions as "grounds for monomachy." In these cases, the character who has been wronged has the privilege of issuing the challenge. The offending character, known as the accused, cannot issue one. If you do not have grounds for monomachy, the accused may accept or decline with no consequences.
 
 When a player issues a challenge to a non-player character with whom they have no grounds, throw 1d6 + Hatred. On a result of 6+, the accused NPC accepts.
 
@@ -1657,7 +1656,7 @@ If a victor is declared, the victorious combatant:
 If the combatants fought to a draw:
 
 - Both gain status equal to their opponent's station.
-- If the combatants are not evenly matched in fighting skill, the one with the lesser skill increases their skill by 1.
+- If the combatants are not evenly matched in fighting skill, the one with the lesser skill increases their fighting skill by 1.
 - No demand or wager is exchanged.
 
 Against NPCs:
@@ -1667,7 +1666,7 @@ Against NPCs:
 
 Additionally:
 
-- The defeated combatant loses status equal to their own station if the victor was of a lesser station.
+- The defeated combatant loses status equal to their own station if the victor is of a lesser station.
 - A combatant who has fled the duel loses status equal to their own station, and decreases their fighting skill by 1 to a minimum of 0.
 
 > **Example**
@@ -2163,13 +2162,11 @@ Subtract 2s if you had no companionship this month. This is cumulative - the sec
 
 ## Promotion and demotion
 
-Player characters who are deployed with a regiment are exempt from status requirements, and cannot be promoted or demoted.
-
 If the sum of the size of your holdings is less than the minimum holdings for your station, your station decreases by one.
 
 If you meet the minimum holdings threshold, but you have failed to gain status points equal to twice your station, your station decreases by one.
 
-If a character has achieved status equal to four times their station, they are raised to the next level of station. This may put them below the minimum holdings threshold for their new station, affecting their income - they have one month to rectify the situation. Good luck!
+If a character has achieved status equal to five times their station, they are raised to the next level of station. This may put them below the minimum holdings threshold for their new station, affecting their income - they have one month to rectify the situation. Good luck!
 
 ### Update the holdings market
 
@@ -2360,7 +2357,7 @@ After everyone has settled into their regiment, throw 1d6 on the following table
 
 ## Personal outcomes
 
-Deployed characters use the following table to check for survival, decoration, promotion, and rewards. Each entry is a target number that must be met by throwing two dice and adding appropriate modifiers.
+Deployed characters use the personal outcome table below to check for survival, decoration, promotion, and rewards based on assignment. Each entry in the table is a target number which must be met by throwing two dice and adding any appropriate modifiers.
 
 |            | Training | Garrison | Patrol | Pacification | Battle | Raid | Siege | Sailing |
 | :--------- | -------- | -------- | ------ | ------------ | ------ | ---- | ----- | ------- |
@@ -2479,7 +2476,7 @@ If no player characters participated in the war, throw 1d6 and add the survival 
 | 4-6   | Victory         |
 | 7+    | Total Victory   |
 
-To survive the war effort, NPC must meet a target number based on the war's result by throwing 2d6 and adding their fighting skill. NPCs who don't survive die in the war, and their holdings are added to the market.
+To survive the war effort, an NPC must meet a target number based on the war's result by throwing 2d6 and adding their fighting skill. NPCs who don't survive die in the war, and their holdings are added to the market.
 
 ### Crushing Defeat
 
